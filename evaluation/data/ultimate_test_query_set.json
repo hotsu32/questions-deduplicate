@@ -1,0 +1,4004 @@
+{
+  "questions": [
+    {
+      "id": "1da4a1eb0095bd13c19d83a5d0a0d6bd",
+      "content": "小王、小陈、小张当中有一人做了一件好事,另两人也都知道是谁做了这件事.老师在了解情况时,他们三人分别说了下面几句话:小陈:\"我没做这件事.\"\"小张也没做这件事.\"小王:\"我没做这件事.\"\"小陈也没做这件事.\"小张:\"我没做这件事.\"\"我也不知道谁做了这件事.\"已知他们每人都说了一句假话,一句真话,做好事的人是（ ） 小王 小陈 小张 不能确定 B",
+      "answer": "【答案】如果小王做了这件好事，则小陈的两句话都是真话，不合题意，如果小张做了这件好事，则小王的两句话都是真话，不合题意，如果小陈做了这件好事，符合题意，故做好事的人是小陈，故选：B.",
+      "full_text": "小王、小陈、小张当中有一人做了一件好事,另两人也都知道是谁做了这件事.老师在了解情况时,他们三人分别说了下面几句话:小陈:\"我没做这件事.\"\"小张也没做这件事.\"小王:\"我没做这件事.\"\"小陈也没做这件事.\"小张:\"我没做这件事.\"\"我也不知道谁做了这件事.\"已知他们每人都说了一句假话,一句真话,做好事的人是（ ） 小王 小陈 小张 不能确定 B 【答案】如果小王做了这件好事，则小陈的两句话都是真话，不合题意，如果小张做了这件好事，则小王的两句话都是真话，不合题意，如果小陈做了这件好事，符合题意，故做好事的人是小陈，故选：B.",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "1da4a1eb0095bd13c19d83a5d0a0d6bd",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2024-2025学年北京市海淀外国语实验学校八年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:16.106157"
+      }
+    },
+    {
+      "id": "f32ce68c98636e6733ed7102e28b10b1",
+      "content": "下列运算结果正确的是（ ）A．B．C．D．",
+      "answer": "【答案】【解析】",
+      "full_text": "下列运算结果正确的是（ ）A．B．C．D． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "一般",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "f32ce68c98636e6733ed7102e28b10b1",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京工业大学附属中学2023-2024学年七年级上学期期中数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:45.510413"
+      }
+    },
+    {
+      "id": "7f6842727d26a86d305caab9d8cf9b8f",
+      "content": "如图,中,,,D,E为边上的两个动点,且,连接,,若,则的最小值为_____．",
+      "answer": "【答案】【解析】",
+      "full_text": "如图,中,,,D,E为边上的两个动点,且,连接,,若,则的最小值为_____． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "7f6842727d26a86d305caab9d8cf9b8f",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京师范大学附属中学2023-2024学年八年级上学期期中数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:29.259345"
+      }
+    },
+    {
+      "id": "d15240d1a687b5c9fee9dafa63103fb4",
+      "content": "图1所示的是一把木工台锯时使用的六角尺，它能提供常用的几种测量角度．在图2的六角尺示意图中，x的值为（ ）A．B．C．D．",
+      "answer": "",
+      "full_text": "图1所示的是一把木工台锯时使用的六角尺，它能提供常用的几种测量角度．在图2的六角尺示意图中，x的值为（ ）A．B．C．D．",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "d15240d1a687b5c9fee9dafa63103fb4",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市西城区2022-2023学年八年级上学期期末数学试卷",
+        "quality": "精品",
+        "question_type": "选择题",
+        "processing_timestamp": "2025-11-10T22:39:04.687786"
+      }
+    },
+    {
+      "id": "2277d4364bb6872d9f64d1a78efc0cae",
+      "content": "如图,直线l_1,l_2,l_3交于一点,直线l_4∥l_1,若1 = 124°,2 = 88°,则3的度数为____.",
+      "answer": "【答案】如图，∵直线l4∥l1，∴∠1 + ∠AOB = 180°，而∠1 = 124°，∴∠AOB = 56°，∴∠3 = 180° - ∠2 - ∠AOB = 180° - 88° - 56° = 36°，故答案为：36°．",
+      "full_text": "如图,直线l_1,l_2,l_3交于一点,直线l_4∥l_1,若1 = 124°,2 = 88°,则3的度数为____. 【答案】如图，∵直线l4∥l1，∴∠1 + ∠AOB = 180°，而∠1 = 124°，∴∠AOB = 56°，∴∠3 = 180° - ∠2 - ∠AOB = 180° - 88° - 56° = 36°，故答案为：36°．",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "2277d4364bb6872d9f64d1a78efc0cae",
+        "exam_point": "平行线的性质",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市延庆区七年级（下）期末数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:16.780042"
+      }
+    },
+    {
+      "id": "be7bbdba075e5f13b722a7fcabe15287",
+      "content": "如图,过等边的顶点在内部作射线,（且）,点关于射线的对称点为点,直线交于点,连接,． (1)依据题意,补全图形；(2)在（且）变化的过程中,的大小是否发生变化?如果发生变化；请直接写出变化的范围,如果不发生变化,请求出的大小；(3)连接交于点,用等式表示线段,,之间的数量关系,并给予证明．",
+      "answer": "【答案】【解析】",
+      "full_text": "如图,过等边的顶点在内部作射线,（且）,点关于射线的对称点为点,直线交于点,连接,． (1)依据题意,补全图形；(2)在（且）变化的过程中,的大小是否发生变化?如果发生变化；请直接写出变化的范围,如果不发生变化,请求出的大小；(3)连接交于点,用等式表示线段,,之间的数量关系,并给予证明． 【答案】【解析】",
+      "type": "解答题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "be7bbdba075e5f13b722a7fcabe15287",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市朝阳区和平街第一中学2023-2024学年八年级上学期期中数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:38.134322"
+      }
+    },
+    {
+      "id": "7497b8e6f43c326da3a148a28e2ee2db",
+      "content": "计算:(1)；(2)(3)；(4)",
+      "answer": "【答案】【解析】",
+      "full_text": "计算:(1)；(2)(3)；(4) 【答案】【解析】",
+      "type": "计算题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "7497b8e6f43c326da3a148a28e2ee2db",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市朝阳外国语学校2023~2024学年七年级上学期期中数学试题",
+        "quality": "",
+        "question_type": "计算题",
+        "processing_timestamp": "2025-11-10T22:39:27.784055"
+      }
+    },
+    {
+      "id": "ac985cb0267e9367d5aa603e8d907ed1",
+      "content": "如图，在⊙O中，弦AB = 8，圆心O到AB的距离3，则⊙O的半径长为 ______.",
+      "answer": "",
+      "full_text": "如图，在⊙O中，弦AB = 8，圆心O到AB的距离3，则⊙O的半径长为 ______. 解：∵弦AB = 8，圆心O到AB的距离OC = 3，∴AC = BC = 4，∠OCA = 90°，由勾股定理得：AO = √OC^2 + AC^2 = √4^2 + 3^2 = 5，故答案为：5.根据垂径定理求出AC，根据勾股定理求出OA即可．本题考查了勾股定理和垂径定理，能根据垂径定理求出AC的长是解此题的关键．",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "ac985cb0267e9367d5aa603e8d907ed1",
+        "exam_point": "初中数学",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市丰台区首都经济贸易附中九年级（上）期中数学试卷",
+        "quality": "精品",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:00.003737"
+      }
+    },
+    {
+      "id": "6ece76d9deb70c16fbbd3a126f3d3fb2",
+      "content": "A( - 1 / 2,y_1),B(1,y_2),C(4,y_3)三点都在二次函数y = - (x - 2)^2 + k的图象上,则y_1,y_2,y_3的大小关系为（ ） y_1 y_2 y_3 y_1 y_3 y_2 y_3 y_1 y_2 y_3 y_2 y_1 B",
+      "answer": "【答案】二次函数y = - (x - 2)^2 + k的图象开口向下，对称轴为x = 2，点A( - 1 / 2，y_1)，B(1，y_2)在对称轴的左侧，由y随x的增大而增大，有y_1 y_2，由x = - 1 / 2，x = 1，x = 4离对称轴x = 2的远近可得，y_1 y_3，y_3 y_2，因此有y_1 y_3 y_2，故选：B.",
+      "full_text": "A( - 1 / 2,y_1),B(1,y_2),C(4,y_3)三点都在二次函数y = - (x - 2)^2 + k的图象上,则y_1,y_2,y_3的大小关系为（ ） y_1 y_2 y_3 y_1 y_3 y_2 y_3 y_1 y_2 y_3 y_2 y_1 B 【答案】二次函数y = - (x - 2)^2 + k的图象开口向下，对称轴为x = 2，点A( - 1 / 2，y_1)，B(1，y_2)在对称轴的左侧，由y随x的增大而增大，有y_1 y_2，由x = - 1 / 2，x = 1，x = 4离对称轴x = 2的远近可得，y_1 y_3，y_3 y_2，因此有y_1 y_3 y_2，故选：B.",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "6ece76d9deb70c16fbbd3a126f3d3fb2",
+        "exam_point": "二次函数的性质I",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京四中九年级（下）月考数学试卷（3月份）",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:26.924711"
+      }
+    },
+    {
+      "id": "5b047b7b33ee887a0e8ed90bc0d83927",
+      "content": "已知,如图,AB = AC,BD = CD,DEAB于点E,DFAC于点F,试问:DE和DF相等吗?说明理由.",
+      "answer": "【答案】证明：连接AD，在ACD和ABD中，{arraylAB = AC = AD = CD.，ACD≌ABD(SSS)，DEAE，DFAF，AED = AFD = 90°，在ADE和ADF中，{arrayl∠AED = ∠AFD = AD∠EAD = ∠FAD.，ADE≌ADF(ASA)，DE = DF.",
+      "full_text": "已知,如图,AB = AC,BD = CD,DEAB于点E,DFAC于点F,试问:DE和DF相等吗?说明理由. 【答案】证明：连接AD，在ACD和ABD中，{arraylAB = AC = AD = CD.，ACD≌ABD(SSS)，DEAE，DFAF，AED = AFD = 90°，在ADE和ADF中，{arrayl∠AED = ∠AFD = AD∠EAD = ∠FAD.，ADE≌ADF(ASA)，DE = DF.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "5b047b7b33ee887a0e8ed90bc0d83927",
+        "exam_point": "全等三角形的判定与性质",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京159中八年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:24.411264"
+      }
+    },
+    {
+      "id": "71532923abd422cc0bf9c9dac7bbdf7c",
+      "content": "已知x^2 + 2x - 2 = 0,求代数式(x - 3)(x + 5) + (x + 1)^2的值.",
+      "answer": "【答案】(x - 3)(x + 5) + (x + 1)^2 = x^2 + 5x - 3x - 15 + x^2 + 2x + 1 = 2x^2 + 4x - 14，x^2 + 2x - 2 = 0，x^2 + 2x = 2，当x^2 + 2x = 2时，原式 = 2(x^2 + 2x) - 14 = 2 × 2 - 14 = 4 - 14 = - 10.",
+      "full_text": "已知x^2 + 2x - 2 = 0,求代数式(x - 3)(x + 5) + (x + 1)^2的值. 【答案】(x - 3)(x + 5) + (x + 1)^2 = x^2 + 5x - 3x - 15 + x^2 + 2x + 1 = 2x^2 + 4x - 14，x^2 + 2x - 2 = 0，x^2 + 2x = 2，当x^2 + 2x = 2时，原式 = 2(x^2 + 2x) - 14 = 2 × 2 - 14 = 4 - 14 = - 10.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "71532923abd422cc0bf9c9dac7bbdf7c",
+        "exam_point": "代数式求值;整式的混合运算",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市东城区八年级（上）期末数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:27.301428"
+      }
+    },
+    {
+      "id": "a2383220b1b91713c62b8e32c79edcca",
+      "content": "在平面直角坐标系中,横、纵坐标都是整数的点叫做整点,如图,点的坐标分别为．(1)写出与的数量关系与位置关系,并证明；(2)若点为整点,且满足,直接写出点的坐标（写出两个即可）．",
+      "answer": "【答案】【解析】",
+      "full_text": "在平面直角坐标系中,横、纵坐标都是整数的点叫做整点,如图,点的坐标分别为．(1)写出与的数量关系与位置关系,并证明；(2)若点为整点,且满足,直接写出点的坐标（写出两个即可）． 【答案】【解析】",
+      "type": "解答题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "a2383220b1b91713c62b8e32c79edcca",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市第一六一中学2023-2024学年八年级上学期期中数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:34.145693"
+      }
+    },
+    {
+      "id": "a32470ba9dc8c6038c1b776b599f0952",
+      "content": "化简:．",
+      "answer": "【答案】【解析】",
+      "full_text": "化简:． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "a32470ba9dc8c6038c1b776b599f0952",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市第二十七中学2023-2024学年七年级上学期期中数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:34.281963"
+      }
+    },
+    {
+      "id": "77e6817dfc71b9aea0fee80e2927572d",
+      "content": "如图,菱形ABCD中,若BD = 24,AC = 10,则AB的长等于______,该菱形的面积为______.",
+      "answer": "【答案】设AB与BD交于点O，四边形ABCD是菱形，BO = 12，AO = 5，AOB = 90°，AB = √OB^2 + OA^2 = √12^2 + 5^2 = 13，S = 1 / 2BD•AC = 1 / 2 × 24 × 10 = 120.故答案为：13；120.",
+      "full_text": "如图,菱形ABCD中,若BD = 24,AC = 10,则AB的长等于______,该菱形的面积为______. 【答案】设AB与BD交于点O，四边形ABCD是菱形，BO = 12，AO = 5，AOB = 90°，AB = √OB^2 + OA^2 = √12^2 + 5^2 = 13，S = 1 / 2BD•AC = 1 / 2 × 24 × 10 = 120.故答案为：13；120.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "77e6817dfc71b9aea0fee80e2927572d",
+        "exam_point": "菱形的性质",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京六十六中八年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:28.241884"
+      }
+    },
+    {
+      "id": "f5f1ad211b95fa3cf668989b203ea7dc",
+      "content": "如图,ABC是等边三角形,AB = 8,D是BC边上一点,DEAC于点E.若EC = 3,则DB的长为______.",
+      "answer": "【答案】ABC是等边三角形，C = 60°，BC = AB = 8，DEAC，DEC = 90°，CDE = 180° - DEC - C = 180° - 90° - 60° = 30°，EC = 1 / 2DC，CD = 2EC，EC = 3，CD = 2 × 3 = 6，DB = BC - CD = 2.故答案为：2.",
+      "full_text": "如图,ABC是等边三角形,AB = 8,D是BC边上一点,DEAC于点E.若EC = 3,则DB的长为______. 【答案】ABC是等边三角形，C = 60°，BC = AB = 8，DEAC，DEC = 90°，CDE = 180° - DEC - C = 180° - 90° - 60° = 30°，EC = 1 / 2DC，CD = 2EC，EC = 3，CD = 2 × 3 = 6，DB = BC - CD = 2.故答案为：2.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "f5f1ad211b95fa3cf668989b203ea7dc",
+        "exam_point": "作图——轴对称变换",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2024-2025学年北京市海淀区中关村中学八年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:45.917079"
+      }
+    },
+    {
+      "id": "8869e3062bca7e6871bef47a3136068f",
+      "content": "因式分解:x^3y - 4xy^3.",
+      "answer": "【答案】x^3y - 4xy^3 = xy(x^2 - 4y^2) = xy(x + 2y)(x - 2y).",
+      "full_text": "因式分解:x^3y - 4xy^3. 【答案】x^3y - 4xy^3 = xy(x^2 - 4y^2) = xy(x + 2y)(x - 2y).",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "8869e3062bca7e6871bef47a3136068f",
+        "exam_point": "运用公式法",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京二中教育集团八年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:30.465909"
+      }
+    },
+    {
+      "id": "38b3c88c175fd7788231d68293d3cf25",
+      "content": "已知a、b在数轴上的对应位置如图，化简： - |a| + |b - a| - |b|.",
+      "answer": "",
+      "full_text": "已知a、b在数轴上的对应位置如图，化简： - |a| + |b - a| - |b|. 根据实数a、b在数轴上的对应点的位置可得a|b|，进而得到b - a的符号，再根据绝对值的定义进行化简即可．本题考查数轴表示数，绝对值，掌握数轴表示数的方法以及绝对值的定义是正确解答的前提．",
+      "type": "解答题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "38b3c88c175fd7788231d68293d3cf25",
+        "exam_point": "初中数学",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市日坛中学教育集团七年级（上）期中数学试卷",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:38:59.385053"
+      }
+    },
+    {
+      "id": "41df0448f72241a4e495ac500fd24bfa",
+      "content": "我国古代《孙子算经》卷中记载\"多人共车\"问题,其原文如下:今有三人共车,二车空,二人共车,九人步,问人与车各几何?其大意为:若3个人乘一辆车,则空2辆车；若2个人乘一辆车,则有9个人要步行,问人与车数各是多少?若设有个人,则可列方程是（ ）A．B．C．D．",
+      "answer": "【答案】【解析】",
+      "full_text": "我国古代《孙子算经》卷中记载\"多人共车\"问题,其原文如下:今有三人共车,二车空,二人共车,九人步,问人与车各几何?其大意为:若3个人乘一辆车,则空2辆车；若2个人乘一辆车,则有9个人要步行,问人与车数各是多少?若设有个人,则可列方程是（ ）A．B．C．D． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "41df0448f72241a4e495ac500fd24bfa",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市海淀区首都师范大学附属中学第一分校2023-2024学年七年级上学期月考数学1试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:20.990085"
+      }
+    },
+    {
+      "id": "c17ab7f1bc2ca0acea22be7451506279",
+      "content": "解方程组{arrayl3x + 4y = 2 3x - 2y = 8..",
+      "answer": "【答案】{arrayl3x + 4y = 2，① 3x - 2y = 8．②.① - ②，得6y = - 6，解得y = - 1，把y = - 1代入①，得3x + 4 × ( - 1) = 2，解得x = 2，所以原方程组的解为{arraylx = 2， y = - 1..",
+      "full_text": "解方程组{arrayl3x + 4y = 2 3x - 2y = 8.. 【答案】{arrayl3x + 4y = 2，① 3x - 2y = 8．②.① - ②，得6y = - 6，解得y = - 1，把y = - 1代入①，得3x + 4 × ( - 1) = 2，解得x = 2，所以原方程组的解为{arraylx = 2， y = - 1..",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "c17ab7f1bc2ca0acea22be7451506279",
+        "exam_point": "解二元一次方程组——代入消元法;解二元一次方程组",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市昌平区七年级（下）期末数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:38.603453"
+      }
+    },
+    {
+      "id": "139fa7c9202705ab8e90142ab0c2c873",
+      "content": "如图,在ABC中,ACB = 90°,A = 30°,CDAB于点D,DE∥BC交AC于点E,如果BC = 4,求DE的长.",
+      "answer": "【答案】ACB = 90°，A = 30°，B = 60°，AB = 2BC，CDAB，A = DCB = 30°，AB = 2BC = 8，BD = 1 / 2BC = 2，AD = AB - BD = 8 - 2 = 6，ACB = 90°，DE∥BC，AED = ACB = 90°，A = 30°DE = 1 / 2AD = 3.",
+      "full_text": "如图,在ABC中,ACB = 90°,A = 30°,CDAB于点D,DE∥BC交AC于点E,如果BC = 4,求DE的长. 【答案】ACB = 90°，A = 30°，B = 60°，AB = 2BC，CDAB，A = DCB = 30°，AB = 2BC = 8，BD = 1 / 2BC = 2，AD = AB - BD = 8 - 2 = 6，ACB = 90°，DE∥BC，AED = ACB = 90°，A = 30°DE = 1 / 2AD = 3.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "139fa7c9202705ab8e90142ab0c2c873",
+        "exam_point": "全等三角形的性质;全等三角形的判定",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市朝阳区蒋府实验学校八年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:14.656595"
+      }
+    },
+    {
+      "id": "b5ce429a03cc7096a2881553a1cb3d40",
+      "content": "20. 实数、在数轴上的位置如图,化简:．",
+      "answer": "【答案】【解析】",
+      "full_text": "20. 实数、在数轴上的位置如图,化简:． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "b5ce429a03cc7096a2881553a1cb3d40",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "天津市北京师范大学静海附属学校2022-2023学年八年级下学期第一次月考数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:36.983765"
+      }
+    },
+    {
+      "id": "f44d50e2cdd3891202069922cf88ad51",
+      "content": "如图，把一块含有45°角的直角三角板的两个顶点放在直尺的对边上.如果∠1 = 20°，那么∠2的度数是()30°25°20°15° B",
+      "answer": "B",
+      "full_text": "如图，把一块含有45°角的直角三角板的两个顶点放在直尺的对边上.如果∠1 = 20°，那么∠2的度数是()30°25°20°15° B B 解：根据题意可知，两直线平行，内错角相等， ∴∠1 = ∠3，∵∠3 + ∠2 = 45°，∴∠1 + ∠2 = 45°∵∠1 = 20°，∴∠2 = 25°．故选：B．本题主要利用两直线平行，内错角相等作答．本题主要考查了两直线平行，内错角相等的性质，需要注意隐含条件，直尺的对边平行，等腰直角三角板的锐角是45°的利用．",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "f44d50e2cdd3891202069922cf88ad51",
+        "exam_point": "平行线的性质",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2021-2022学年北京市北方工大实验学校七年级（下）期中数学试卷",
+        "quality": "精品",
+        "question_type": "选择题",
+        "processing_timestamp": "2025-11-10T22:38:36.422716"
+      }
+    },
+    {
+      "id": "e41225f186b5290153de2cbe7e32195f",
+      "content": "如图,点A,D,B,E在同一条直线上,AD = BE,AC∥DF.添加一个条件,使得ABC≌DEF.不增加任何新的字母或线,这个条件可以是____.",
+      "answer": "【答案】解；添加AC = DF；AD = BE，AD + DB = BE + DB，即：AB = DE，AC∥DF，A = FDB，在ABC和DEF中，{arraylAB = DE∠A = ∠FDB = DF.，ABC≌DEF(SAS).故答案为：AC = DF(答案不唯一)。",
+      "full_text": "如图,点A,D,B,E在同一条直线上,AD = BE,AC∥DF.添加一个条件,使得ABC≌DEF.不增加任何新的字母或线,这个条件可以是____. 【答案】解；添加AC = DF；AD = BE，AD + DB = BE + DB，即：AB = DE，AC∥DF，A = FDB，在ABC和DEF中，{arraylAB = DE∠A = ∠FDB = DF.，ABC≌DEF(SAS).故答案为：AC = DF(答案不唯一)。",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "e41225f186b5290153de2cbe7e32195f",
+        "exam_point": "全等三角形的判定",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年广东省北京师大广州实验学校八年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:43.349283"
+      }
+    },
+    {
+      "id": "a03ef88b4eb80594f57d1ac5b5601536",
+      "content": "截至2019年6月底，我国4G手机用户数大约达到5.74亿，将5.74亿这个数用科学记数法可表示为（ ）A．B．C．D．",
+      "answer": "",
+      "full_text": "截至2019年6月底，我国4G手机用户数大约达到5.74亿，将5.74亿这个数用科学记数法可表示为（ ）A．B．C．D．",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "a03ef88b4eb80594f57d1ac5b5601536",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市第十三中学2022-2023学年七年级上学期期末数学试卷",
+        "quality": "精品",
+        "question_type": "选择题",
+        "processing_timestamp": "2025-11-10T22:39:04.590280"
+      }
+    },
+    {
+      "id": "b09c437c23e53ea914aaca8d92975be1",
+      "content": "要求：铅笔作图(可以借助带刻度的直尺、三角板和量角器)：已知ABC(如图)，求作：(1)ABC的中线AD；(2)ABD的角平分线DM；(3)ACD的高线CN；(4)若C_ADC - C_ADB = 3(其中C表示周长)，且AB = 5，则AC = ______.",
+      "answer": "",
+      "full_text": "要求：铅笔作图(可以借助带刻度的直尺、三角板和量角器)：已知ABC(如图)，求作：(1)ABC的中线AD；(2)ABD的角平分线DM；(3)ACD的高线CN；(4)若C_ADC - C_ADB = 3(其中C表示周长)，且AB = 5，则AC = ______. 解：(1)如图所示，AD即为所求；(2)如图所示，DM即为所求；(3)如图所示，CN即为所求；(4)由C_ADC - C_ADB = 3知AD + AC + CD - (AD + AB + BD) = 3，∵BD = CD，∴AC - AB = 3，又∵AB = 5，∴AC = 8，故答案为：8.(1)根据中线的定义作图即可；(2)根据角平分线的定义作图即可；(3)根据三角形的高的定义求解即可；(4)由C_ADC - C_ADB = 3知AD + AC + CD - (AD + AB + BD) = 3，结合BD = CD、AB = 5可得答案．本题主要考查作图 - 基本作图，解题的关键是掌握中线、角平分线和三角形的高的定义．",
+      "type": "解答题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "b09c437c23e53ea914aaca8d92975be1",
+        "exam_point": "初中数学",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京四中八年级（上）期中数学试卷",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:39:02.611181"
+      }
+    },
+    {
+      "id": "ede5bc05bd9c381d6f4274f6c6d7537a",
+      "content": "已知43^2 = 1849,44^2 = 1936,45^2 = 2025,46^2 = 2116.若n为整数且n＜√2023＜n + 1,则n的值是______.",
+      "answer": "【答案】44^2 = 1936，45^2 = 2025，1936 2023 2025，44 √2023 45，n为整数且n √2022 n + 1，n = 44，故答案为：44.",
+      "full_text": "已知43^2 = 1849,44^2 = 1936,45^2 = 2025,46^2 = 2116.若n为整数且n＜√2023＜n + 1,则n的值是______. 【答案】44^2 = 1936，45^2 = 2025，1936 2023 2025，44 √2023 45，n为整数且n √2022 n + 1，n = 44，故答案为：44.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "ede5bc05bd9c381d6f4274f6c6d7537a",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市人大附中八年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:44.718464"
+      }
+    },
+    {
+      "id": "85d67c3530fca428e2181d3972be3b95",
+      "content": "如图,下列条件中能判断BC∥EF的是（ ）①1 = E②2 = E③B = 1④E + EGC = 180° ①②③④ ①②③ ①③④ ①②④ D",
+      "answer": "【答案】①1与E是同位角，可判定BC∥EF，故①正确，②2与E是内错角，能判断BC∥EF，故②正确，③B与1是同位角，可判定AB∥DE，故③错误，④E与EGC是同旁内角，且E + EGC = 180°，可判定BC∥EF，故④正确.故选：D.",
+      "full_text": "如图,下列条件中能判断BC∥EF的是（ ）①1 = E②2 = E③B = 1④E + EGC = 180° ①②③④ ①②③ ①③④ ①②④ D 【答案】①1与E是同位角，可判定BC∥EF，故①正确，②2与E是内错角，能判断BC∥EF，故②正确，③B与1是同位角，可判定AB∥DE，故③错误，④E与EGC是同旁内角，且E + EGC = 180°，可判定BC∥EF，故④正确.故选：D.",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "85d67c3530fca428e2181d3972be3b95",
+        "exam_point": "平行线的判定与性质",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市延庆区七年级（下）期末数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:30.108969"
+      }
+    },
+    {
+      "id": "6db498b6520c365f6b3466bf87254632",
+      "content": "计算：√49 - [3]27 + |1 - √2| + √(1 - 4 / 3)^2．",
+      "answer": "解：原式 = 7 - 3 + √2 - 1 + 1 / 3 = 10 / 3 + √2．",
+      "full_text": "计算：√49 - [3]27 + |1 - √2| + √(1 - 4 / 3)^2． 解：原式 = 7 - 3 + √2 - 1 + 1 / 3 = 10 / 3 + √2． 原式第一项利用算术平方根定义计算，第二项利用立方根定义计算，第三项利用绝对值的代数意义化简，最后一项利用二次根式性质化简即可得到结果．此题考查了实数的运算，熟练掌握运算法则是解本题的关键．",
+      "type": "计算题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "6db498b6520c365f6b3466bf87254632",
+        "exam_point": "实数的运算",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2021-2022学年北京市陈经纶中学望京实验校区七年级（下）期中数学试卷",
+        "quality": "精品",
+        "question_type": "计算题",
+        "processing_timestamp": "2025-11-10T22:38:37.465008"
+      }
+    },
+    {
+      "id": "0718524279dbacf4b892ab252c644e5c",
+      "content": "下列命题中是假命题的是（ ） 对顶角相等 平行于同一条直线的两条直线互相平行 同旁内角互补 过直线外一点有且只有一条直线与这条直线平行 C",
+      "answer": "【答案】A、对顶角相等，正确，是真命题，不符合题意；B、平行于同一直线的两条直线互相平行，正确，是真命题，不符合题意；C、两直线平行，同旁内角互补，故原命题错误，是假命题，符合题意；D、过直线外一点有且只有一条直线与这条直线平行，正确，是真命题，不符合题意，故选：C.",
+      "full_text": "下列命题中是假命题的是（ ） 对顶角相等 平行于同一条直线的两条直线互相平行 同旁内角互补 过直线外一点有且只有一条直线与这条直线平行 C 【答案】A、对顶角相等，正确，是真命题，不符合题意；B、平行于同一直线的两条直线互相平行，正确，是真命题，不符合题意；C、两直线平行，同旁内角互补，故原命题错误，是假命题，符合题意；D、过直线外一点有且只有一条直线与这条直线平行，正确，是真命题，不符合题意，故选：C.",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "0718524279dbacf4b892ab252c644e5c",
+        "exam_point": "命题与定理",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市延庆区七年级（下）期末数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:12.893077"
+      }
+    },
+    {
+      "id": "5500649fec0ff6b6eb8649092a11b968",
+      "content": "​某市为了鼓励居民节约用电,采用分段计费的方法按月计算每户家庭的电费,分两档收费:第一档是当月用电量不超过240度时实行\"基础电价\"；第二档是当月用电量超过240度时,其中的240度仍按照\"基础电价\"计费,超过的部分按照\"提高电价\"收费.设家庭月用电量为x度时,应交电费为y元.具体收费情况如折线图所示,请根据图象回答下列问题:(1)\"基础电价\"是______元 / 度；(2)当x 240时,求y与x的函数表达式；(3)若小刚家3月份用电量是80度,则应缴纳电费______元；(4)若小华家六月份缴纳电费132元,则小华家六月份用电量为______度.​",
+      "answer": "【答案】（1）由图象可得，“基础电价”是：120 ÷ 240 = 0.5(元 / 度），故答案为：0.5；(2)当x 240时，设y与x的函数表达式为y = kx + b，则{arrayl240k + b = 120400k + b = 216.，解得{arraylk = 0.6 = - 24.，即当x 240时，y与x的函数表达式是y = 0.6x - 24；(3)当x = 80时，应缴纳电费为0.5 × 80 = 40(元)，故答案为：40；(4)132 120，小华家六月份用电量超过240度，将y = 132代入y = 0.6x - 24，得132 = 0.6x - 24，解得x = 260，答：小华家六月份用电量260度，故答案为：260.​",
+      "full_text": "​某市为了鼓励居民节约用电,采用分段计费的方法按月计算每户家庭的电费,分两档收费:第一档是当月用电量不超过240度时实行\"基础电价\"；第二档是当月用电量超过240度时,其中的240度仍按照\"基础电价\"计费,超过的部分按照\"提高电价\"收费.设家庭月用电量为x度时,应交电费为y元.具体收费情况如折线图所示,请根据图象回答下列问题:(1)\"基础电价\"是______元 / 度；(2)当x 240时,求y与x的函数表达式；(3)若小刚家3月份用电量是80度,则应缴纳电费______元；(4)若小华家六月份缴纳电费132元,则小华家六月份用电量为______度.​ 【答案】（1）由图象可得，“基础电价”是：120 ÷ 240 = 0.5(元 / 度），故答案为：0.5；(2)当x 240时，设y与x的函数表达式为y = kx + b，则{arrayl240k + b = 120400k + b = 216.，解得{arraylk = 0.6 = - 24.，即当x 240时，y与x的函数表达式是y = 0.6x - 24；(3)当x = 80时，应缴纳电费为0.5 × 80 = 40(元)，故答案为：40；(4)132 120，小华家六月份用电量超过240度，将y = 132代入y = 0.6x - 24，得132 = 0.6x - 24，解得x = 260，答：小华家六月份用电量260度，故答案为：260.​",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "5500649fec0ff6b6eb8649092a11b968",
+        "exam_point": "一次函数的应用",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市延庆区八年级（下）期末数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:23.633775"
+      }
+    },
+    {
+      "id": "ca272b6680168fa5ae15863808579ede",
+      "content": "如图是两块长方形框架材料,已知长都是y米,宽都是x米,若用户需①型的材料2个,②型的材料2个． (1)该用户共需材料的长度为 米（用含x,y的式子表示）．(2)若1米材料的平均费用为10元,求当时,该用户所需材料的总费用为多少元?",
+      "answer": "【答案】【解析】",
+      "full_text": "如图是两块长方形框架材料,已知长都是y米,宽都是x米,若用户需①型的材料2个,②型的材料2个． (1)该用户共需材料的长度为 米（用含x,y的式子表示）．(2)若1米材料的平均费用为10元,求当时,该用户所需材料的总费用为多少元? 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "ca272b6680168fa5ae15863808579ede",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市中国人民大学附属中学朝阳学校2023-2024学年七年级上学期期中数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:39.847746"
+      }
+    },
+    {
+      "id": "f014f2d356ca530eaf143d1b9c3d25f9",
+      "content": "已知n是正整数,√28n是整数,则n的最小值是（ ） 0 2 3 7 D",
+      "answer": "【答案】√28n = 2√7n，且√28n是整数，7n是个完全平方数，(完全平方数是能表示成一个整式的平方的数）n的最小值是7.故选：D.",
+      "full_text": "已知n是正整数,√28n是整数,则n的最小值是（ ） 0 2 3 7 D 【答案】√28n = 2√7n，且√28n是整数，7n是个完全平方数，(完全平方数是能表示成一个整式的平方的数）n的最小值是7.故选：D.",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "f014f2d356ca530eaf143d1b9c3d25f9",
+        "exam_point": "二次根式",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年河北省保定市竞秀区北京师大保定实验学校八年级（上）月考数学试卷（9月份）",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:45.065644"
+      }
+    },
+    {
+      "id": "3d8419e92b97e9cc8b20e93f2ee24563",
+      "content": "解不等式组：，并写出它的所有非负整数解．",
+      "answer": "",
+      "full_text": "解不等式组：，并写出它的所有非负整数解．",
+      "type": "解答题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "3d8419e92b97e9cc8b20e93f2ee24563",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023年北京交通大学附属中学九年级下学期零模练习数学试卷",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:39:04.660830"
+      }
+    },
+    {
+      "id": "c6601eee1ef807853ddf174dec484d6c",
+      "content": "如图,在平面直角坐标系中,已知点,． (1)线段的长为________,请选用合适的工具,描出点的位置；(2)若点的纵坐标为1,且,请判断:点的位置________（填\"唯一\"或\"不唯一\"）,若唯一,请说明理由；若不唯一,请在图中标出所有点的位置．",
+      "answer": "【答案】【解析】",
+      "full_text": "如图,在平面直角坐标系中,已知点,． (1)线段的长为________,请选用合适的工具,描出点的位置；(2)若点的纵坐标为1,且,请判断:点的位置________（填\"唯一\"或\"不唯一\"）,若唯一,请说明理由；若不唯一,请在图中标出所有点的位置． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "c6601eee1ef807853ddf174dec484d6c",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市海淀区2022-2023学年七年级下学期期末数学试题",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:39.313476"
+      }
+    },
+    {
+      "id": "7accd207056d8dfefcdc8ddef7e9ec07",
+      "content": "下列说法正确的是（ ） 数轴上的一个点可以表示两个不同的有理数 数轴上可以有两个不同的点表示同一个有理数 任何一个有理数都可以在数轴上找到与它对应的唯一点 有的有理数不能用数轴上的点表示出来 C",
+      "answer": "【答案】A.数轴上一个点只能表示一个数，不能表示两个不同的数，故选项错误，不符合题意；B.数轴上两个不同的点表示两个不同的数，故选项错误，不符合题意；C.任何一个有理数都可以在数轴上找到和它对应的唯一的一个点，说法正确，故选项正确，符合题意；D.所有的有理数都可以用数轴上的点表示，故选项错误，不符合题意.故选：C.",
+      "full_text": "下列说法正确的是（ ） 数轴上的一个点可以表示两个不同的有理数 数轴上可以有两个不同的点表示同一个有理数 任何一个有理数都可以在数轴上找到与它对应的唯一点 有的有理数不能用数轴上的点表示出来 C 【答案】A.数轴上一个点只能表示一个数，不能表示两个不同的数，故选项错误，不符合题意；B.数轴上两个不同的点表示两个不同的数，故选项错误，不符合题意；C.任何一个有理数都可以在数轴上找到和它对应的唯一的一个点，说法正确，故选项正确，符合题意；D.所有的有理数都可以用数轴上的点表示，故选项错误，不符合题意.故选：C.",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "7accd207056d8dfefcdc8ddef7e9ec07",
+        "exam_point": "数轴",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2024-2025学年北京十八中方庄校区七年级（上）月考数学试卷（10月份）",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:28.648806"
+      }
+    },
+    {
+      "id": "68b69cd4791f3aca143765c12f19e304",
+      "content": "若式子在实数范围内有意义,则x的取值范围是A．x≥3B．x≤3C．x＞3D．x＜3",
+      "answer": "【答案】【解析】",
+      "full_text": "若式子在实数范围内有意义,则x的取值范围是A．x≥3B．x≤3C．x＞3D．x＜3 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "一般",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "68b69cd4791f3aca143765c12f19e304",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市京源学校2023-2024学年八年级上学期期中数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:26.135883"
+      }
+    },
+    {
+      "id": "58d38510a6f657c0c8518798a34b66d4",
+      "content": "若关于x的方程2x + a - 4 = 0的解是x = - 1，则a的值等于______． 6",
+      "answer": "6",
+      "full_text": "若关于x的方程2x + a - 4 = 0的解是x = - 1，则a的值等于______． 6 6 解：把x = - 1代入方程得： - 2 + a - 4 = 0，解得：a = 6，故答案是：6．把x = - 1代入方程计算即可求出a的值．此题考查了一元一次方程的解，方程的解即为能使方程左右两边相等的未知数的值．",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "58d38510a6f657c0c8518798a34b66d4",
+        "exam_point": "一元一次方程的解",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2021-2022学年北京二中教育集团七年级（上）期末数学试卷",
+        "quality": "精品",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:38:37.922314"
+      }
+    },
+    {
+      "id": "9a9231ccd8a3ac04845ed25e5537b0ca",
+      "content": "如图所示的网格是正方形网格，点A，B，C，D均落在格点上，则∠BAC + ∠ACD＝_____°．",
+      "answer": "",
+      "full_text": "如图所示的网格是正方形网格，点A，B，C，D均落在格点上，则∠BAC + ∠ACD＝_____°．",
+      "type": "填空题",
+      "difficulty": "一般",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "9a9231ccd8a3ac04845ed25e5537b0ca",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市十一学校龙樾实验中学2022~2023学年八年级上学期第六学段适应性练习",
+        "quality": "精品",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:04.567524"
+      }
+    },
+    {
+      "id": "da0e2467503d20ca7f54fc66e5d0524c",
+      "content": "合并同类项:(1)3a + 1 / 2a - 2a + 1；(2)3x + 5y - (2y - x).",
+      "answer": "【答案】(1)3a + 1 / 2a - 2a + 1 = (3a + 1 / 2a - 2a) + 1 = 3 / 2a + 1；(2)3x + 5y - (2y - x) = 3x + 5y - 2y + x = 4x + 3y.",
+      "full_text": "合并同类项:(1)3a + 1 / 2a - 2a + 1；(2)3x + 5y - (2y - x). 【答案】(1)3a + 1 / 2a - 2a + 1 = (3a + 1 / 2a - 2a) + 1 = 3 / 2a + 1；(2)3x + 5y - (2y - x) = 3x + 5y - 2y + x = 4x + 3y.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "da0e2467503d20ca7f54fc66e5d0524c",
+        "exam_point": "整式加减运算法则",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2024-2025学年北京市通州区七年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:42.002518"
+      }
+    },
+    {
+      "id": "49cd163cdf7eee19519c7742474a12ea",
+      "content": "关于的方程．（1）求证:方程总有两个实数根；（2）请你选择一个合适的的值,使得方程的两个根都是整数,并求此时方程的根．",
+      "answer": "【答案】",
+      "full_text": "关于的方程．（1）求证:方程总有两个实数根；（2）请你选择一个合适的的值,使得方程的两个根都是整数,并求此时方程的根． 【答案】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "49cd163cdf7eee19519c7742474a12ea",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "英语",
+        "paper": "北京市师达中学2021-2022学年九年级下学期3月月考数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:22.046026"
+      }
+    },
+    {
+      "id": "c6f64a1f6fad8c04cb0cfc85ca0668f0",
+      "content": "先化简,再求值:,其中,．",
+      "answer": "【答案】【解析】",
+      "full_text": "先化简,再求值:,其中,． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "c6f64a1f6fad8c04cb0cfc85ca0668f0",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京工业大学实验学校2023-2024学年八年级上学期期中数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:39.389047"
+      }
+    },
+    {
+      "id": "3f939e5e4da61d0d1f4833810a313450",
+      "content": "若m 0,则点P( - 3, - 2m)所在的象限是（ ） 第一象限 第二象限 第三象限 第四象限 B",
+      "answer": "【答案】m 0， - 2m 0，点P( - 3, - 2m)所在的象限是第二象限.故选：B.",
+      "full_text": "若m 0,则点P( - 3, - 2m)所在的象限是（ ） 第一象限 第二象限 第三象限 第四象限 B 【答案】m 0， - 2m 0，点P( - 3, - 2m)所在的象限是第二象限.故选：B.",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "3f939e5e4da61d0d1f4833810a313450",
+        "exam_point": "点的坐标",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京四十四中七年级（下）调研数学试卷（3月份）",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:20.723202"
+      }
+    },
+    {
+      "id": "9b2b165588e01aeaea843968b3fc5916",
+      "content": "比较大小: - 4 / 5______ - 7 / 8.(用\"\"\" = \"或\"\"连接）",
+      "answer": "【答案】 - 4 / 5 = - 32 / 40， - 7 / 8 = - 35 / 40，32 / 40 35 / 40， - 32 / 40 - 35 / 40， - 4 / 5 - 7 / 8.故答案为：.",
+      "full_text": "比较大小: - 4 / 5______ - 7 / 8.(用\"\"\" = \"或\"\"连接） 【答案】 - 4 / 5 = - 32 / 40， - 7 / 8 = - 35 / 40，32 / 40 35 / 40， - 32 / 40 - 35 / 40， - 4 / 5 - 7 / 8.故答案为：.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "9b2b165588e01aeaea843968b3fc5916",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京四中七年级（上）月考数学试卷（10月份）",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:33.119756"
+      }
+    },
+    {
+      "id": "1c3c14d87e91b1be8259289757a5e88f",
+      "content": "解方程组:{arraylx = 5 + y - 2y = 2.；",
+      "answer": "【答案】{arraylx = 5 + y① - 2y = 2②.，把①代入②得：5 + y - 2y = 2，解得：y = 3，把y = 3代入①得：x = 8，则方程组的解为{arraylx = 8 = 3..",
+      "full_text": "解方程组:{arraylx = 5 + y - 2y = 2.； 【答案】{arraylx = 5 + y① - 2y = 2②.，把①代入②得：5 + y - 2y = 2，解得：y = 3，把y = 3代入①得：x = 8，则方程组的解为{arraylx = 8 = 3..",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "1c3c14d87e91b1be8259289757a5e88f",
+        "exam_point": "解二元一次方程组——代入消元法;解二元一次方程组",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市人大附中朝阳学校八年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:15.888370"
+      }
+    },
+    {
+      "id": "d3c3a5fd5c3b971a613075415ee27245",
+      "content": "下列式子中,属于最简二次根式的是（ ） √4 √7 √20 √1 / 2 B",
+      "answer": "【答案】A、√4 = 2，因此√4不是最简二次根式，故此选项错误；B、√7是最简二次根式，故此选项正确；C、√20 = 2√5，因此√20不是最简二次根式，故此选项错误；D、√1 / 2不是最简二次根式，故此选项错误；故选：B.",
+      "full_text": "下列式子中,属于最简二次根式的是（ ） √4 √7 √20 √1 / 2 B 【答案】A、√4 = 2，因此√4不是最简二次根式，故此选项错误；B、√7是最简二次根式，故此选项正确；C、√20 = 2√5，因此√20不是最简二次根式，故此选项错误；D、√1 / 2不是最简二次根式，故此选项错误；故选：B.",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "d3c3a5fd5c3b971a613075415ee27245",
+        "exam_point": "最简二次根式",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市东城区八年级（下）期末数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:41.109795"
+      }
+    },
+    {
+      "id": "62d1f4567eac659153a3124c35af939e",
+      "content": "如图所示,为估计池塘两岸A,B间的距离,小明在池塘一侧选取一点P,测得PA = 6m,PB = 5m,那么A,B之间的距离不可能是（ ） 6m 8m 10m 12m D",
+      "answer": "【答案】在APB中，PA - PB AB PA + PB，PA = 6m，PB = 5m，则1m AB 11m，A，B间的距离不可能是12m，故选：D.",
+      "full_text": "如图所示,为估计池塘两岸A,B间的距离,小明在池塘一侧选取一点P,测得PA = 6m,PB = 5m,那么A,B之间的距离不可能是（ ） 6m 8m 10m 12m D 【答案】在APB中，PA - PB AB PA + PB，PA = 6m，PB = 5m，则1m AB 11m，A，B间的距离不可能是12m，故选：D.",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "62d1f4567eac659153a3124c35af939e",
+        "exam_point": "三角形的三边关系",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2024-2025学年北京市通州区八年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:25.399662"
+      }
+    },
+    {
+      "id": "835059722967ce9b38cfb1b0627aa356",
+      "content": "如图,在中,,,平分交于点．求证:．",
+      "answer": "【答案】【解析】",
+      "full_text": "如图,在中,,,平分交于点．求证:． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "835059722967ce9b38cfb1b0627aa356",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市前门外国语学校2023-2024学年八年级上学期期中数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:29.768311"
+      }
+    },
+    {
+      "id": "bf6ab9a394dbe13c6e4d8d2e1fee71b0",
+      "content": "下列四组线段中,能组成直角三角形的是（ ） 6，7，8 7，12，13 3，4，5 5，9，12 C",
+      "answer": "【答案】A、6^2 + 7^2≠8^2，不能构成直角三角形，不符合题意；B、7^2 + 12^2≠13^2，不能构成三角形，不符合题意；C、3^2 + 4^2 = 5^2，能构成直角三角形，符合题意；D、5^2 + 9^2≠12^2，不能构成直角三角形，不符合题意.故选：C.",
+      "full_text": "下列四组线段中,能组成直角三角形的是（ ） 6，7，8 7，12，13 3，4，5 5，9，12 C 【答案】A、6^2 + 7^2≠8^2，不能构成直角三角形，不符合题意；B、7^2 + 12^2≠13^2，不能构成三角形，不符合题意；C、3^2 + 4^2 = 5^2，能构成直角三角形，符合题意；D、5^2 + 9^2≠12^2，不能构成直角三角形，不符合题意.故选：C.",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "bf6ab9a394dbe13c6e4d8d2e1fee71b0",
+        "exam_point": "勾股定理的逆定理",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京171中八年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:38.282161"
+      }
+    },
+    {
+      "id": "e1c6c3afed675f6e29022b13a415c25a",
+      "content": "如图,ABC和DEF中,下列能判定ABC≌DEF的是（ ） AC = DF，BC = EF，A = D B = E，C = F，AC = DE A = D，B = E，C = F B = E，C = F，AC = DF D",
+      "answer": "【答案】A、AC = DF，BC = EF，A = D，ABC和DEF不一定全等，故A不符合题意；B、B = E，C = F，AC = DEABC和DEF不一定全等，故B不符合题意；C、A = D，B = E，C = F，ABC和DEF不一定全等，故C不符合题意；D、B = E，C = F，AC = DF，ABC≌DEF(AAS)，故D符合题意；故选：D.",
+      "full_text": "如图,ABC和DEF中,下列能判定ABC≌DEF的是（ ） AC = DF，BC = EF，A = D B = E，C = F，AC = DE A = D，B = E，C = F B = E，C = F，AC = DF D 【答案】A、AC = DF，BC = EF，A = D，ABC和DEF不一定全等，故A不符合题意；B、B = E，C = F，AC = DEABC和DEF不一定全等，故B不符合题意；C、A = D，B = E，C = F，ABC和DEF不一定全等，故C不符合题意；D、B = E，C = F，AC = DF，ABC≌DEF(AAS)，故D符合题意；故选：D.",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "e1c6c3afed675f6e29022b13a415c25a",
+        "exam_point": "全等三角形的判定",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2024-2025学年北京理工大学附中八年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:43.071063"
+      }
+    },
+    {
+      "id": "b5f87a555ed6a5f20132cd6ce11cdea1",
+      "content": "解方程：．",
+      "answer": "",
+      "full_text": "解方程：．",
+      "type": "解答题",
+      "difficulty": "一般",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "b5f87a555ed6a5f20132cd6ce11cdea1",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市东城区五中分校2022~2023学年八年级上学期期中数学试卷",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:39:04.684183"
+      }
+    },
+    {
+      "id": "b0d31605b835040d67cbc4b44b132131",
+      "content": "阅读材料，解决问题爱因斯坦是20世纪著名的物理学家，他创立的相对论影响了人类对世界的看法．有趣的是，这位科学巨匠闲暇之余喜欢琢磨一些数学趣题．一次，爱因斯坦在计算一道两位数乘法运算时，联想到了“头同尾合十”的速算方法．所谓“头同尾合十”是指：两个因数的十位数字相同，个位数字相加刚好为；其对应的速算方法是：第一步：用两个因数的个位数字相乘，把得到的乘积作为结果的后两位，如果乘积是一位数，就把这个数作为结果的个位，十位用0表示；第二步：用相同的十位数字乘以比它大1的数，把得到的乘积放在第一步结果的前面．像这样组成的数就是两位数相乘的结果．例如：速算，先算，再算，则；速算，先算，再算，则；(1)利用上述速算方法，计算的积为 ；(2)用和分别表示两个两位数，其中表示十位数字，和表示它们的个位数字，且，①依据题意，两位数 ，则两位数 ；②为说明该速算方法的正确性，请你证明成立．",
+      "answer": "",
+      "full_text": "阅读材料，解决问题爱因斯坦是20世纪著名的物理学家，他创立的相对论影响了人类对世界的看法．有趣的是，这位科学巨匠闲暇之余喜欢琢磨一些数学趣题．一次，爱因斯坦在计算一道两位数乘法运算时，联想到了“头同尾合十”的速算方法．所谓“头同尾合十”是指：两个因数的十位数字相同，个位数字相加刚好为；其对应的速算方法是：第一步：用两个因数的个位数字相乘，把得到的乘积作为结果的后两位，如果乘积是一位数，就把这个数作为结果的个位，十位用0表示；第二步：用相同的十位数字乘以比它大1的数，把得到的乘积放在第一步结果的前面．像这样组成的数就是两位数相乘的结果．例如：速算，先算，再算，则；速算，先算，再算，则；(1)利用上述速算方法，计算的积为 ；(2)用和分别表示两个两位数，其中表示十位数字，和表示它们的个位数字，且，①依据题意，两位数 ，则两位数 ；②为说明该速算方法的正确性，请你证明成立．",
+      "type": "解答题",
+      "difficulty": "一般",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "b0d31605b835040d67cbc4b44b132131",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市密云区2022~2023学年八年级上学期期末考试数学试卷",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:39:04.699620"
+      }
+    },
+    {
+      "id": "02fab72248dd975045c974e88f2c68c4",
+      "content": "在平面直角坐标系xOy中,点P( - 2,3)关于x轴的对称点坐标是（ ） ( - 2, - 3) (2, - 3) (2,3) ( - 3, - 2) A",
+      "answer": "【答案】点P( - 2,3)关于x轴的对称点坐标是( - 2, - 3)，故选：A.",
+      "full_text": "在平面直角坐标系xOy中,点P( - 2,3)关于x轴的对称点坐标是（ ） ( - 2, - 3) (2, - 3) (2,3) ( - 3, - 2) A 【答案】点P( - 2,3)关于x轴的对称点坐标是( - 2, - 3)，故选：A.",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "02fab72248dd975045c974e88f2c68c4",
+        "exam_point": "对称中的坐标变换",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市房山区八年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:11.590954"
+      }
+    },
+    {
+      "id": "7f6d3696bea04da1d6b3764657355502",
+      "content": "计算: - 2^4 × |1 - 7 / 6| + 9 / 4 × [( - 2 / 3)^2 - 2]].",
+      "answer": "【答案】 - 2^4 × |1 - 7 / 6| + 9 / 4 × [( - 2 / 3)^2 - 2] = - 16 × 1 / 6 + 9 / 4 × (4 / 9 - 2) = - 16 × 1 / 6 + 9 / 4 × 4 / 9 - 9 / 4 × 2 = - 8 / 3 + 1 - 9 / 2 = - 5 / 3 - 9 / 2 = - 10 / 6 - 27 / 6 = - 37 / 6.",
+      "full_text": "计算: - 2^4 × |1 - 7 / 6| + 9 / 4 × [( - 2 / 3)^2 - 2]]. 【答案】 - 2^4 × |1 - 7 / 6| + 9 / 4 × [( - 2 / 3)^2 - 2] = - 16 × 1 / 6 + 9 / 4 × (4 / 9 - 2) = - 16 × 1 / 6 + 9 / 4 × 4 / 9 - 9 / 4 × 2 = - 8 / 3 + 1 - 9 / 2 = - 5 / 3 - 9 / 2 = - 10 / 6 - 27 / 6 = - 37 / 6.",
+      "type": "计算题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "7f6d3696bea04da1d6b3764657355502",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2024-2025学年北京市西城外国语学校七年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "计算题",
+        "processing_timestamp": "2025-11-10T22:39:29.262776"
+      }
+    },
+    {
+      "id": "ac3bf192057279199864b3915ce23b57",
+      "content": "如图，为了估计池塘岸边A，B两点间的距离，小玥同学在池塘一侧选取一点O，测得OA = 12米，OB = 7米，则A，B间的距离不可能是()5米7.5米10米18.9米 A",
+      "answer": "",
+      "full_text": "如图，为了估计池塘岸边A，B两点间的距离，小玥同学在池塘一侧选取一点O，测得OA = 12米，OB = 7米，则A，B间的距离不可能是()5米7.5米10米18.9米 A 解：连接AB，根据三角形的三边关系可得12 - 7即5故选：A.根据三角形的三边关系定理三角形两边之和大于第三边，三角形的两边差小于第三边可得12 - 7此题主要考查了三角形的三边关系，关键是掌握第三边的范围是：大于已知的两边的差，而小于两边的和．",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "ac3bf192057279199864b3915ce23b57",
+        "exam_point": "初中数学",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市朝阳区陈经纶中学八年级（上）期中数学试卷",
+        "quality": "精品",
+        "question_type": "选择题",
+        "processing_timestamp": "2025-11-10T22:39:02.433208"
+      }
+    },
+    {
+      "id": "550b1835359e00537431f94e7532c300",
+      "content": "我国魏晋时期的数学家刘徽（263年左右）首创“割圆术”，所谓“割圆术”就是利用圆内接正多边形无限逼近圆来确定圆周率，刘徽计算出圆周率． 刘徽从正六边形开始分割圆，每次边数成倍增加，依次可得圆内接正十二边形，圆内接正二十四边形，…，割的越细，圆的内接正多边形就越接近圆．设圆的半径为R，圆内接正六边形的周长，计算；圆内接正十二边形的周长，计算；请写出圆内接正二十四边形的周长________，计算________．（参考数据：，）",
+      "answer": "",
+      "full_text": "我国魏晋时期的数学家刘徽（263年左右）首创“割圆术”，所谓“割圆术”就是利用圆内接正多边形无限逼近圆来确定圆周率，刘徽计算出圆周率． 刘徽从正六边形开始分割圆，每次边数成倍增加，依次可得圆内接正十二边形，圆内接正二十四边形，…，割的越细，圆的内接正多边形就越接近圆．设圆的半径为R，圆内接正六边形的周长，计算；圆内接正十二边形的周长，计算；请写出圆内接正二十四边形的周长________，计算________．（参考数据：，）",
+      "type": "填空题",
+      "difficulty": "一般",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "550b1835359e00537431f94e7532c300",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市西城区北京四中2022~2023学年九年级下学期数学月考试试卷（3月）",
+        "quality": "精品",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:04.613678"
+      }
+    },
+    {
+      "id": "3b40a85e9f7664876e4e86d8ac78fc3e",
+      "content": "9的算术平方根是（ ） 3 - 3 ± 3 ± 1 / 3 A",
+      "answer": "【答案】3^2 = 9，9的算术平方根是3.故选：A.",
+      "full_text": "9的算术平方根是（ ） 3 - 3 ± 3 ± 1 / 3 A 【答案】3^2 = 9，9的算术平方根是3.故选：A.",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "3b40a85e9f7664876e4e86d8ac78fc3e",
+        "exam_point": "算术平方根",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市海淀区中关村中学七年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:20.107059"
+      }
+    },
+    {
+      "id": "99802cb3af20b2e57537223ad65662fb",
+      "content": "如图,数轴上,下列各数是无理数且表示的点在线段AB上的是（ ） 0 √2 - 1 [3] - 9 π B",
+      "answer": "【答案】0是有理数，不符合题意.√2 - 1≈ 0.414，是无理数且在线段AB上.[3] - 9≈ - 2.0801，π ≈ 3.14都是无理数但都不在线段AB上.所以只有√2 - 1符合题意.故选：B.",
+      "full_text": "如图,数轴上,下列各数是无理数且表示的点在线段AB上的是（ ） 0 √2 - 1 [3] - 9 π B 【答案】0是有理数，不符合题意.√2 - 1≈ 0.414，是无理数且在线段AB上.[3] - 9≈ - 2.0801，π ≈ 3.14都是无理数但都不在线段AB上.所以只有√2 - 1符合题意.故选：B.",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "99802cb3af20b2e57537223ad65662fb",
+        "exam_point": "实数",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市朝阳区日坛中学七年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:32.898166"
+      }
+    },
+    {
+      "id": "c575b30db5b137391705780bd068af75",
+      "content": "若2 / x + 2在实数范围内有意义,则实数x的取值范围是______.",
+      "answer": "【答案】2 / x + 2在实数范围内有意义，x + 2≠0，即x≠ - 2.故答案为：x≠ - 2.",
+      "full_text": "若2 / x + 2在实数范围内有意义,则实数x的取值范围是______. 【答案】2 / x + 2在实数范围内有意义，x + 2≠0，即x≠ - 2.故答案为：x≠ - 2.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "c575b30db5b137391705780bd068af75",
+        "exam_point": "分式有意义的条件",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市海淀区清华附中九年级（下）月考数学试卷（4月份）",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:39.192282"
+      }
+    },
+    {
+      "id": "232e053493eb648156be0b2692592eaf",
+      "content": "对于平面直角坐标系xOy中的直线l：y = 3 / 4x + b与矩形OABC给出如下定义：设直线l与坐标轴交于点M，N(M,N不重合)，直线y = 3 / 4x - b与矩形OABC的两边交于点P，Q(P,Q不重合)，称线段MN，PQ的较小值为直线l的关联距离，记作d_1.特别地，当时MN = PQ时，d_1 = MN = PQ.已知A(6,0)，B(6,3)，C(0,3).(1)若b = 3，则MN = ______，PQ = ______；(2)若d_1 = 5 / 3，b>0，则b的值为 ______；(3)若b 1或",
+      "answer": "5 1或",
+      "full_text": "对于平面直角坐标系xOy中的直线l：y = 3 / 4x + b与矩形OABC给出如下定义：设直线l与坐标轴交于点M，N(M,N不重合)，直线y = 3 / 4x - b与矩形OABC的两边交于点P，Q(P,Q不重合)，称线段MN，PQ的较小值为直线l的关联距离，记作d_1.特别地，当时MN = PQ时，d_1 = MN = PQ.已知A(6,0)，B(6,3)，C(0,3).(1)若b = 3，则MN = ______，PQ = ______；(2)若d_1 = 5 / 3，b>0，则b的值为 ______；(3)若b 1或 5 1或 解：(1)∵b = 3，∴y = 3 / 4x + 3，令x = 0则y = 3；令y = 0则x = - 4，∴M(0,3)，N( - 4,0)，∴MN = √3^2 + 4^2 = 5，∵直线PQ：y = 3 / 4x - 3，∴当y = 0时，x = 4，当x = 6时y = 3 / 2，∴P(4,0)，Q(6,3 / 2)，∴PQ = √2^2 + (3 / 2)^2 = 5 / 2，故答案为：5，5 / 2；(2)若MN = d_1 = 5 / 3，∵直线l：y = 3 / 4x + b，当x = 0时，y = b，当y = 0时，x = - 4 / 3b，∴M(0,b)，N( - 4 / 3b,0)，∴MN = √b^2 + ( - 4 / 3b)^2 = 5 / 3b = 5 / 3，∴b = 1，此时，PQ：y = 3 / 4x - 1，当y = 0时，x = 4 / 3，当y = 3时，x = 16 / 3，∴P(4 / 3,0)，Q(16 / 3,3)，∴PQ = √(16 / 3 - 4 / 3)^2 + 3^2 = 5>MN，符合题意；若PQ = d_1 = 5 / 3，则直线与矩形的交点在OA，AB上，∵直线PQ：y = 3 / 4x - b，当y = 0时，x = 4 / 3b，当x = 6时，y = 9 / 2 - b，∴P(4 / 3b,0)，Q(6,9 / 2 - b)，∴PQ = √(6 - 4 / 3b)^2 + (9 / 2 - b)^2 = 5 / 3，解得b = 7 / 2，此时直线l的解析式为：y = 3 / 4x + 7 / 2，y = 0时，x = 14 / 3，当x = 0时，y = 7 / 2，∴M(0,7 / 2)，N(14 / 3,0)，∴MN = √(7 / 2)^2 + (14 / 3)^2 = 35 / 6>5 / 3，符合题意，故答案为：1或7 / 2；(3)∵b∴PQ交矩形必在OC，BC上，∵直线PQ的解析式为：y = 3 / 4x - b，当x = 0时，y = - b，当y = 3时，x = 4 / 3b + 4，∴P(0, - b)，Q(4 / 3b + 4,3)，∴PQ = √(4 / 3b + 4)^2 + (3 + b)^2 = 5 / 3b + 5，由(2)得，M(0,b)，N( - 4 / 3b,0)，∴MN = √b^2 + ( - 4 / 3b)^2 = - 5 / 3b，∴当MN = PQ时，d_1有最大值，即5 / 3b + 5 = - 5 / 3b，解得b = - 3 / 2，∴d_1最大值为5 / 2，此时P(0,3 / 2)，Q(2,3)，M(0, - 3 / 2)，N(2,0)，∴四边形PQNM是平行四边形，∴对角线的交点为P，N的中点，即(2 + 0 / 2,3 / 2 + 02)，∴对角线交点为(1,3 / 4)，综上所述，d_1最大值为5 / 2，对角线交点为(1,3 / 4).(1)当b = 3时，分别根据直线解析式求出M点N点的坐标，P点和Q点的坐标，进而求出MN和PQ即可；(2)若d_1 = 5 / 3，则分MN = 5 / 3和PQ = 5 / 3两种情况分别计算b的值即可；(3)若b本题主要考查一次函数的图象和性质，熟练掌握一次函数的图象和性质，平行四边形的性质等知识是解题的关键．",
+      "type": "解答题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "232e053493eb648156be0b2692592eaf",
+        "exam_point": "一次函数综合",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2021-2022学年北京市朝阳区八年级（下）期末数学试卷",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:38:53.511080"
+      }
+    },
+    {
+      "id": "2df8d54d6414ee8b53f491cbdc0877c5",
+      "content": "如图,若ABC≌DFE,AC = 6,GE = 4,则DG的长为（ ） 2 3 4 5 A",
+      "answer": "【答案】ABC≌DFE，DE = AC = 6，DG = DE - GE = 6 - 4 = 2，故选：A.",
+      "full_text": "如图,若ABC≌DFE,AC = 6,GE = 4,则DG的长为（ ） 2 3 4 5 A 【答案】ABC≌DFE，DE = AC = 6，DG = DE - GE = 6 - 4 = 2，故选：A.",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "2df8d54d6414ee8b53f491cbdc0877c5",
+        "exam_point": "平行四边形的性质",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2024-2025学年北京市通州区八年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:18.351276"
+      }
+    },
+    {
+      "id": "0efc6a53c6c7c190d3d179c6edc9646c",
+      "content": "解方程组：1 / 2x + 3y = - 6，x + 2y = 4. 解：，由②，可得：x = 4 - 2y③，③代入①，可得：（4 - 2y） + 3y = - 6，解得y = - 4，把y = - 4代入③，可得：x = 4 - 2×（ - 4） = 12，∴原方程组的解是．",
+      "answer": "解：，由②，可得：x = 4 - 2y③，③代入①，可得：（4 - 2y） + 3y = - 6，解得y = - 4，把y = - 4代入③，可得：x = 4 - 2×（ - 4） = 12，∴原方程组的解是．",
+      "full_text": "解方程组：1 / 2x + 3y = - 6，x + 2y = 4. 解：，由②，可得：x = 4 - 2y③，③代入①，可得：（4 - 2y） + 3y = - 6，解得y = - 4，把y = - 4代入③，可得：x = 4 - 2×（ - 4） = 12，∴原方程组的解是． 解：，由②，可得：x = 4 - 2y③，③代入①，可得：（4 - 2y） + 3y = - 6，解得y = - 4，把y = - 4代入③，可得：x = 4 - 2×（ - 4） = 12，∴原方程组的解是． 应用代入消元法，求出方程组的解即可．此题主要考查了解二元一次方程组的方法，注意代入消元法和加减消元法的应用．",
+      "type": "解答题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "0efc6a53c6c7c190d3d179c6edc9646c",
+        "exam_point": "灵活选择解法解二元一次方程(组)",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2021-2022学年北京三十九中七年级（下）期中数学试卷",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:38:56.262696"
+      }
+    },
+    {
+      "id": "d967662029695f14b783eb096920560d",
+      "content": "不透明袋子中装有无差别的两个小球，分别写有“问天”和“梦天”．随机取出一个小球后，放回并摇匀，再随机取出一个小球，则两次都取到写有“问天”的小球的概率为________．",
+      "answer": "",
+      "full_text": "不透明袋子中装有无差别的两个小球，分别写有“问天”和“梦天”．随机取出一个小球后，放回并摇匀，再随机取出一个小球，则两次都取到写有“问天”的小球的概率为________．",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "d967662029695f14b783eb096920560d",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市西城区北京师范大学第二附属中学西城实验学校2022~2023学年九年级下学期数学落实2试卷",
+        "quality": "精品",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:04.596215"
+      }
+    },
+    {
+      "id": "d5e96cbe0869c132a2f92306c67f56e6",
+      "content": "已知有理数a,b,c在数轴上的对应点如图所示: (1)______0,______0,______0；(2)化简:．",
+      "answer": "【答案】【解析】",
+      "full_text": "已知有理数a,b,c在数轴上的对应点如图所示: (1)______0,______0,______0；(2)化简:． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "d5e96cbe0869c132a2f92306c67f56e6",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市汇文中学教育集团2023-2024学年七年级上学期期中数学试题",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:41.395022"
+      }
+    },
+    {
+      "id": "dcd8446d48287a7d167b19b983b59584",
+      "content": "如图,每个小正方形的边长为1,ABC的各点都在网格的格点上,点D为AB的中点,则线段CD的长____.",
+      "answer": "【答案】根据勾股定理，AB = √1^2 + 5^2 = √26，BC = √2^2 + 2^2 = 2√2，AC = √3^2 + 3^2 = 3√2，AC^2 + BC^2 = AB^2 = 26，ABC是直角三角形，点D为AB的中点，CD = 1 / 2AB = 1 / 2 × √26 = √262.故答案为：√262.",
+      "full_text": "如图,每个小正方形的边长为1,ABC的各点都在网格的格点上,点D为AB的中点,则线段CD的长____. 【答案】根据勾股定理，AB = √1^2 + 5^2 = √26，BC = √2^2 + 2^2 = 2√2，AC = √3^2 + 3^2 = 3√2，AC^2 + BC^2 = AB^2 = 26，ABC是直角三角形，点D为AB的中点，CD = 1 / 2AB = 1 / 2 × √26 = √262.故答案为：√262.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "dcd8446d48287a7d167b19b983b59584",
+        "exam_point": "勾股定理",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京四十四中八年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:42.394549"
+      }
+    },
+    {
+      "id": "5f1a81e15df52ddc73af935b2f777326",
+      "content": "把2022个正整数1，2，3，4，…，2022按如图方式列成一个表，用图中阴影所示方式框住表中任意4个数，这四个数的和可能是()192190188186 A",
+      "answer": "",
+      "full_text": "把2022个正整数1，2，3，4，…，2022按如图方式列成一个表，用图中阴影所示方式框住表中任意4个数，这四个数的和可能是()192190188186 A 解：记右上角的一个数为x，∴另三个数用含x的式子表示为：x + 6，x + 12，x + 18.四个数的和为：x + (x + 6) + (x + 12) + (x + 18) = 4x + 36，A、4x + 36 = 192，解得：x = 39，符合题意；B、4x + 36 = 190，解得：x = 77 / 2，不符合题意；C、4x + 36 = 188，解得：x = 38，38是第六行第3个数，不可以用如图方式框住，不符合题意；D、4x + 36 = 186，解得：x = 75 / 2，不符合题意．故选：A.记右上角的一个数为x，通过图表可以得出这四个数之间的数量关系是相邻的两个数之间相差6，从而可以得出另三个数，将表示出的4个数相加，根据各选项建立方程求出其解即可判断．本题主要考查了一元一次方程的应用，要把实际问题抽象到解方程中来是解题关键．",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "5f1a81e15df52ddc73af935b2f777326",
+        "exam_point": "初中数学",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市朝阳区陈经纶中学七年级（上）期中数学试卷",
+        "quality": "精品",
+        "question_type": "选择题",
+        "processing_timestamp": "2025-11-10T22:39:03.583335"
+      }
+    },
+    {
+      "id": "35be01f82f26da84dde91758943ffc63",
+      "content": "阅读理解，回答问题：对于三个数a、b、c的平均数，最小的数都可以给出符号来表示，我们规定表示a，b，c这三个数的平均数，表示a，b，c这三个数中最小的数，表示a，b，c这三个数中最大的数．例如：，；，．(1)请填空： ；若，， (2)若，求x的取值范围；(3)若，求x的值．",
+      "answer": "",
+      "full_text": "阅读理解，回答问题：对于三个数a、b、c的平均数，最小的数都可以给出符号来表示，我们规定表示a，b，c这三个数的平均数，表示a，b，c这三个数中最小的数，表示a，b，c这三个数中最大的数．例如：，；，．(1)请填空： ；若，， (2)若，求x的取值范围；(3)若，求x的值．",
+      "type": "解答题",
+      "difficulty": "一般",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "35be01f82f26da84dde91758943ffc63",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市通州区第二中学2022~2023学年七年级下学期第一次月考数学试卷",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:39:04.569910"
+      }
+    },
+    {
+      "id": "f5e55d9121a484471d97dc7a4bfdaea4",
+      "content": "在ABC中，∠BAC = 120°，AB = AC，AD为ABC的中线，点E是射线AD上一动点，连接CE，作∠CEM = 60°，射线EM与射线BA交于点F.(1)如图1，当点E与点D重合时，求证：AB = 2AF；(2)如图2，当点E在线段AD上，且与点A，D不重合时，①依题意，补全图形；②用等式表示线段AB，AF，AE之间的数量关系，并证明．(3)当点E在线段AD的延长线上，且ED≠AD时，直接写出用等式表示的线段AB，AF，AE之间的数量关系． （1）证明：∵AB = AC，AD为△ABC的中线，∴AD⊥BC，∠B = ∠C．∴∠ADB = ∠ADC = 90°．∵∠BAC = 120°，∴∠B = 30°，∠CAF = ∠BAD = ∠CAD = 60°．∴AB = 2AD．∵∠CDF = 60°，∠DAF = 120°，∴∠AFD = ∠ADF = 30°．∴AD = AF．∴AB = 2AF．（2）解：①补全图形如图；②AB = AF + AE．证明：在AC上截取AG = AE，连接EG．∵∠BAC = 120°，AB = AC，AD为△ABC中线，∴∠DAB = ∠DAC = 60°．∴△AEG是等边三角形，∠EAF = 120°．∴EG = AE，∠AGE = ∠AEG = 60°．∴∠EGC = 120°．∴∠EAF = ∠EGC．∵∠AEG = ∠CEF = 60°，∴∠AEF = ∠GEC．在△AEF和△GEC中，，∴△AEF≌△GEC（ASA）．∴AF = GC．∵AC = AG + GC，∴AB = AE + AF．（3）方法同（2），当ED＜AD时，AB = AE + AF；当AD＜ED≤3AD时，AB = AE−AF．",
+      "answer": "（1）证明：∵AB = AC，AD为△ABC的中线，∴AD⊥BC，∠B = ∠C．∴∠ADB = ∠ADC = 90°．∵∠BAC = 120°，∴∠B = 30°，∠CAF = ∠BAD = ∠CAD = 60°．∴AB = 2AD．∵∠CDF = 60°，∠DAF = 120°，∴∠AFD = ∠ADF = 30°．∴AD = AF．∴AB = 2AF．（2）解：①补全图形如图；②AB = AF + AE．证明：在AC上截取AG = AE，连接EG．∵∠BAC = 120°，AB = AC，AD为△ABC中线，∴∠DAB = ∠DAC = 60°．∴△AEG是等边三角形，∠EAF = 120°．∴EG = AE，∠AGE = ∠AEG = 60°．∴∠EGC = 120°．∴∠EAF = ∠EGC．∵∠AEG = ∠CEF = 60°，∴∠AEF = ∠GEC．在△AEF和△GEC中，，∴△AEF≌△GEC（ASA）．∴AF = GC．∵AC = AG + GC，∴AB = AE + AF．（3）方法同（2），当ED＜AD时，AB = AE + AF；当AD＜ED≤3AD时，AB = AE−AF．",
+      "full_text": "在ABC中，∠BAC = 120°，AB = AC，AD为ABC的中线，点E是射线AD上一动点，连接CE，作∠CEM = 60°，射线EM与射线BA交于点F.(1)如图1，当点E与点D重合时，求证：AB = 2AF；(2)如图2，当点E在线段AD上，且与点A，D不重合时，①依题意，补全图形；②用等式表示线段AB，AF，AE之间的数量关系，并证明．(3)当点E在线段AD的延长线上，且ED≠AD时，直接写出用等式表示的线段AB，AF，AE之间的数量关系． （1）证明：∵AB = AC，AD为△ABC的中线，∴AD⊥BC，∠B = ∠C．∴∠ADB = ∠ADC = 90°．∵∠BAC = 120°，∴∠B = 30°，∠CAF = ∠BAD = ∠CAD = 60°．∴AB = 2AD．∵∠CDF = 60°，∠DAF = 120°，∴∠AFD = ∠ADF = 30°．∴AD = AF．∴AB = 2AF．（2）解：①补全图形如图；②AB = AF + AE．证明：在AC上截取AG = AE，连接EG．∵∠BAC = 120°，AB = AC，AD为△ABC中线，∴∠DAB = ∠DAC = 60°．∴△AEG是等边三角形，∠EAF = 120°．∴EG = AE，∠AGE = ∠AEG = 60°．∴∠EGC = 120°．∴∠EAF = ∠EGC．∵∠AEG = ∠CEF = 60°，∴∠AEF = ∠GEC．在△AEF和△GEC中，，∴△AEF≌△GEC（ASA）．∴AF = GC．∵AC = AG + GC，∴AB = AE + AF．（3）方法同（2），当ED＜AD时，AB = AE + AF；当AD＜ED≤3AD时，AB = AE−AF． （1）证明：∵AB = AC，AD为△ABC的中线，∴AD⊥BC，∠B = ∠C．∴∠ADB = ∠ADC = 90°．∵∠BAC = 120°，∴∠B = 30°，∠CAF = ∠BAD = ∠CAD = 60°．∴AB = 2AD．∵∠CDF = 60°，∠DAF = 120°，∴∠AFD = ∠ADF = 30°．∴AD = AF．∴AB = 2AF．（2）解：①补全图形如图；②AB = AF + AE．证明：在AC上截取AG = AE，连接EG．∵∠BAC = 120°，AB = AC，AD为△ABC中线，∴∠DAB = ∠DAC = 60°．∴△AEG是等边三角形，∠EAF = 120°．∴EG = AE，∠AGE = ∠AEG = 60°．∴∠EGC = 120°．∴∠EAF = ∠EGC．∵∠AEG = ∠CEF = 60°，∴∠AEF = ∠GEC．在△AEF和△GEC中，，∴△AEF≌△GEC（ASA）．∴AF = GC．∵AC = AG + GC，∴AB = AE + AF．（3）方法同（2），当ED＜AD时，AB = AE + AF；当AD＜ED≤3AD时，AB = AE−AF． (1)由等腰三角形的性质得出AD⊥BC，∠B = ∠C.证出AD = AF.则可得出结论；(2)①由题意画出图形即可；②在AC上截取AG = AE，连接EG.证明AEF≌GEC(ASA).由全等三角形的性质得出AF = GC.则可得出结论；(3)方法同(2)可得出结论．本题是三角形综合题，主要考查了等边三角形的性质，全等三角形的判定和性质，等腰三角形的性质，构造全等三角形和直角三角形是解本题的关键．",
+      "type": "解答题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "f5e55d9121a484471d97dc7a4bfdaea4",
+        "exam_point": "三角形综合",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2021-2022学年北京市西城区八年级（上）期末数学试卷",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:38:44.502694"
+      }
+    },
+    {
+      "id": "7f706313bd8b7774aa8a969ecc930adf",
+      "content": "已知的平方根是,的立方根是4．(1)求m、n的值．(2)求的算术平方根．",
+      "answer": "【答案】【解析】",
+      "full_text": "已知的平方根是,的立方根是4．(1)求m、n的值．(2)求的算术平方根． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "7f706313bd8b7774aa8a969ecc930adf",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市第一七一中学2022-2023学年七年级下学期期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:29.263317"
+      }
+    },
+    {
+      "id": "f6862e1de7b2d765fc82bde564237caa",
+      "content": "已知关于x的一元二次方程x^2 - (m + 1)x + 2m - 2 = 0.(1)求证:无论m取何值,方程总有两个实数根；(2)如果此方程有一个根小于1,求m的取值范围.",
+      "answer": "【答案】(1)证明：a = 1，b = - (m + 1)，c = 2m - 2，Δ = [ - (m + 1)]^2 - 4(2m - 2) = m^2 + 2m + 1 - 8m + 8 = m^2 - 6m + 9 = (m - 3)^2，无论m为何值，总有(m - 3)^2≥slant 0，无论m为何值，方程总有两个实数根；(2)原方程可化为(x + 2)(x + m - 1) = 0解得：x_1 = - m + 1，x_2 = - 2，方程有一个根小于1，且 - 2 1， - m + 1≥slant 1，m≤slant 0.",
+      "full_text": "已知关于x的一元二次方程x^2 - (m + 1)x + 2m - 2 = 0.(1)求证:无论m取何值,方程总有两个实数根；(2)如果此方程有一个根小于1,求m的取值范围. 【答案】(1)证明：a = 1，b = - (m + 1)，c = 2m - 2，Δ = [ - (m + 1)]^2 - 4(2m - 2) = m^2 + 2m + 1 - 8m + 8 = m^2 - 6m + 9 = (m - 3)^2，无论m为何值，总有(m - 3)^2≥slant 0，无论m为何值，方程总有两个实数根；(2)原方程可化为(x + 2)(x + m - 1) = 0解得：x_1 = - m + 1，x_2 = - 2，方程有一个根小于1，且 - 2 1， - m + 1≥slant 1，m≤slant 0.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "f6862e1de7b2d765fc82bde564237caa",
+        "exam_point": "根的判别式",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2024-2025学年北京市海淀区中关村中学九年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:45.990594"
+      }
+    },
+    {
+      "id": "9e57ecd4b4758aa6e41d9a44194ea38d",
+      "content": "在平面直角坐标系中,点在抛物线上,当时,下列说法一定正确的是( )A．若,则B．若,则C．若,则D．若,则",
+      "answer": "【答案】【解析】",
+      "full_text": "在平面直角坐标系中,点在抛物线上,当时,下列说法一定正确的是( )A．若,则B．若,则C．若,则D．若,则 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "9e57ecd4b4758aa6e41d9a44194ea38d",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京海淀区北京市十一学校2022-2023学年九年级上学期期末数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:33.594596"
+      }
+    },
+    {
+      "id": "69fac619e7c4a0f772c0cba84cca2576",
+      "content": "如图，AC是正方形ABCD的对角线，点P在AC上，点E在边AD上，作∠EPF = 90°，PF与射线AB交于点F.(1)依题意补全图形；(2)用等式表示线段PE与PF之间的数量关系，并证明；(3)直接写出线段AE，AP和AF之间的数量关系．",
+      "answer": "",
+      "full_text": "如图，AC是正方形ABCD的对角线，点P在AC上，点E在边AD上，作∠EPF = 90°，PF与射线AB交于点F.(1)依题意补全图形；(2)用等式表示线段PE与PF之间的数量关系，并证明；(3)直接写出线段AE，AP和AF之间的数量关系． (1)依题意补全图形即可；(2)过点P作PM⊥AD于点M，PN⊥AB于点N，证出四边形PMAN是正方形，得出∠MPN = 90°，证明PME≌PNF(AAS)，由全等三角形的性质得出PE = PF；(3)由全等三角形的性质及等腰直角三角形的性质可得出结论．本题是四边形综合题目，考查了正方形的性质，角平分线的性质，等腰直角三角形的性质，全等三角形的判定与性质等知识，解题的关键是正确作出辅助线，寻找全等三角形解决问题．",
+      "type": "解答题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "69fac619e7c4a0f772c0cba84cca2576",
+        "exam_point": "四边形综合",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2021-2022学年北京市顺义区八年级（下）期末数学试卷",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:39:02.065565"
+      }
+    },
+    {
+      "id": "3b80e2ee7fd372e1effe080e5aefc33b",
+      "content": "已知:如图,在平面直角坐标系中,的顶点均在正方形网格的格点上．(1)作出关于x轴对称的图形,并写出点的坐标:(2)作出关于直线l（直线l上各点横坐标都为）对称的图形,并写出点的坐标；(3)在x轴上确定一点P,使最小．",
+      "answer": "【答案】【解析】",
+      "full_text": "已知:如图,在平面直角坐标系中,的顶点均在正方形网格的格点上．(1)作出关于x轴对称的图形,并写出点的坐标:(2)作出关于直线l（直线l上各点横坐标都为）对称的图形,并写出点的坐标；(3)在x轴上确定一点P,使最小． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "3b80e2ee7fd372e1effe080e5aefc33b",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京工业大学实验学校2023-2024学年八年级上学期期中数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:20.130193"
+      }
+    },
+    {
+      "id": "2209414679685ef421488ac75d80220d",
+      "content": "若 = ,把实数在数轴上对应的点的位置表示出来,可能正确的是（ ）A．B．C．D．",
+      "answer": "【答案】【解析】",
+      "full_text": "若 = ,把实数在数轴上对应的点的位置表示出来,可能正确的是（ ）A．B．C．D． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "一般",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "2209414679685ef421488ac75d80220d",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市海淀区人大附中西山学校2022-2023学年七年级下学期月考数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:16.714451"
+      }
+    },
+    {
+      "id": "19a6e94eecbf428337093e2c9e6ffa65",
+      "content": "下列各组数值中,哪个是方程2x + y = 1的解（ ） {arraylx = 2 = 1. {arraylx = - 1 = 3. {arraylx = 1 = - 3. {arraylx = 2 = - 2. B",
+      "answer": "【答案】将{arraylx = 2 = 1.代入2x + y得：4 + 1 = 5≠1，A不符合题意.将{arraylx = - 1 = 3.代入2x + y得： - 2 + 3 = 1，B符合题意.将{arraylx = 1 = - 3.代入2x + y得：2 - 3 = - 1≠1，C不符合题意.将{arraylx = 2 = - 2.代入2x + y得：4 - 2 = 2≠1，D不符合题意，故选：B.",
+      "full_text": "下列各组数值中,哪个是方程2x + y = 1的解（ ） {arraylx = 2 = 1. {arraylx = - 1 = 3. {arraylx = 1 = - 3. {arraylx = 2 = - 2. B 【答案】将{arraylx = 2 = 1.代入2x + y得：4 + 1 = 5≠1，A不符合题意.将{arraylx = - 1 = 3.代入2x + y得： - 2 + 3 = 1，B符合题意.将{arraylx = 1 = - 3.代入2x + y得：2 - 3 = - 1≠1，C不符合题意.将{arraylx = 2 = - 2.代入2x + y得：4 - 2 = 2≠1，D不符合题意，故选：B.",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "19a6e94eecbf428337093e2c9e6ffa65",
+        "exam_point": "解二元一次方程组——代入消元法;解二元一次方程组",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市怀柔区七年级（下）期末数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:15.472230"
+      }
+    },
+    {
+      "id": "12585aef664b008d4b6faa5968566531",
+      "content": "如图,,,,则与之比为（ ）A．B．C．D．",
+      "answer": "【答案】【解析】",
+      "full_text": "如图,,,,则与之比为（ ）A．B．C．D． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "12585aef664b008d4b6faa5968566531",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "宁夏回族自治区北京师范大学银川学校2022-2023学年七年级上学期期末数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:14.497116"
+      }
+    },
+    {
+      "id": "11ef4833176fda37c2468fe9ef9fbd86",
+      "content": "列方程解应用题:饺子是中国传统食物,用一张小圆形面皮包馅制作而成,形如半月或元宝形（图1)；馅饼也是非常流行的一种美食,用一张大圆形面皮包馅制作而成,呈扁圆形（图2).元旦当天,小盛和爸爸、妈妈一起制作美味的饺子和馅饼,小盛向爸爸学习制作圆形面皮,一共制作了80张大小不同的圆形面皮（小面皮用作包饺子,大面皮用作包馅饼）,爸爸和妈妈一起包饺子和馅饼,正好用完所有制作的大小面皮,小盛发现饺子的数量比馅饼数量的4倍多5个.请你根据以上信息,求出所包饺子和馅饼各多少个.",
+      "answer": "【答案】设所包的馅饼有x个，则所包的饺子有(4x + 5)个，根据题意得x + 4x + 5 = 80，解得x = 15，所以，4x + 5 = 4 × 15 + 5 = 65，答：所包的饺子有65个，馅饼有15个.",
+      "full_text": "列方程解应用题:饺子是中国传统食物,用一张小圆形面皮包馅制作而成,形如半月或元宝形（图1)；馅饼也是非常流行的一种美食,用一张大圆形面皮包馅制作而成,呈扁圆形（图2).元旦当天,小盛和爸爸、妈妈一起制作美味的饺子和馅饼,小盛向爸爸学习制作圆形面皮,一共制作了80张大小不同的圆形面皮（小面皮用作包饺子,大面皮用作包馅饼）,爸爸和妈妈一起包饺子和馅饼,正好用完所有制作的大小面皮,小盛发现饺子的数量比馅饼数量的4倍多5个.请你根据以上信息,求出所包饺子和馅饼各多少个. 【答案】设所包的馅饼有x个，则所包的饺子有(4x + 5)个，根据题意得x + 4x + 5 = 80，解得x = 15，所以，4x + 5 = 4 × 15 + 5 = 65，答：所包的饺子有65个，馅饼有15个.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "11ef4833176fda37c2468fe9ef9fbd86",
+        "exam_point": "一元一次方程的应用",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市朝阳区陈经纶中学七年级（上）月考数学试卷（11月份）",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:14.429518"
+      }
+    },
+    {
+      "id": "715fd1d1f01553fcb0633d051f6e6c13",
+      "content": "计算:．",
+      "answer": "【答案】【解析】",
+      "full_text": "计算:． 【答案】【解析】",
+      "type": "计算题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "715fd1d1f01553fcb0633d051f6e6c13",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京工业大学实验学校2023-2024学年八年级上学期期中数学试题",
+        "quality": "",
+        "question_type": "计算题",
+        "processing_timestamp": "2025-11-10T22:39:27.301573"
+      }
+    },
+    {
+      "id": "e6ed1e8bb73a888e34b9294ff68c469b",
+      "content": "计算:（1）2√5 - √20 + √45.(2)√48 ÷ √3 - √1 / 2 × √8.",
+      "answer": "【答案】（1）2√5 - √20 + √45 = 2√5 - 2√5 + 3√5 = 3√5；(2)√48 ÷ √3 - √1 / 2 × √8 = √16 - √4 = 4 - 2 = 2.",
+      "full_text": "计算:（1）2√5 - √20 + √45.(2)√48 ÷ √3 - √1 / 2 × √8. 【答案】（1）2√5 - √20 + √45 = 2√5 - 2√5 + 3√5 = 3√5；(2)√48 ÷ √3 - √1 / 2 × √8 = √16 - √4 = 4 - 2 = 2.",
+      "type": "计算题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "e6ed1e8bb73a888e34b9294ff68c469b",
+        "exam_point": "二次根式的混合运算",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市海淀区八年级（下）期末数学试卷",
+        "quality": "",
+        "question_type": "计算题",
+        "processing_timestamp": "2025-11-10T22:39:43.735189"
+      }
+    },
+    {
+      "id": "224d4142aa5b2614e4abb9d0bb52bb92",
+      "content": "解不等式组{arrayl2x + 6≤5(x + 2) - 1＜2 / 3x.,并写出不等式组的所有整数解.",
+      "answer": "【答案】{arrayl2x + 6≤5(x + 2)&① - 1＜2 / 3x&②.，解不等式①，得：x≥slant - 4 / 3，解不等式②，得：x 3，该不等式组的解集是 - 4 / 3≤slant x 3，该不等式组的所有整数解是 - 1，0，1，2.",
+      "full_text": "解不等式组{arrayl2x + 6≤5(x + 2) - 1＜2 / 3x.,并写出不等式组的所有整数解. 【答案】{arrayl2x + 6≤5(x + 2)&① - 1＜2 / 3x&②.，解不等式①，得：x≥slant - 4 / 3，解不等式②，得：x 3，该不等式组的解集是 - 4 / 3≤slant x 3，该不等式组的所有整数解是 - 1，0，1，2.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "224d4142aa5b2614e4abb9d0bb52bb92",
+        "exam_point": "解一元一次不等式组",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京三十五中七年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:16.746366"
+      }
+    },
+    {
+      "id": "78322bb5bc03dbfc1775644a4cd09f29",
+      "content": "在平面直角坐标系中，已知点，，，，连接，在线段，上作点M，使得最小，并求点M的坐标．在探索过程中，同学们提出了三种不同的方法，作法与图示如下表：方法①方法②方法③过点P作于点M，则点M为所求．作点P关于直线的对称点，连接交于点M，则点M为所求．过点P作于点C，过点Q作于点D，取中点M，则点M为所求．其中正确的方法是______（填写序号），点M的坐标是______．",
+      "answer": "",
+      "full_text": "在平面直角坐标系中，已知点，，，，连接，在线段，上作点M，使得最小，并求点M的坐标．在探索过程中，同学们提出了三种不同的方法，作法与图示如下表：方法①方法②方法③过点P作于点M，则点M为所求．作点P关于直线的对称点，连接交于点M，则点M为所求．过点P作于点C，过点Q作于点D，取中点M，则点M为所求．其中正确的方法是______（填写序号），点M的坐标是______．",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "78322bb5bc03dbfc1775644a4cd09f29",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市东城区2022-2023学年八年级上学期期末数学试卷",
+        "quality": "精品",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:04.693684"
+      }
+    },
+    {
+      "id": "ff7e6eec01dedd4d098a9bcdf49c77c2",
+      "content": "下列选项中,具有相反意义的量是（ ） 气温上升5°和零下5° 胜2局和负4局 身高增加1cm和体重下降1kg 向上3cm和向右5cm B",
+      "answer": "【答案】A、气温上升5°和零下5°不是一对相反意义的量，故此选项不符合题意；B、胜2局和负4局是一对相反意义的量，故此选项符合题意；C、身高增加1cm和体重下降1kg不是一对相反意义的量，故此选项不符合题意；D、向上3cm和向右5cm不是一对相反意义的量，故此选项不符合题意.故选：B.",
+      "full_text": "下列选项中,具有相反意义的量是（ ） 气温上升5°和零下5° 胜2局和负4局 身高增加1cm和体重下降1kg 向上3cm和向右5cm B 【答案】A、气温上升5°和零下5°不是一对相反意义的量，故此选项不符合题意；B、胜2局和负4局是一对相反意义的量，故此选项符合题意；C、身高增加1cm和体重下降1kg不是一对相反意义的量，故此选项不符合题意；D、向上3cm和向右5cm不是一对相反意义的量，故此选项不符合题意.故选：B.",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "ff7e6eec01dedd4d098a9bcdf49c77c2",
+        "exam_point": "正数与负数",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2024-2025学年北京166中七年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:47.229179"
+      }
+    },
+    {
+      "id": "45b973174ea58f1a6123881f608afe55",
+      "content": "已知a = 2^40,b = 3^32,c = 4^24,则a、b、c的大小关系为（ ） a b c a c b b a c c b a B",
+      "answer": "【答案】a = 2^40 = (2^5)^8 = 32^8，b = 3^32 = (3^4)^8 = 81^8，c = 4^24 = (4^3)^8 = 64^8，又32 64 81，a c b.故选：B.",
+      "full_text": "已知a = 2^40,b = 3^32,c = 4^24,则a、b、c的大小关系为（ ） a b c a c b b a c c b a B 【答案】a = 2^40 = (2^5)^8 = 32^8，b = 3^32 = (3^4)^8 = 81^8，c = 4^24 = (4^3)^8 = 64^8，又32 64 81，a c b.故选：B.",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "45b973174ea58f1a6123881f608afe55",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京二十二中、二十一中联盟校八年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:21.471664"
+      }
+    },
+    {
+      "id": "2b0034e0cfda830362927f2cc5d48e0f",
+      "content": "解方程:x / x - 1 + 1 / x^2 - 1 = 1.",
+      "answer": "【答案】方程的两边同乘(x + 1)(x - 1)，得x(x + 1) + 1 = x^2 - 1，解得x = - 2.检验：把x = - 2代入(x + 1)(x - 1) = 3≠0.原方程的解为：x = - 2.",
+      "full_text": "解方程:x / x - 1 + 1 / x^2 - 1 = 1. 【答案】方程的两边同乘(x + 1)(x - 1)，得x(x + 1) + 1 = x^2 - 1，解得x = - 2.检验：把x = - 2代入(x + 1)(x - 1) = 3≠0.原方程的解为：x = - 2.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "2b0034e0cfda830362927f2cc5d48e0f",
+        "exam_point": "解二元一次方程组——代入消元法;解二元一次方程组",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京八中九年级（下）月考数学试卷（3月份）",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:17.955734"
+      }
+    },
+    {
+      "id": "5a6081c7e3e5b0397776d5a11e0876ad",
+      "content": "直角三角形的两条直角边的长分别为5和12,则斜边上的高为（ ） 60 / 13 13 / 2 6 13 A",
+      "answer": "【答案】直角三角形的两条直角边的长分别为5，12，斜边为√5^2 + 12^2 = 13，三角形的面积 = 1 / 2 × 5 × 12 = 1 / 2 × 13h(h为斜边上的高），h = 60 / 13.故选：A.",
+      "full_text": "直角三角形的两条直角边的长分别为5和12,则斜边上的高为（ ） 60 / 13 13 / 2 6 13 A 【答案】直角三角形的两条直角边的长分别为5，12，斜边为√5^2 + 12^2 = 13，三角形的面积 = 1 / 2 × 5 × 12 = 1 / 2 × 13h(h为斜边上的高），h = 60 / 13.故选：A.",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "5a6081c7e3e5b0397776d5a11e0876ad",
+        "exam_point": "勾股定理",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京四十四中八年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:24.350477"
+      }
+    },
+    {
+      "id": "f18de3f8dc7eca34a54fb72619d4898f",
+      "content": "请写出一个只含有x，y两个字母，次数为3，系数是负数的单项式______. - x2y（答案不唯一）",
+      "answer": "- x2y（答案不唯一）",
+      "full_text": "请写出一个只含有x，y两个字母，次数为3，系数是负数的单项式______. - x2y（答案不唯一） - x2y（答案不唯一） 解：由题意可得： - x^2y(答案不唯一).故答案为： - x^2y(答案不唯一).直接利用单项式的次数确定方法分析得出答案．此题主要考查了单项式，正确把握单项式次数确定方法是解题关键．",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "f18de3f8dc7eca34a54fb72619d4898f",
+        "exam_point": "单项式",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市石景山区京源学校七年级（上）期中数学试卷",
+        "quality": "精品",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:38:40.144135"
+      }
+    },
+    {
+      "id": "2a65ef6f9c85083e286682309e7e4953",
+      "content": "已知二次函数．(1)求该二次函数的图象与轴交点的坐标及对称轴．(2)抛物线过点，，，①判断：______0（填“＞”，“＜”或“＝”）；②若，，恰有一个点在轴下方，求的取值范围．",
+      "answer": "",
+      "full_text": "已知二次函数．(1)求该二次函数的图象与轴交点的坐标及对称轴．(2)抛物线过点，，，①判断：______0（填“＞”，“＜”或“＝”）；②若，，恰有一个点在轴下方，求的取值范围．",
+      "type": "解答题",
+      "difficulty": "一般",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "2a65ef6f9c85083e286682309e7e4953",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市西城区北京四中2022~2023学年九年级下学期数学月考试试卷（3月）",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:39:04.614809"
+      }
+    },
+    {
+      "id": "7d4c4efc03d87a86dfbb6eff7766a658",
+      "content": "2022年北京冬奥会即将召开，激起了人们对冰雪运动的极大热情．如图是某跳台滑雪训练场的横截面示意图，取某一位置的水平线为x轴，过跳台终点A作水平线的垂线为y轴，建立平面直角坐标系．图中的抛物线C_1：y = - 1 / 12x^2 + 7 / 6x + 1近似表示滑雪场地上的一座小山坡，某运动员从点O正上方4米处的A点滑出，滑出后沿一段抛物线C_2：y = - 1 / 8x^2 + bx + c运动．(1)当运动员运动到离A处的水平距离为4米时，离水平线的高度为8米，求抛物线C_2的函数解析式(不要求写出自变量x的取值范围)；(2)在(1)的条件下，当运动员运动水平线的水平距离为多少米时，运动员与小山坡的竖直距离为1米？ 解：（1）由题意可知抛物线C2：y = - x2 + bx + c过点（0，4）和（4，8），将其代入得：，解得：，∴抛物线C2的函数解析式为：y = - x2 + x + 4；（2）设运动员运动的水平距离为m米时，运动员与小山坡的竖直距离为1米，依题意得： - m2 + m + 4 - （ - m2 + m + 1） = 1，整理得：（m - 12）（m + 4） = 0，解得：m1 = 12，m2 = - 4（舍去），故运动员运动的水平距离为12米时，运动员与小山坡的竖直距离为1米．",
+      "answer": "解：（1）由题意可知抛物线C2：y = - x2 + bx + c过点（0，4）和（4，8），将其代入得：，解得：，∴抛物线C2的函数解析式为：y = - x2 + x + 4；（2）设运动员运动的水平距离为m米时，运动员与小山坡的竖直距离为1米，依题意得： - m2 + m + 4 - （ - m2 + m + 1） = 1，整理得：（m - 12）（m + 4） = 0，解得：m1 = 12，m2 = - 4（舍去），故运动员运动的水平距离为12米时，运动员与小山坡的竖直距离为1米．",
+      "full_text": "2022年北京冬奥会即将召开，激起了人们对冰雪运动的极大热情．如图是某跳台滑雪训练场的横截面示意图，取某一位置的水平线为x轴，过跳台终点A作水平线的垂线为y轴，建立平面直角坐标系．图中的抛物线C_1：y = - 1 / 12x^2 + 7 / 6x + 1近似表示滑雪场地上的一座小山坡，某运动员从点O正上方4米处的A点滑出，滑出后沿一段抛物线C_2：y = - 1 / 8x^2 + bx + c运动．(1)当运动员运动到离A处的水平距离为4米时，离水平线的高度为8米，求抛物线C_2的函数解析式(不要求写出自变量x的取值范围)；(2)在(1)的条件下，当运动员运动水平线的水平距离为多少米时，运动员与小山坡的竖直距离为1米？ 解：（1）由题意可知抛物线C2：y = - x2 + bx + c过点（0，4）和（4，8），将其代入得：，解得：，∴抛物线C2的函数解析式为：y = - x2 + x + 4；（2）设运动员运动的水平距离为m米时，运动员与小山坡的竖直距离为1米，依题意得： - m2 + m + 4 - （ - m2 + m + 1） = 1，整理得：（m - 12）（m + 4） = 0，解得：m1 = 12，m2 = - 4（舍去），故运动员运动的水平距离为12米时，运动员与小山坡的竖直距离为1米． 解：（1）由题意可知抛物线C2：y = - x2 + bx + c过点（0，4）和（4，8），将其代入得：，解得：，∴抛物线C2的函数解析式为：y = - x2 + x + 4；（2）设运动员运动的水平距离为m米时，运动员与小山坡的竖直距离为1米，依题意得： - m2 + m + 4 - （ - m2 + m + 1） = 1，整理得：（m - 12）（m + 4） = 0，解得：m1 = 12，m2 = - 4（舍去），故运动员运动的水平距离为12米时，运动员与小山坡的竖直距离为1米． (1)根据题意将点(0,4)和(4,8)代入C_2：y = - 1 / 8x^2 + bx + c求出b、c的值即可写出C_2的函数解析式；(2)设运动员运动的水平距离为m米时，运动员与小山坡的竖直距离为1米，依题意得： - 1 / 8m^2 + 3 / 2m + 4 - ( - 1 / 12m^2 + 7 / 6m + 1) = 1，解出m即可．本题考查二次函数的基本性质及其应用，熟练掌握二次函数的基本性质，并能将实际问题与二次函数模型相结合是解决本题的关键．",
+      "type": "解答题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "7d4c4efc03d87a86dfbb6eff7766a658",
+        "exam_point": "二次函数的应用",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市昌平区回天高未融合学区九年级（上）期中数学试卷",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:38:41.067489"
+      }
+    },
+    {
+      "id": "66c18e57e455bd7daabbc9c37c98bbed",
+      "content": "方程的解是________．",
+      "answer": "",
+      "full_text": "方程的解是________．",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "66c18e57e455bd7daabbc9c37c98bbed",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市东城区第一四二中学（宏志中学）2022--2023学年九年级数学下学期第一次综合练习试卷",
+        "quality": "精品",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:04.600593"
+      }
+    },
+    {
+      "id": "60e3af9588115c582055af0ca9b8b930",
+      "content": "在平面直角坐标系xOy中,ABC的三个顶点分别是A( - 2,0),B(0,4),C(3,0).(1)在所给的图中,画出这个平面直角坐标系；(2)点A经过平移后对应点为D(3, - 3),将ABC作同样的平移得到DEF,点B、C分别与点E、F对应,画出平移后的DEF；(3)在（2）的条件下,在坐标轴上找到点Q,使得DFQ的面积与ABC的面积相等,则ABC的面积为______,点Q的坐标为______.",
+      "answer": "【答案】（1）如图所示；(2)如图所示，DEF即为所求.(3)S_ABC = S_DEF = 1 / 2 × 5 × 4 = 10，而DEF与DFQ共底，点Q不可能在x轴上，且点Q在平行于DF、到DF的距离为4个单位长度的直线上，点Q坐标为(0,1)、(0, - 7)，故答案为：10，(0,1)、(0, - 7).",
+      "full_text": "在平面直角坐标系xOy中,ABC的三个顶点分别是A( - 2,0),B(0,4),C(3,0).(1)在所给的图中,画出这个平面直角坐标系；(2)点A经过平移后对应点为D(3, - 3),将ABC作同样的平移得到DEF,点B、C分别与点E、F对应,画出平移后的DEF；(3)在（2）的条件下,在坐标轴上找到点Q,使得DFQ的面积与ABC的面积相等,则ABC的面积为______,点Q的坐标为______. 【答案】（1）如图所示；(2)如图所示，DEF即为所求.(3)S_ABC = S_DEF = 1 / 2 × 5 × 4 = 10，而DEF与DFQ共底，点Q不可能在x轴上，且点Q在平行于DF、到DF的距离为4个单位长度的直线上，点Q坐标为(0,1)、(0, - 7)，故答案为：10，(0,1)、(0, - 7).",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "60e3af9588115c582055af0ca9b8b930",
+        "exam_point": "对称中的坐标变换",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京交大附中七年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:25.162267"
+      }
+    },
+    {
+      "id": "3cd9ae83cfa4107b22b30850fa9ee252",
+      "content": "在ABC中,AB AC,D,E是BC边上的两点,且BD BE,有下列四个推断:①若AD是ABC的高,则AE可能是ABC的中线；②若AD是ABC的中线,则AE不可能是ABC的高；③若AD是ABC的角平分线,则AE可能是ABC的中线；④若AD是ABC的高,则AE不可能是ABC的角平分线.上述推断中,所有正确结论的序号是______.",
+      "answer": "【答案】①AD是ABC的高，ADBC，ADB = ADE = 90°，BD BE.当AD = AE时，AE可能是ABC的中线，故①符合题意；②AD是ABC的中线，BD = CD，B≠C时，AE不可能是ABC的高，故②符合题意；③AD是ABC的角平分线，BAD = CAD，当AB = AC时，AE可能是ABC的中线，故③正符合题意；④AD是ABC的高，ADBC，ADB = ADE = 90°，当BAD = CAD时，AE可能是ABC的角平分线，故④不符合题意；故答案为：①②③.",
+      "full_text": "在ABC中,AB AC,D,E是BC边上的两点,且BD BE,有下列四个推断:①若AD是ABC的高,则AE可能是ABC的中线；②若AD是ABC的中线,则AE不可能是ABC的高；③若AD是ABC的角平分线,则AE可能是ABC的中线；④若AD是ABC的高,则AE不可能是ABC的角平分线.上述推断中,所有正确结论的序号是______. 【答案】①AD是ABC的高，ADBC，ADB = ADE = 90°，BD BE.当AD = AE时，AE可能是ABC的中线，故①符合题意；②AD是ABC的中线，BD = CD，B≠C时，AE不可能是ABC的高，故②符合题意；③AD是ABC的角平分线，BAD = CAD，当AB = AC时，AE可能是ABC的中线，故③正符合题意；④AD是ABC的高，ADBC，ADB = ADE = 90°，当BAD = CAD时，AE可能是ABC的角平分线，故④不符合题意；故答案为：①②③.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "3cd9ae83cfa4107b22b30850fa9ee252",
+        "exam_point": "全等三角形的判定",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市朝阳区八年级（上）期末数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:20.309607"
+      }
+    },
+    {
+      "id": "77bd039c31de3968994b706923547817",
+      "content": "如图,有一块直角三角形纸片,两直角边,,现将直角边沿直线折叠,使点C落在斜边上的点E处,试求的长．",
+      "answer": "【答案】【解析】",
+      "full_text": "如图,有一块直角三角形纸片,两直角边,,现将直角边沿直线折叠,使点C落在斜边上的点E处,试求的长． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "77bd039c31de3968994b706923547817",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "天津市北京师范大学静海附属学校2022-2023学年八年级下学期第一次月考数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:28.206942"
+      }
+    },
+    {
+      "id": "d3ba1f658b2c1b424a8f50a7d465b20e",
+      "content": "4a可以表示：一只小狗有4条腿，a只小狗有4a条腿，4a还可以表示 ______.",
+      "answer": "",
+      "full_text": "4a可以表示：一只小狗有4条腿，a只小狗有4a条腿，4a还可以表示 ______. 解：4a还可以表示：一本笔记本a元，4本笔记本共4a元，故答案为：一本笔记本a元，4本笔记本共4a元(答案不唯一).根据实际生活经验举例即可．本题主要考查列代数式，解题的关键是掌握在同一个式子或具体问题中，每一个字母只能代表一个量．",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "d3ba1f658b2c1b424a8f50a7d465b20e",
+        "exam_point": "初中数学",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市房山区七年级（上）期中数学试卷",
+        "quality": "精品",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:03.442994"
+      }
+    },
+    {
+      "id": "fca346c7ce4f6c36dc7296d70345beec",
+      "content": "写出一个比2√2大且比√17小的整数____.",
+      "answer": "【答案】2√2 = √8，而√8 √9 √16 √17，2√2 3 4 √17，故答案为：3或4.",
+      "full_text": "写出一个比2√2大且比√17小的整数____. 【答案】2√2 = √8，而√8 √9 √16 √17，2√2 3 4 √17，故答案为：3或4.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "fca346c7ce4f6c36dc7296d70345beec",
+        "exam_point": "估算无理数的大小",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2024-2025学年北京市昌平区回龙观东西学区八年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:46.847798"
+      }
+    },
+    {
+      "id": "98d93ca190425b288358b26f69cdb1dd",
+      "content": "对于实数x,[x]表示不小于x的最小整数,例如:[1] = 1,[2.5] = 3,点P(x,y)为第一象限中的点,将点P分别向上,向下平移[y]个单位得到点P_1,P_3；将点P分别向左,向右平移[x]个单位得到点P_2,P_4,我们称菱形P_1P_2P_3P_4叫做点P的\"伴随菱形\".例如:点(3,3 / 2）的伴随菱形是以点(3,7 / 2）,(0,3 / 2）,(3, - 1 / 2）,(6,3 / 2)构成的菱形.(1)在图中画出点A(3 / 2,1)的伴随菱形,该菱形的面积为______；(2)若点B(t,1)的伴随菱形与点A(3 / 2,1)的伴随菱形恰有3个公共点,求满足条件的t的最小值；(3)若点C(3 / 2,2)与点D(m,n)所对应的伴随菱形面积相同,且点D(m,n)在函数y = kx的图象上,直接写出k的取值范围.",
+      "answer": "【答案】（1）如图1中，菱形EFGH是点A(3 / 2，1)的伴随菱形，面积 = 1 / 2 × 4 × 2 = 4.故答案为4.(2)如图2中，当t = 1 / 2时，点B(1 / 2，1)的伴随菱形与点A的伴随菱形有3个公共点.t的最小值为1 / 2.(3)点C(3 / 2，2)的伴随菱形面积 = 1 / 2 × 4 × 4 = 8，点D(m,n)的伴随菱形面积 = 8，1 / 2 × 2[m]·2[n] = 8，[m]·[n] = 4，满足条件的点D(m,n)在第一象限或第三象限，点D在y = kx上，n = km，①当[m} = 1，[km] = 4时，由[km] = 4，可得3 km≤slant 4，3 / k m≤slant 4 / k，0 m≤slant 1，3 / k 1，k 3.②当[m] = 2，[km] = 2时，同法可得，1 m≤slant 2，1 / k m≤slant 2 / k，arrayl1 / k＜22 / k＞1.，解得1 / 2 k 2，③当[m] = 4，[km = 1时，同法可得3 m≤slant 4，0 m≤slant 1 / k，1 / k 3，k 0，0 k 1 / 3，综上所述，满足条件的k的值为：k 3或1 / 2 k 2或0 k 1 / 3.",
+      "full_text": "对于实数x,[x]表示不小于x的最小整数,例如:[1] = 1,[2.5] = 3,点P(x,y)为第一象限中的点,将点P分别向上,向下平移[y]个单位得到点P_1,P_3；将点P分别向左,向右平移[x]个单位得到点P_2,P_4,我们称菱形P_1P_2P_3P_4叫做点P的\"伴随菱形\".例如:点(3,3 / 2）的伴随菱形是以点(3,7 / 2）,(0,3 / 2）,(3, - 1 / 2）,(6,3 / 2)构成的菱形.(1)在图中画出点A(3 / 2,1)的伴随菱形,该菱形的面积为______；(2)若点B(t,1)的伴随菱形与点A(3 / 2,1)的伴随菱形恰有3个公共点,求满足条件的t的最小值；(3)若点C(3 / 2,2)与点D(m,n)所对应的伴随菱形面积相同,且点D(m,n)在函数y = kx的图象上,直接写出k的取值范围. 【答案】（1）如图1中，菱形EFGH是点A(3 / 2，1)的伴随菱形，面积 = 1 / 2 × 4 × 2 = 4.故答案为4.(2)如图2中，当t = 1 / 2时，点B(1 / 2，1)的伴随菱形与点A的伴随菱形有3个公共点.t的最小值为1 / 2.(3)点C(3 / 2，2)的伴随菱形面积 = 1 / 2 × 4 × 4 = 8，点D(m,n)的伴随菱形面积 = 8，1 / 2 × 2[m]·2[n] = 8，[m]·[n] = 4，满足条件的点D(m,n)在第一象限或第三象限，点D在y = kx上，n = km，①当[m} = 1，[km] = 4时，由[km] = 4，可得3 km≤slant 4，3 / k m≤slant 4 / k，0 m≤slant 1，3 / k 1，k 3.②当[m] = 2，[km] = 2时，同法可得，1 m≤slant 2，1 / k m≤slant 2 / k，arrayl1 / k＜22 / k＞1.，解得1 / 2 k 2，③当[m] = 4，[km = 1时，同法可得3 m≤slant 4，0 m≤slant 1 / k，1 / k 3，k 0，0 k 1 / 3，综上所述，满足条件的k的值为：k 3或1 / 2 k 2或0 k 1 / 3.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "98d93ca190425b288358b26f69cdb1dd",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市海淀区首都师大二附中八年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:32.798947"
+      }
+    },
+    {
+      "id": "09913438451e91b2dcdf3aedc6139bb3",
+      "content": "若代数式√x - 1有意义,则实数x的取值范围是______.",
+      "answer": "【答案】要使代数式√x - 1有意义，必须x - 1≥slant 0，解得：x≥slant 1.故答案为：x≥slant 1.",
+      "full_text": "若代数式√x - 1有意义,则实数x的取值范围是______. 【答案】要使代数式√x - 1有意义，必须x - 1≥slant 0，解得：x≥slant 1.故答案为：x≥slant 1.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "09913438451e91b2dcdf3aedc6139bb3",
+        "exam_point": "二次根式",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市人大附中八年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:13.255930"
+      }
+    },
+    {
+      "id": "f82b8505e9e729b652fa126934c36576",
+      "content": "若(a - 2)^0 = 1,则a需要满足的条件是______.",
+      "answer": "【答案】若(a - 2)^0 = 1，则a需要满足的条件是：a≠2.故答案为：a≠2.",
+      "full_text": "若(a - 2)^0 = 1,则a需要满足的条件是______. 【答案】若(a - 2)^0 = 1，则a需要满足的条件是：a≠2.故答案为：a≠2.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "f82b8505e9e729b652fa126934c36576",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市东城区东直门中学八年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:46.233566"
+      }
+    },
+    {
+      "id": "eb7b0b1a5d2b505e5ee6c8e0c1d620ea",
+      "content": "今年是中华人民共和国成立75周年,国庆期间一款主题为\"强国有我\"的纪念品深受欢迎.某商家将该款每件进价为20元的纪念品,按每件24元出售,每日可售出40件.经市场调查发现,这种纪念品每件涨价1元,日销售量会减少2件.(1)每件纪念品涨价多少元时,每日的利润为280元?(2)每件纪念品应涨价多少元,才能使每日利润最大,最大利润是多少元?",
+      "answer": "【答案】（1）设当涨价x元时，每日的利润为280元，则(x + 24 - 20)(40 - 2x) = 280，解得：x_1 = 6，x_2 = 10，答：每件纪念品涨价6元或10元时，每日的利润为280元；(2)设当涨价a元时，单日利润为W元，则W = (a + 24 - 20)(40 - 2a) = - 2(a - 8)^2 + 288，因为 - 2 0，抛物线开口向下，所以当a = 8时，W_最大 = 288，答：当每件纪念品应涨价8元，才能使每日利润最大，最大利润是288元.",
+      "full_text": "今年是中华人民共和国成立75周年,国庆期间一款主题为\"强国有我\"的纪念品深受欢迎.某商家将该款每件进价为20元的纪念品,按每件24元出售,每日可售出40件.经市场调查发现,这种纪念品每件涨价1元,日销售量会减少2件.(1)每件纪念品涨价多少元时,每日的利润为280元?(2)每件纪念品应涨价多少元,才能使每日利润最大,最大利润是多少元? 【答案】（1）设当涨价x元时，每日的利润为280元，则(x + 24 - 20)(40 - 2x) = 280，解得：x_1 = 6，x_2 = 10，答：每件纪念品涨价6元或10元时，每日的利润为280元；(2)设当涨价a元时，单日利润为W元，则W = (a + 24 - 20)(40 - 2a) = - 2(a - 8)^2 + 288，因为 - 2 0，抛物线开口向下，所以当a = 8时，W_最大 = 288，答：当每件纪念品应涨价8元，才能使每日利润最大，最大利润是288元.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "eb7b0b1a5d2b505e5ee6c8e0c1d620ea",
+        "exam_point": "二次函数的应用",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2024-2025学年北京市大兴区九年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:44.408080"
+      }
+    },
+    {
+      "id": "a1e5ec6d2a9bb4f8280009faf9f069b5",
+      "content": "我们规定用表示一对数对,给出如下定义:记,（其中,）,将与称为数对的一对\"和谐数对\"．例如:的一对\"和谐数对\"为和．(1)数对的一对\"和谐数对\"是________；(2)若数对的一对\"和谐数对\"相同,则的值为________；(3)若数对的一个\"和谐数对\"是,直接写出的值________．",
+      "answer": "【答案】【解析】",
+      "full_text": "我们规定用表示一对数对,给出如下定义:记,（其中,）,将与称为数对的一对\"和谐数对\"．例如:的一对\"和谐数对\"为和．(1)数对的一对\"和谐数对\"是________；(2)若数对的一对\"和谐数对\"相同,则的值为________；(3)若数对的一个\"和谐数对\"是,直接写出的值________． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "a1e5ec6d2a9bb4f8280009faf9f069b5",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市一零一中学2022-2023学年七年级下学期期中数学试题",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:34.101141"
+      }
+    },
+    {
+      "id": "a46162663679d8ff28e6a7361e67dd65",
+      "content": "如图为手的示意图,在各个手指间标记字母A、B、C、D．请你按图中箭头所指方向（即的方式）从A开始数连续的正整数1,2,3,4,⋯,请你寻找规律,指出当字母B第2023次出现时,恰好数到的数为（ ）A．6062B．6066C．6068D．6072",
+      "answer": "【答案】",
+      "full_text": "如图为手的示意图,在各个手指间标记字母A、B、C、D．请你按图中箭头所指方向（即的方式）从A开始数连续的正整数1,2,3,4,⋯,请你寻找规律,指出当字母B第2023次出现时,恰好数到的数为（ ）A．6062B．6066C．6068D．6072 【答案】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "a46162663679d8ff28e6a7361e67dd65",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京师范大学附属实验中学2023-2024学年七年级上学期月考数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:34.473680"
+      }
+    },
+    {
+      "id": "c944a247df997179b85eb9c122bac05d",
+      "content": "如图，AD平分∠CAE，∠B = 30°，∠CAE = 144°，求∠ADB与∠ACD的度数．",
+      "answer": "",
+      "full_text": "如图，AD平分∠CAE，∠B = 30°，∠CAE = 144°，求∠ADB与∠ACD的度数． 根据角平分线的定义，由AD平分∠CAE，得∠EAD = 1 / 2∠EAC = 72°.根据三角形外角的性质，得∠EAD = ∠B + ∠ADB，故∠ADB = ∠EAD - ∠B = 42°.根据平角的定义，得∠CAE = 144°，那么∠BAC = 180° - ∠CAE = 36°.根据三角形外角的性质，得∠ACD = ∠B + ∠BAC = 30° + 36° = 66°.本题主要考查角平分线的定义、三角形外角的性质，熟练掌握角平分线的定义、三角形外角的性质是解决本题的关键．",
+      "type": "解答题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "c944a247df997179b85eb9c122bac05d",
+        "exam_point": "初中数学",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市朝阳区陈经纶中学八年级（上）期中数学试卷",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:39:02.493084"
+      }
+    },
+    {
+      "id": "c34d8602e7c2971d23ef143d016f2c8d",
+      "content": "在平面直角坐标系xOy中,点A(1, - 3)所在象限为（ ） 第一象限 第二象限 第三象限 第四象限 D",
+      "answer": "【答案】第四象限点的坐标特征是：横坐标为正，纵坐标都为负，点A(1, - 3)所在象限为：第四象限，故选：D.",
+      "full_text": "在平面直角坐标系xOy中,点A(1, - 3)所在象限为（ ） 第一象限 第二象限 第三象限 第四象限 D 【答案】第四象限点的坐标特征是：横坐标为正，纵坐标都为负，点A(1, - 3)所在象限为：第四象限，故选：D.",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "c34d8602e7c2971d23ef143d016f2c8d",
+        "exam_point": "平面直角坐标系",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市房山区八年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:38.866278"
+      }
+    },
+    {
+      "id": "46a7f37a22f1e379846cd9e6e1d69e24",
+      "content": "用方程或方程组解决问题:某校初一1班30名同学为\"希望工程\"捐款,共捐款300元,捐款情况如下表:捐款 / 元251015人数510表格中捐款5元和10元的人数被墨水污染了,问:捐5元和10元的人数各是多少?",
+      "answer": "【答案】设捐5元有x人，捐10元有y人，由题意得：{arrayl5x + 10y + 2 × 5 + 15 × 10 = 300 x + y = 30 - 5 - 10.，解得{arraylx = 2 y = 13.，答：捐5元有2人，捐10元有13人.",
+      "full_text": "用方程或方程组解决问题:某校初一1班30名同学为\"希望工程\"捐款,共捐款300元,捐款情况如下表:捐款 / 元251015人数510表格中捐款5元和10元的人数被墨水污染了,问:捐5元和10元的人数各是多少? 【答案】设捐5元有x人，捐10元有y人，由题意得：{arrayl5x + 10y + 2 × 5 + 15 × 10 = 300 x + y = 30 - 5 - 10.，解得{arraylx = 2 y = 13.，答：捐5元有2人，捐10元有13人.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "46a7f37a22f1e379846cd9e6e1d69e24",
+        "exam_point": "二元一次方程组的应用",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市昌平区双城融合学区七年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:21.642552"
+      }
+    },
+    {
+      "id": "a179d51a238951fc035001e5527514ad",
+      "content": "在“唱响春天，畅想未来”初一年级英语歌曲魅力展演中，参加活动的15个班级按照歌曲的类别被分为了四组依次出场，出场顺序表如下：分组 / 出场顺序123456第1组 / 2班13班1班12班11班10班第2组 / 5班8班3班9班 第3组 / 6班15班 第4组 / 4班7班14班 如果用作为3班的出场序号，那么出场序号为的班级是（ ）A．12班B．14班C．4班D．11班",
+      "answer": "",
+      "full_text": "在“唱响春天，畅想未来”初一年级英语歌曲魅力展演中，参加活动的15个班级按照歌曲的类别被分为了四组依次出场，出场顺序表如下：分组 / 出场顺序123456第1组 / 2班13班1班12班11班10班第2组 / 5班8班3班9班 第3组 / 6班15班 第4组 / 4班7班14班 如果用作为3班的出场序号，那么出场序号为的班级是（ ）A．12班B．14班C．4班D．11班",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "a179d51a238951fc035001e5527514ad",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市中国人民大学附属中学本部2022-2023学年七年级下学期3月月考数学试卷",
+        "quality": "精品",
+        "question_type": "选择题",
+        "processing_timestamp": "2025-11-10T22:39:04.578672"
+      }
+    },
+    {
+      "id": "137c1db26c3fddb75da81455e52fe1b9",
+      "content": "截至2021年12月31日,长江干流六座梯级水电站全年累计发电量达2628.83亿千瓦时,相当于减排二氧化碳约2.2亿吨.将262883000000用科学记数法表示应为（ ） 26.2883 × 10^10 2.62883 × 10^11 2.62883 × 10^12 0.262883 × 10^12 B",
+      "answer": "【答案】262883000000 = 2.62883 × 10^11.故选：B.",
+      "full_text": "截至2021年12月31日,长江干流六座梯级水电站全年累计发电量达2628.83亿千瓦时,相当于减排二氧化碳约2.2亿吨.将262883000000用科学记数法表示应为（ ） 26.2883 × 10^10 2.62883 × 10^11 2.62883 × 10^12 0.262883 × 10^12 B 【答案】262883000000 = 2.62883 × 10^11.故选：B.",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "137c1db26c3fddb75da81455e52fe1b9",
+        "exam_point": "科学记数法——表示较大的数",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京三十五中九年级（下）月考数学试卷（4月份）",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:14.632759"
+      }
+    },
+    {
+      "id": "a13b0f67086578b725eccbf736c223ef",
+      "content": "如图,在ABC中,AD为BC边上的中线,在DA延长线上找一点F,使得CF = AB.(1)求证:F = BAD；完成下面的证明过程:证明:过点C作CG∥AB,交AD的延长线于点G.如图2,G = BAD,AD为BC边上的中线,BD = CD.在ADB和GDC中,{arrayl∠BAD = ∠G∠ADB = ∠GDC BD = CD.,ADB≌GDC(AAS).______.又CF = AB,______.______.G = BAD,F = BAD.(2)过点C作CEAD于点E,如图3.用等式表示线段AF、DE之间的数量关系,并证明.",
+      "answer": "【答案】证明：（1）过点C作CG∥AB，交AD的延长线于点G.如图2，G = BAD，AD为BC边上的中线，BD = CD.在ADB和GDC中，{arrayl∠BAD = ∠G∠ADB = ∠GDC BD = CD.，ADB≌GDC(AAS).AB = CG，又CF = AB，CF = CG，G = F，G = BAD，F = BAD；故答案为：AB = CG，CF = CG，G = F；(2)过B作BHAD于H，CEAD，CED = BHD = 90°，AD为BC边上的中线，BD = CD，在ADB和GDC中，{arrayl∠CED = ∠BHD∠CDE = ∠BDH = CD.，ADB≌GDC(AAS)，BH = CE，DH = DE，在RtABH与RtFCE中，{arraylBH = CE = CF.，RtABH≌RtFCE(HL)，EF = AH，EF - AE = AH - AE，AF = EH = 2DE.",
+      "full_text": "如图,在ABC中,AD为BC边上的中线,在DA延长线上找一点F,使得CF = AB.(1)求证:F = BAD；完成下面的证明过程:证明:过点C作CG∥AB,交AD的延长线于点G.如图2,G = BAD,AD为BC边上的中线,BD = CD.在ADB和GDC中,{arrayl∠BAD = ∠G∠ADB = ∠GDC BD = CD.,ADB≌GDC(AAS).______.又CF = AB,______.______.G = BAD,F = BAD.(2)过点C作CEAD于点E,如图3.用等式表示线段AF、DE之间的数量关系,并证明. 【答案】证明：（1）过点C作CG∥AB，交AD的延长线于点G.如图2，G = BAD，AD为BC边上的中线，BD = CD.在ADB和GDC中，{arrayl∠BAD = ∠G∠ADB = ∠GDC BD = CD.，ADB≌GDC(AAS).AB = CG，又CF = AB，CF = CG，G = F，G = BAD，F = BAD；故答案为：AB = CG，CF = CG，G = F；(2)过B作BHAD于H，CEAD，CED = BHD = 90°，AD为BC边上的中线，BD = CD，在ADB和GDC中，{arrayl∠CED = ∠BHD∠CDE = ∠BDH = CD.，ADB≌GDC(AAS)，BH = CE，DH = DE，在RtABH与RtFCE中，{arraylBH = CE = CF.，RtABH≌RtFCE(HL)，EF = AH，EF - AE = AH - AE，AF = EH = 2DE.",
+      "type": "解答题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "a13b0f67086578b725eccbf736c223ef",
+        "exam_point": "全等三角形的性质;全等三角形的判定;三角形的面积",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市通州区八年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:33.987343"
+      }
+    },
+    {
+      "id": "f8c5c25a214eb301386c874459e03ecb",
+      "content": "计算：√18 - √32 + √2(√2 + 1). 解：原式 = 3 - 4 + 2 + = 2．",
+      "answer": "解：原式 = 3 - 4 + 2 + = 2．",
+      "full_text": "计算：√18 - √32 + √2(√2 + 1). 解：原式 = 3 - 4 + 2 + = 2． 解：原式 = 3 - 4 + 2 + = 2． 学习二次根式的混合运算应注意以下几点：①与有理数的混合运算一致，运算顺序先乘方再乘除，最后加减，有括号的先算括号里面的．②在运算中每个根式可以看作是一个“单项式“，多个不同类的二次根式的和可以看作“多项式“．考查了二次根式的混合运算中，如能结合题目特点，灵活运用二次根式的性质，选择恰当的解题途径，往往能事半功倍．",
+      "type": "解答题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "f8c5c25a214eb301386c874459e03ecb",
+        "exam_point": "二次根式的混合运算",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2021-2022学年北京市朝阳区八年级（下）期末数学试卷",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:38:53.439272"
+      }
+    },
+    {
+      "id": "36579685f77d0c2e638e90f0d7871198",
+      "content": "在Rt△ABC中，∠ACB = 90°,AC = 6,BC = 8,则斜边AB上的高线长为____________.",
+      "answer": "",
+      "full_text": "在Rt△ABC中，∠ACB = 90°,AC = 6,BC = 8,则斜边AB上的高线长为____________.",
+      "type": "填空题",
+      "difficulty": "一般",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "36579685f77d0c2e638e90f0d7871198",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市朝阳区陈经纶劲松分校2022~2023学年八年级下学期3月月考数学试卷",
+        "quality": "精品",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:04.677035"
+      }
+    },
+    {
+      "id": "b319067ba20b9b18e93b5591b3185034",
+      "content": "如图，在平行四边形ABCD中，∠A + ∠C = 140°，则∠B的度数为()140°120°110°100° C",
+      "answer": "C",
+      "full_text": "如图，在平行四边形ABCD中，∠A + ∠C = 140°，则∠B的度数为()140°120°110°100° C C 解：∵四边形ABCD是平行四边形，∴∠A = ∠C，∠A + ∠B = 180°，且∠A + ∠C = 140°，∴∠A = 70°，∴∠B = 110°，故选：C.由平行四边形的性质可得∠A = ∠C，∠A + ∠B = 180°，即可求∠B的度数．本题考查了平行四边形的性质，掌握平行四边形的性质是本题的关键．",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "b319067ba20b9b18e93b5591b3185034",
+        "exam_point": "平行四边形的性质",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2021-2022学年北京市海淀区八一中学八年级（下）期中数学试卷",
+        "quality": "精品",
+        "question_type": "选择题",
+        "processing_timestamp": "2025-11-10T22:38:53.782199"
+      }
+    },
+    {
+      "id": "0682ab26ffe4dcee82e704bb6cdd78e2",
+      "content": "计算如图阴影部分面积:(1)用含有a,b的代数式表示阴影面积；(2)当a = 1,b = 2时,其阴影面积为多少?",
+      "answer": "【答案】（1）根据题意得：4a^2 + 2ab + 3b^2；(2)当a = 1，b = 2时，原式 = 4 + 4 + 12 = 20.",
+      "full_text": "计算如图阴影部分面积:(1)用含有a,b的代数式表示阴影面积；(2)当a = 1,b = 2时,其阴影面积为多少? 【答案】（1）根据题意得：4a^2 + 2ab + 3b^2；(2)当a = 1，b = 2时，原式 = 4 + 4 + 12 = 20.",
+      "type": "计算题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "0682ab26ffe4dcee82e704bb6cdd78e2",
+        "exam_point": "整式的混合运算",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市清华附中朝阳学校七年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:12.767090"
+      }
+    },
+    {
+      "id": "ba6da900c9702809f3fd481da736bca9",
+      "content": "下列体育运动图案中,属于轴对称图形的是（ ） C",
+      "answer": "【答案】A，B，D选项中的图形都不能找到一条直线，使图形沿一条直线折叠，直线两旁的部分能够互相重合，所以不是轴对称图形；C选项中的图形能找到一条直线，使图形沿一条直线折叠，直线两旁的部分能够互相重合，所以是轴对称图形.故选：C.",
+      "full_text": "下列体育运动图案中,属于轴对称图形的是（ ） C 【答案】A，B，D选项中的图形都不能找到一条直线，使图形沿一条直线折叠，直线两旁的部分能够互相重合，所以不是轴对称图形；C选项中的图形能找到一条直线，使图形沿一条直线折叠，直线两旁的部分能够互相重合，所以是轴对称图形.故选：C.",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "ba6da900c9702809f3fd481da736bca9",
+        "exam_point": "轴对称图形;中心对称图形",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市西城区三帆中学八年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:37.595308"
+      }
+    },
+    {
+      "id": "48091339fccd605cf006b1c61a78cfbb",
+      "content": "据报道，某小区居民李先生改进用水设备，在十年内帮助他居住小区的居民累计节水300 000吨．将300 000用科学记数法表示应为( ) 0.3 × 10^6​ 3 × 10^5​ 3 × 10^6​ 30 × 10^4​ B",
+      "answer": "B",
+      "full_text": "据报道，某小区居民李先生改进用水设备，在十年内帮助他居住小区的居民累计节水300 000吨．将300 000用科学记数法表示应为( ) 0.3 × 10^6​ 3 × 10^5​ 3 × 10^6​ 30 × 10^4​ B B 【分析】此题考查科学记数法的表示方法．科学记数法的表示形式为a × 10^n​的形式，其中1|a|<10​，n为整数，表示时关键要正确确定a的值以及n的值．科学记数法的表示形式为a × 10^n​的形式，其中1|a|<10​，n为整数．确定n的值时，要看把原数变成a时，小数点移动了多少位，n的绝对值与小数点移动的位数相同．当原数绝对值1​时，n是非负数；当原数的绝对值<1​时，n是负数．【解答】解：300000 = 3 × 10^5​，故选：B.​",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "48091339fccd605cf006b1c61a78cfbb",
+        "exam_point": "科学记数法-绝对值较大的数",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2024年北京理工大学附属实验学校中考数学零模试卷-自定义类型",
+        "quality": "精品",
+        "question_type": "选择题",
+        "processing_timestamp": "2025-11-10T22:39:11.093470"
+      }
+    },
+    {
+      "id": "5ef8bf124a9cb36bfd64575418219957",
+      "content": "在平面直角坐标系xOy中，⊙O的半径为1，点A在⊙O上，点P在⊙O内，给出如下定义：连接AP并延长交⊙O于点B，若AP = kAB，则称点P是点A关于⊙O的k倍特征点．(1)如图，点A的坐标为(1,0).①若点P的坐标为( - 1 / 2,0)，则点P是点A关于⊙O的 ______倍特征点；②在C_1(0,1 / 2)，C_2(1 / 2,0)，C_3(1 / 2, - 1 / 2)这三个点中，点 ______是点A关于⊙O的1 / 2倍特征点；③直线l经过点A，与y轴交于点D，∠DAO = 60°.点E在直线l上，且点E是点A关于⊙O的1 / 2倍特征点，求点E的坐标；(2)若当k取某个值时，对于函数y = - x + 1(0 C3",
+      "answer": "C3",
+      "full_text": "在平面直角坐标系xOy中，⊙O的半径为1，点A在⊙O上，点P在⊙O内，给出如下定义：连接AP并延长交⊙O于点B，若AP = kAB，则称点P是点A关于⊙O的k倍特征点．(1)如图，点A的坐标为(1,0).①若点P的坐标为( - 1 / 2,0)，则点P是点A关于⊙O的 ______倍特征点；②在C_1(0,1 / 2)，C_2(1 / 2,0)，C_3(1 / 2, - 1 / 2)这三个点中，点 ______是点A关于⊙O的1 / 2倍特征点；③直线l经过点A，与y轴交于点D，∠DAO = 60°.点E在直线l上，且点E是点A关于⊙O的1 / 2倍特征点，求点E的坐标；(2)若当k取某个值时，对于函数y = - x + 1(0 C3 C3 解：(1)①∵A(1,0)，P( - 1 / 2,0)，∴AP = OA + OP = 1 + 1 / 2 = 3 / 2，∵B( - 1,0)，∴AB = 2，∵AP = kAB，∴k = AP / AB = 3 / 4，故答案为：3 / 4；②∵C_1(0,1 / 2)，A(1,0)，∴OC_1 = 1 / 2,OA = 1，∴AC_1 = √OC_1^2 + OA^2 = √52，假设点C_1是点A关于⊙O的1 / 2倍特征点，∴_1AE = 1 / 2，∴AE = √5>2OA = 2，不符合题意，∴点C_1不是点A关于⊙O的1 / 2倍特征点，同理可求出AC_3 = √AC_2^2 + C_2C_3^2 = √(1 / 2 - 1)^2 + ( - 1 / 2 - 0)^2 = √22，假设点C_3是点A关于⊙O的1 / 2倍特征点，∴_3AF = 1 / 2，∴C_3为AF的中点，∴F(0, - 1)，∵F在圆上，∴点C_3是点A关于⊙O的1 / 2倍特征点，∵C_2(1 / 2,0)，∴AC_2 = 1 / 2，∴_2AB = 1 / 4，∴点C_2不是点A关于⊙O的1 / 2倍特征点，故答案为：C_3；③如图，设直线AD交⊙O于B，连接OE，过点E作EF⊥x轴于点F，∵点E点A关于⊙O的1 / 2倍特征点，∴AE / AB = 1 / 2，∴E是AB的中点，∴OE⊥AB，∵∠EAO = 60°，∴∠EOA = 30°，∴AE = 1 / 2OA = 1 / 2，EF = 1 / 2OE，OE = √OA^2 - AE^2 = √32，∴EF = √34，∴E(3 / 4,√34)；(2)设直线y = - x + 1与x轴，y轴的交点分别为C，D，过点N作NP⊥CD交CD于P，交⊙O于B，过点O作直线EF⊥CD交⊙O于E，F，∴MN≥slant NP，AM≤slant BP，∵AM = AN - MN = (1 - k)AN，∴MN / AM = k / 1 - k = - 1 + 1 / 1 - k，∵k越大，1 - k的值越小，∴ - 1 + 1 / 1 - k的值越小，∴当MN / AN的值越大，k的值越小，∴AM = BP，MN = NP时，k的值最小，∴A与E重合，N与F重合时，k的值最小，∵C，D是直线y = - x + 1与x轴，y轴的交点，∴C(1,0)，D(0,1)，∵O到C和D的距离都是1，∴OC = OD = 1，∴CD = √1^2 + 1^2 = √2，∵OG⊥CD，∴CG = DG = √22，∴OG = √OC^2 - CG^2 = √22，∴FG = OF - OG = 1 - √22，∴k = FG / EF = 1 - √222 = 2 - √24，∴k的最小值为2 - √24，当点N在E点，A在F点时，k有最大值为2 + √24.(1)①由题意知AP = OA + OP = 1 + 1 / 2 = 3 / 2，AB = 2，则k = AP / AB = 3 / 4；②由勾股定理得AC_1 = √OC_1^2 + OA^2 = √52，假设点C_1是点A关于⊙O的1 / 2倍特征点，则AE = √5>2OA = 2，不符合题意，同理判断C_2、C_3即可；③设直线AD交⊙O于B，连接OE，过点E作EF⊥x轴于点F，根据点E点A关于⊙O的1 / 2倍特征点，得AE / AB = 1 / 2，由含30°的直角三角形的性质可得OE，AE的长；(2)设直线y = - x + 1与x轴，y轴的交点分别为C，D，过点N作NP⊥CD交CD于P，交⊙O于B，过点O作直线EF⊥CD交⊙O于E，F，由MN / AM = k / 1 - k = - 1 + 1 / 1 - k，可知k越大，1 - k的值越小，则 - 1 + 1 / 1 - k的值越小，得AM = BP，MN = NP时，k的值最小，即A与E重合，N与F重合时，k的值最小，从而解决问题．本题属于圆的综合题，主要考查了圆的相关知识，含30°角的直角三角形的性质，勾股定理等知识，解题的关键是理解新定义，灵活运用所学知识解决问题，属于中考压轴题．",
+      "type": "解答题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "5ef8bf124a9cb36bfd64575418219957",
+        "exam_point": "圆的综合",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2021-2022学年北京市西城区九年级（上）期末数学试卷",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:38:47.669511"
+      }
+    },
+    {
+      "id": "ef1f377461249010fc95f10cc473bf88",
+      "content": "如图,网格中每个小正方形的边长均为1,以A为圆心,AB为半径画弧,交最上方的网格线于点N,则MN的长是______.",
+      "answer": "【答案】如图，连接AN，由题意知：AN = AB = 4，在RtACN中，由勾股定理得：CN = √4^2 - 3^2 = √7，MN = CM - CN = 4 - √7，故答案为：4 - √7.",
+      "full_text": "如图,网格中每个小正方形的边长均为1,以A为圆心,AB为半径画弧,交最上方的网格线于点N,则MN的长是______. 【答案】如图，连接AN，由题意知：AN = AB = 4，在RtACN中，由勾股定理得：CN = √4^2 - 3^2 = √7，MN = CM - CN = 4 - √7，故答案为：4 - √7.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "ef1f377461249010fc95f10cc473bf88",
+        "exam_point": "勾股定理",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市东城区汇文中学八年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:44.897698"
+      }
+    },
+    {
+      "id": "286c5c538163dff3642936b01bded744",
+      "content": "在平面直角坐标系中,点关于y轴对称的点的坐标为（ ）A．B．C．D．",
+      "answer": "【答案】【解析】",
+      "full_text": "在平面直角坐标系中,点关于y轴对称的点的坐标为（ ）A．B．C．D． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "一般",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "286c5c538163dff3642936b01bded744",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市丰台区第十二中学2022~2023学年七年级下学期期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:17.654168"
+      }
+    },
+    {
+      "id": "771322af6d0eede7f9e0bd1178157882",
+      "content": "用配方法解方程x^2 + 4x = 1,变形后结果正确的是（ ） (x - 2)^2 = 2 (x + 2)^2 = 2 (x - 2)^2 = 5 (x + 2)^2 = 5 D",
+      "answer": "【答案】x^2 + 4x = 1，则x^2 + 4x + 4 = 1 + 4，即(x + 2)^2 = 5，故选：D.",
+      "full_text": "用配方法解方程x^2 + 4x = 1,变形后结果正确的是（ ） (x - 2)^2 = 2 (x + 2)^2 = 2 (x - 2)^2 = 5 (x + 2)^2 = 5 D 【答案】x^2 + 4x = 1，则x^2 + 4x + 4 = 1 + 4，即(x + 2)^2 = 5，故选：D.",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "771322af6d0eede7f9e0bd1178157882",
+        "exam_point": "解一元二次方程——配方法",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京中学九年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:28.127747"
+      }
+    },
+    {
+      "id": "f9d949622e465c72da587654d9a39452",
+      "content": "已知关于x的方程无实数解,则m取到的最小正整数值是_______．",
+      "answer": "【答案】【解析】",
+      "full_text": "已知关于x的方程无实数解,则m取到的最小正整数值是_______． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "f9d949622e465c72da587654d9a39452",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市第三十五中学2022~2023学年八年级下学期期中数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:46.465678"
+      }
+    },
+    {
+      "id": "773d1017d1438f707180f6cbaf5ce7ec",
+      "content": "十二边形的外角和是（ ） 180° 360° 1800° 2160° B",
+      "answer": "【答案】十二边形的外角和是360°.故选：B.",
+      "full_text": "十二边形的外角和是（ ） 180° 360° 1800° 2160° B 【答案】十二边形的外角和是360°.故选：B.",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "773d1017d1438f707180f6cbaf5ce7ec",
+        "exam_point": "多边形内角与外角",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京中学九年级（下）月考数学试卷（5月份）",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:28.156891"
+      }
+    },
+    {
+      "id": "d73df2d0911ef1730ebfb1a33bc090dc",
+      "content": "如图,已知在▱ABCD中,B = 4A,则C = () 18° 36° 45° 72° B",
+      "answer": "【答案】四边形ABCD是平行四边形，AD∥BC，A = C，A + B = 180°，B = 4A，C = A = 1 / 5 × 180° = 36°.故选B.",
+      "full_text": "如图,已知在▱ABCD中,B = 4A,则C = () 18° 36° 45° 72° B 【答案】四边形ABCD是平行四边形，AD∥BC，A = C，A + B = 180°，B = 4A，C = A = 1 / 5 × 180° = 36°.故选B.",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "d73df2d0911ef1730ebfb1a33bc090dc",
+        "exam_point": "三角形内角和定理",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市昌平区回天高未融合学区八年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:41.565899"
+      }
+    },
+    {
+      "id": "0c13cdc211c45c5c247ff3dbdae2c413",
+      "content": "如图是某几何体的三视图，该几何体是（ ）A．长方体B．三棱柱C．三棱锥D．圆锥",
+      "answer": "",
+      "full_text": "如图是某几何体的三视图，该几何体是（ ）A．长方体B．三棱柱C．三棱锥D．圆锥",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "0c13cdc211c45c5c247ff3dbdae2c413",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市第一七一中学2022-2023学年九年级下学期三月月考数学试卷",
+        "quality": "精品",
+        "question_type": "选择题",
+        "processing_timestamp": "2025-11-10T22:39:04.617527"
+      }
+    },
+    {
+      "id": "59d115c40a9c802095841a8cb369e6c2",
+      "content": "关于方程的根的情况,下列说法正确的是（ ）A．有两个不相等的实数根B．有两个相等的实数根C．没有实数根D．无法判断",
+      "answer": "【答案】【解析】",
+      "full_text": "关于方程的根的情况,下列说法正确的是（ ）A．有两个不相等的实数根B．有两个相等的实数根C．没有实数根D．无法判断 【答案】【解析】",
+      "type": "解答题",
+      "difficulty": "一般",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "59d115c40a9c802095841a8cb369e6c2",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市汇文中学垂杨柳分校2023~2024学年九年级上学期月考数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:24.289298"
+      }
+    },
+    {
+      "id": "e2c219a0d9de731478bd91b25a31c1a9",
+      "content": "某工厂生产I号、II号两种产品,并将产品按照不同重量进行包装,已知包装产品款式有三种:A款,B款,C款,且三款包装的重量及所含I号、II号产品的重量如表:包装款式包装的重量（吨）含I号新产品的重量（吨）含II号产品的重量（吨）A款633B款532C款523现用一辆最大载重量为28吨的货车一次运送5个包装产品,且每种款式至少有1个.(1)若恰好装运28吨包装产品,则装运方案中A款、B款、C款的个数依次为____；(2)若装运的I号产品不超过13吨.同时装运的II号产品最多,则装运方案中A款、B款、C款的个数依次为____.(写出一种即可）",
+      "answer": "【答案】（1）设装运方案中A款、B款、C款的个数依次x、y、z，则组{arraylx + y + z = 5&6x + 5y + 5z = 28&.，解得{arraylx = 3& + z = 2&.，由于x、y、z为整数，且每种款式至少有1个，所以y = 1，z = 1，故答案为：3，1，1；(2)设装运方案中A款、B款、C款的个数依次x、y、z，则{arraylx + y + z = 5&6x + 5y + 5z≤28&.，解得x≤slant 3，装运的I号产品不超过13吨，同时装运的II号产品最多，{arrayl3x + 3y + 2z≤13&3x + 2y + 3z≥13&.，当x = 1，y = 1，z = 3时，3x + 3y + 2z = 12 13，3x + 2y + 3z = 14 13，13 + 14 = 27 28，符合题目要求；故答案为：1，1，3.",
+      "full_text": "某工厂生产I号、II号两种产品,并将产品按照不同重量进行包装,已知包装产品款式有三种:A款,B款,C款,且三款包装的重量及所含I号、II号产品的重量如表:包装款式包装的重量（吨）含I号新产品的重量（吨）含II号产品的重量（吨）A款633B款532C款523现用一辆最大载重量为28吨的货车一次运送5个包装产品,且每种款式至少有1个.(1)若恰好装运28吨包装产品,则装运方案中A款、B款、C款的个数依次为____；(2)若装运的I号产品不超过13吨.同时装运的II号产品最多,则装运方案中A款、B款、C款的个数依次为____.(写出一种即可） 【答案】（1）设装运方案中A款、B款、C款的个数依次x、y、z，则组{arraylx + y + z = 5&6x + 5y + 5z = 28&.，解得{arraylx = 3& + z = 2&.，由于x、y、z为整数，且每种款式至少有1个，所以y = 1，z = 1，故答案为：3，1，1；(2)设装运方案中A款、B款、C款的个数依次x、y、z，则{arraylx + y + z = 5&6x + 5y + 5z≤28&.，解得x≤slant 3，装运的I号产品不超过13吨，同时装运的II号产品最多，{arrayl3x + 3y + 2z≤13&3x + 2y + 3z≥13&.，当x = 1，y = 1，z = 3时，3x + 3y + 2z = 12 13，3x + 2y + 3z = 14 13，13 + 14 = 27 28，符合题目要求；故答案为：1，1，3.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "e2c219a0d9de731478bd91b25a31c1a9",
+        "exam_point": "一次函数的应用",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京交大附中七年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:43.178819"
+      }
+    },
+    {
+      "id": "275fe27df6d244fe55c63605c75712af",
+      "content": "在,,,中,无理数是________．",
+      "answer": "【答案】【解析】",
+      "full_text": "在,,,中,无理数是________． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "275fe27df6d244fe55c63605c75712af",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市第一七一中学2022-2023学年七年级下学期期中数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:17.538541"
+      }
+    },
+    {
+      "id": "dfa821215347c055d2fed58082862e96",
+      "content": "某品牌酸奶外包装上标明\"净含量:\"；随机抽取四种口味的这种酸奶分别称重如下表．其中,净含量不合格的酸奶种类是__________味．种类原味草莓味香草味巧克力味净含量 / ml295300310305",
+      "answer": "【答案】【解析】",
+      "full_text": "某品牌酸奶外包装上标明\"净含量:\"；随机抽取四种口味的这种酸奶分别称重如下表．其中,净含量不合格的酸奶种类是__________味．种类原味草莓味香草味巧克力味净含量 / ml295300310305 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "dfa821215347c055d2fed58082862e96",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市文汇中学2023-2024学年七年级上学期期中数学试题",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:42.786978"
+      }
+    },
+    {
+      "id": "9dfbf4bfd14d1766e16262daa04d91fe",
+      "content": "满足√5 x √13的整数x是______.",
+      "answer": "【答案】4 5 9，2 √5 3，9 13 16，3 √13 4，满足√5 x √13的整数x是3，故答案为：3.",
+      "full_text": "满足√5 x √13的整数x是______. 【答案】4 5 9，2 √5 3，9 13 16，3 √13 4，满足√5 x √13的整数x是3，故答案为：3.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "9dfbf4bfd14d1766e16262daa04d91fe",
+        "exam_point": "估算无理数的大小",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京十四中七年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:33.526018"
+      }
+    },
+    {
+      "id": "9186e2290eb01765f9579379254d9240",
+      "content": "解不等式组:．",
+      "answer": "【答案】【解析】",
+      "full_text": "解不等式组:． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "9186e2290eb01765f9579379254d9240",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市海淀区首都师范大学第二附属中学2022~2023学年九年级下学期4月月考数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:31.733399"
+      }
+    },
+    {
+      "id": "2b0220062f4d54c3a36f141209657f88",
+      "content": "下列说法错误的是（ ）A．0既不是正数也不是负数B．一个有理数不是整数就是分数C．0和正整数是自然数D．有理数又可分为正有理数和负有理数",
+      "answer": "【答案】",
+      "full_text": "下列说法错误的是（ ）A．0既不是正数也不是负数B．一个有理数不是整数就是分数C．0和正整数是自然数D．有理数又可分为正有理数和负有理数 【答案】",
+      "type": "填空题",
+      "difficulty": "一般",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "2b0220062f4d54c3a36f141209657f88",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市师达中学2023-2024学年七年级上学期第一次月考数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:17.955816"
+      }
+    },
+    {
+      "id": "67ed9730af2657a10bf78d1c9db56d0d",
+      "content": "(1)解方程组:{arraylx - y = 12x + y = 2..(2)求等式中x的值:x^3 = - 8.",
+      "answer": "【答案】（1）{arraylx - y = 1①2x + y = 2②.，由① + ②，得3x = 3，解得x = 1，把x = 1代入①得1 - y = 1，解得y = 0，所以这个方程组的解是{arraylx = 1 y = 0.；(2)x^3 = - 8，解得x = - 2.",
+      "full_text": "(1)解方程组:{arraylx - y = 12x + y = 2..(2)求等式中x的值:x^3 = - 8. 【答案】（1）{arraylx - y = 1①2x + y = 2②.，由① + ②，得3x = 3，解得x = 1，把x = 1代入①得1 - y = 1，解得y = 0，所以这个方程组的解是{arraylx = 1 y = 0.；(2)x^3 = - 8，解得x = - 2.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "67ed9730af2657a10bf78d1c9db56d0d",
+        "exam_point": "解二元一次方程组——代入消元法;解二元一次方程组",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京二十中七年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:26.047278"
+      }
+    },
+    {
+      "id": "6af72d6e64198a9fc07ed60639e2dd86",
+      "content": "化简: = ___________.",
+      "answer": "【答案】【解析】",
+      "full_text": "化简: = ___________. 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "6af72d6e64198a9fc07ed60639e2dd86",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市清华大学附属中学2023-2024学年八年级上学期期中数学试题",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:26.437726"
+      }
+    },
+    {
+      "id": "e61b65c91ee0531ec6feb67ad8a95430",
+      "content": "下列计算中正确的是（ ） 5a + 6b = 11ab 9a - a = 8 a^2 + 3a = 4a^3 3ab + 4ab = 7ab D",
+      "answer": "【答案】A.不是同类项，不能合并，不符合题意；B.应该为8a，不符合题意；C.不是同类项，不能合并，不符合题意；D.合并同类项，系数相加，字母和字母的指数不变，符合题意.故选：D.",
+      "full_text": "下列计算中正确的是（ ） 5a + 6b = 11ab 9a - a = 8 a^2 + 3a = 4a^3 3ab + 4ab = 7ab D 【答案】A.不是同类项，不能合并，不符合题意；B.应该为8a，不符合题意；C.不是同类项，不能合并，不符合题意；D.合并同类项，系数相加，字母和字母的指数不变，符合题意.故选：D.",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "e61b65c91ee0531ec6feb67ad8a95430",
+        "exam_point": "合并同类项",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京三十五中七年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:43.630293"
+      }
+    },
+    {
+      "id": "2525cad299508f7023bceb4f34292c96",
+      "content": "定义一种新运算(a,b),若a^c = b,则(a,b) = c,例(2,8) = 3,(3,81) = 4.已知(3,5) + (3,7) = (3,x),则x的值为______.",
+      "answer": "【答案】设3^m = 5，3^n = 7，依题意(3,5) = m，(3,7) = n，(3,5) + (3,7) = m + n.(3,x) = m + n，x = 3^m + n = 3^m × 3^n = 5 × 7 = 35.故答案为：35.",
+      "full_text": "定义一种新运算(a,b),若a^c = b,则(a,b) = c,例(2,8) = 3,(3,81) = 4.已知(3,5) + (3,7) = (3,x),则x的值为______. 【答案】设3^m = 5，3^n = 7，依题意(3,5) = m，(3,7) = n，(3,5) + (3,7) = m + n.(3,x) = m + n，x = 3^m + n = 3^m × 3^n = 5 × 7 = 35.故答案为：35.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "2525cad299508f7023bceb4f34292c96",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市朝阳外国语学校八年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:17.247423"
+      }
+    },
+    {
+      "id": "539c87045edc78f180c138595c5274b7",
+      "content": "如图1,在一次学校组织的社会实践活动中,小龙看到农田上安装了很多灌溉喷枪,喷枪喷出的水流轨迹是抛物线,他发现这种喷枪射程是可调节的,且喷射的水流越高射程越远,于是他从该农田的技术部门得到了这种喷枪的一个数据表,水流的最高点与喷枪的水平距离记为x,水流的最高点到地面的距离记为y.y与x的几组对应值如表:x(单位:m)01 / 213 / 225 / 234y(单位:m)19 / 85 / 41183 / 21387 / 42(1)该喷枪的出水口到地面的距离为______m；(2)在如图2平面直角坐标系xOy中,描出表中各组数值所对应的点,并画出y与x的函数图象；(3)结合（2）中的图象,估算当水流的最高点与喷枪的水平距离为6m时,水流的最高点到地面的距离为______m(精确到0.1m).根据估算结果,计算此时水流的射程约为______m(精确到1m).",
+      "answer": "【答案】（1）令x = 0时，得y = 1，故答案为：1；(2)根据题意，画图如下：(3)设直线为y = kx + b，根据题意，得{arraylb = 14k + b = 2.，解得{arraylk = 1 / 4 = 1.，故直线的解析式为y = 1 / 4x + 1，当x = 6时，得y = 1 / 4 × 6 + 1 = 5 / 2，故抛物线的顶点坐标为(6，5 / 2)，设抛物线解析式为y = a(x - 6)^2 + 5 / 2，把(0,1)代入解析式，解得a = - 1 / 24，y = - 1 / 24(x - 6)^2 + 5 / 2，令y = 0，得0 = - 1 / 24(x - 6)^2 + 5 / 2，解得x = 6 + 2√15≈14或x = 6 - 2√15(舍去），故答案为：2.5，14.",
+      "full_text": "如图1,在一次学校组织的社会实践活动中,小龙看到农田上安装了很多灌溉喷枪,喷枪喷出的水流轨迹是抛物线,他发现这种喷枪射程是可调节的,且喷射的水流越高射程越远,于是他从该农田的技术部门得到了这种喷枪的一个数据表,水流的最高点与喷枪的水平距离记为x,水流的最高点到地面的距离记为y.y与x的几组对应值如表:x(单位:m)01 / 213 / 225 / 234y(单位:m)19 / 85 / 41183 / 21387 / 42(1)该喷枪的出水口到地面的距离为______m；(2)在如图2平面直角坐标系xOy中,描出表中各组数值所对应的点,并画出y与x的函数图象；(3)结合（2）中的图象,估算当水流的最高点与喷枪的水平距离为6m时,水流的最高点到地面的距离为______m(精确到0.1m).根据估算结果,计算此时水流的射程约为______m(精确到1m). 【答案】（1）令x = 0时，得y = 1，故答案为：1；(2)根据题意，画图如下：(3)设直线为y = kx + b，根据题意，得{arraylb = 14k + b = 2.，解得{arraylk = 1 / 4 = 1.，故直线的解析式为y = 1 / 4x + 1，当x = 6时，得y = 1 / 4 × 6 + 1 = 5 / 2，故抛物线的顶点坐标为(6，5 / 2)，设抛物线解析式为y = a(x - 6)^2 + 5 / 2，把(0,1)代入解析式，解得a = - 1 / 24，y = - 1 / 24(x - 6)^2 + 5 / 2，令y = 0，得0 = - 1 / 24(x - 6)^2 + 5 / 2，解得x = 6 + 2√15≈14或x = 6 - 2√15(舍去），故答案为：2.5，14.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "539c87045edc78f180c138595c5274b7",
+        "exam_point": "二次函数的应用",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市101中学九年级（下）月考数学试卷（3月份）",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:23.453554"
+      }
+    },
+    {
+      "id": "77d5a037c2817a460b6fe5ff1f7f008e",
+      "content": "现有分硬币和分硬币共枚,共角分,若设分硬币枚,分硬币枚,则可列方程组为（ ）．A．B．C．D．",
+      "answer": "【答案】【解析】",
+      "full_text": "现有分硬币和分硬币共枚,共角分,若设分硬币枚,分硬币枚,则可列方程组为（ ）．A．B．C．D． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "77d5a037c2817a460b6fe5ff1f7f008e",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市师达中学2022-2023学年七年级下学期5月月考数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:28.229059"
+      }
+    },
+    {
+      "id": "5a7011eeacb417aa8b59f8132a38fdba",
+      "content": "如下图，在中，，且，若，则边的长为______．",
+      "answer": "",
+      "full_text": "如下图，在中，，且，若，则边的长为______．",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "5a7011eeacb417aa8b59f8132a38fdba",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023年北京市西城区北师大附属实验中学九年级下学期数学零模试卷",
+        "quality": "精品",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:04.664994"
+      }
+    },
+    {
+      "id": "e25888269237b2822e183caf91cd5ace",
+      "content": "一个多边形的内角和跟它的外角和相等,则这个多边形是______边形.",
+      "answer": "【答案】设多边形的边数为n，根据题意(n - 2)·180° = 360°，解得n = 4.故答案为：4.",
+      "full_text": "一个多边形的内角和跟它的外角和相等,则这个多边形是______边形. 【答案】设多边形的边数为n，根据题意(n - 2)·180° = 360°，解得n = 4.故答案为：4.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "e25888269237b2822e183caf91cd5ace",
+        "exam_point": "多边形内角与外角",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市大兴区八年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:43.136591"
+      }
+    },
+    {
+      "id": "9aba91cf4d9e7c916853005101385d29",
+      "content": "已知,点P(2,y_1),Q(5,y_2)为二次函数y = (x - 1)^2 - 2的图象上的两个点,则y_1______y_2(填\"\"或\"\").",
+      "answer": "【答案】二次函数y = (x - 1)^2 - 2的图象开口向上，对称轴为直线x = 1，2 - 1 5 - 1，y_1 y_2.故答案为：.",
+      "full_text": "已知,点P(2,y_1),Q(5,y_2)为二次函数y = (x - 1)^2 - 2的图象上的两个点,则y_1______y_2(填\"\"或\"\"). 【答案】二次函数y = (x - 1)^2 - 2的图象开口向上，对称轴为直线x = 1，2 - 1 5 - 1，y_1 y_2.故答案为：.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "9aba91cf4d9e7c916853005101385d29",
+        "exam_point": "二次函数",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2024-2025学年北京市大兴区九年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:33.047019"
+      }
+    },
+    {
+      "id": "13d2124e1696f2abe98491599f891848",
+      "content": "在平面直角坐标系中,函数（）的图象经过点（4,1）,直线与图象交于点,与轴交于点．（1）求的值；（2）横、纵坐标都是整数的点叫做整点．记图象在点,之间的部分与线段,,围成的区域（不含边界）为．①当时,直接写出区域内的整点个数；②若区域内恰有4个整点,结合函数图象,求的取值范围．",
+      "answer": "【答案】【解析】",
+      "full_text": "在平面直角坐标系中,函数（）的图象经过点（4,1）,直线与图象交于点,与轴交于点．（1）求的值；（2）横、纵坐标都是整数的点叫做整点．记图象在点,之间的部分与线段,,围成的区域（不含边界）为．①当时,直接写出区域内的整点个数；②若区域内恰有4个整点,结合函数图象,求的取值范围． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "13d2124e1696f2abe98491599f891848",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市第十四中学2021-2022学年九年级下学期月考数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:14.692129"
+      }
+    },
+    {
+      "id": "4c2765638d6f56fbb5dae0c0dec347b1",
+      "content": "如图,点A(0,1),点A_1(2,0),点A_2(3,2),点A_3(5,1),,按照这样的规律下去,点A_2024的坐标是______.",
+      "answer": "【答案】由题知，点A_1的坐标为(2,0)；点A_2的坐标为(3,2)；点A_3的坐标为(5,1)；点A_4的坐标为(6,3)；点A_5的坐标为(8,2)；点A_6的坐标为(9,4)；点A_7的坐标为(11,3)；点As的坐标为(12,5)；，由此可见，点A_n的坐标为(3n / 2，n + 2 / 2)，点A_n - 1的坐标为(3n + 1 / 2，n - 1 / 2)(n为正偶数）；当n = 2024时，n + 2 / 2 = 2024 + 2 / 2 = 1013.3n / 2 = 3 × 2024 / 2 = 3036，A_2024的坐标为(3036,1013).故答案为：(3036,1013).",
+      "full_text": "如图,点A(0,1),点A_1(2,0),点A_2(3,2),点A_3(5,1),,按照这样的规律下去,点A_2024的坐标是______. 【答案】由题知，点A_1的坐标为(2,0)；点A_2的坐标为(3,2)；点A_3的坐标为(5,1)；点A_4的坐标为(6,3)；点A_5的坐标为(8,2)；点A_6的坐标为(9,4)；点A_7的坐标为(11,3)；点As的坐标为(12,5)；，由此可见，点A_n的坐标为(3n / 2，n + 2 / 2)，点A_n - 1的坐标为(3n + 1 / 2，n - 1 / 2)(n为正偶数）；当n = 2024时，n + 2 / 2 = 2024 + 2 / 2 = 1013.3n / 2 = 3 × 2024 / 2 = 3036，A_2024的坐标为(3036,1013).故答案为：(3036,1013).",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "4c2765638d6f56fbb5dae0c0dec347b1",
+        "exam_point": "点的坐标",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京二中教育集团七年级（下）期末数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:22.350520"
+      }
+    },
+    {
+      "id": "0ae1004aafb72cb1862760260d2ae343",
+      "content": "(​本小题8分)​计算：(1)( - 1 / 2m^2n)^3·( - 2mn) ÷ (2m^3)​；(2)(a - 2b)^2 - (a + 3b)(a - 3b).​",
+      "answer": "解：(1)​原式 = - 1 / 8m^6n^3·( - 2mn) ÷ (2m^3) = (1 / 8 × 2 ÷ 2)m^6 + 1 - 3n^3 + 1 = 1 / 8m^4n^4​；(2)​原式 = a^2 + 4b^2 - 4ab - a^2 + 9b^2 = 13b^2 - 4ab.​",
+      "full_text": "(​本小题8分)​计算：(1)( - 1 / 2m^2n)^3·( - 2mn) ÷ (2m^3)​；(2)(a - 2b)^2 - (a + 3b)(a - 3b).​ 解：(1)​原式 = - 1 / 8m^6n^3·( - 2mn) ÷ (2m^3) = (1 / 8 × 2 ÷ 2)m^6 + 1 - 3n^3 + 1 = 1 / 8m^4n^4​；(2)​原式 = a^2 + 4b^2 - 4ab - a^2 + 9b^2 = 13b^2 - 4ab.​ 【分析】(1)​先算乘方，再算乘除即可；(2)​利用完全平方公式以及平方差公式进行计算即可．【点睛】本题考查的知识点是整式的混合运算，掌握整式的混合运算的运算顺序非常关键．",
+      "type": "解答题",
+      "difficulty": "一般",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "0ae1004aafb72cb1862760260d2ae343",
+        "exam_point": "整式的混合运算",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市海淀区清华大学附属中学中考模拟数学试题-自定义类型",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:39:08.564515"
+      }
+    },
+    {
+      "id": "b5b56ce6a51a9439661491b8d25845d0",
+      "content": "计算与合并同类项:(1)10 - ( - 7) + ( - 6)；(2) - 3^2 + 5 × ( - 6) - ( - 2)^5 ÷ 8；(3)(1 / 8 - 1 / 3 - 1 / 4) × ( - 24) + ( - 2)^2；(4)36 / 7 × ( - 9) - ( - 15) × ( - 36 / 7) - 27 / 7 × 18；(5)6m + 7m^2 - 5m - 6m^2；(6)a^2 - 2ab + b^2 + 3a^2 + 4ab - b^2.",
+      "answer": "【答案】（1）原式 = 10 + 7 - 6 = 11；(2)原式 = - 9 - 30 - ( - 32) ÷ 8 = - 39 + 4 = - 35；(3)原式 = 1 / 8 × ( - 24) + 1 / 3 × 24 + 1 / 4 × 24 + 4 = - 3 + 8 + 6 + 4 = 15；(4)原式 = 36 / 7 × ( - 9 - 15 - 18) = 27 / 7 × ( - 42) = - 162；(5)原式 = m + m^2；(6)原式 = 4a^2 + 2ab.",
+      "full_text": "计算与合并同类项:(1)10 - ( - 7) + ( - 6)；(2) - 3^2 + 5 × ( - 6) - ( - 2)^5 ÷ 8；(3)(1 / 8 - 1 / 3 - 1 / 4) × ( - 24) + ( - 2)^2；(4)36 / 7 × ( - 9) - ( - 15) × ( - 36 / 7) - 27 / 7 × 18；(5)6m + 7m^2 - 5m - 6m^2；(6)a^2 - 2ab + b^2 + 3a^2 + 4ab - b^2. 【答案】（1）原式 = 10 + 7 - 6 = 11；(2)原式 = - 9 - 30 - ( - 32) ÷ 8 = - 39 + 4 = - 35；(3)原式 = 1 / 8 × ( - 24) + 1 / 3 × 24 + 1 / 4 × 24 + 4 = - 3 + 8 + 6 + 4 = 15；(4)原式 = 36 / 7 × ( - 9 - 15 - 18) = 27 / 7 × ( - 42) = - 162；(5)原式 = m + m^2；(6)原式 = 4a^2 + 2ab.",
+      "type": "计算题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "b5b56ce6a51a9439661491b8d25845d0",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市顺义五中七年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:36.968398"
+      }
+    },
+    {
+      "id": "e9f30a588973f4fcfdba842de138a9c3",
+      "content": "如图，，，．有下列结论：①把沿直线翻折180°，可得到；②把沿线段的垂直平分线翻折180°，可得到；③把沿射线DC方向平移与相等的长度，可得到．其中所有正确结论的序号是（ ）A．①②B．①③C．②③D．①②③",
+      "answer": "",
+      "full_text": "如图，，，．有下列结论：①把沿直线翻折180°，可得到；②把沿线段的垂直平分线翻折180°，可得到；③把沿射线DC方向平移与相等的长度，可得到．其中所有正确结论的序号是（ ）A．①②B．①③C．②③D．①②③",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "e9f30a588973f4fcfdba842de138a9c3",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市西城区2022-2023学年八年级上学期期末数学试卷",
+        "quality": "精品",
+        "question_type": "选择题",
+        "processing_timestamp": "2025-11-10T22:39:04.687609"
+      }
+    },
+    {
+      "id": "65648ab5d2accb517d259a13fb26d39c",
+      "content": "如图，在ABC中，∠BAC = 90°，AB = AC，点D直线BC上(与点B，C不重合)，点D关于直线AC的对称点为点E，连接AD，AE，DE.(1)如图1，当点D为线段BC的中点时，猜想：ADE的形状并证明；(2)当点D在线段BC的延长线上时，连接BE、CE、DE.①根据题意在图2中补全图形；②用等式表示线段BE、CD、BC的数量关系，并证明． 解：（1）△ADE是等腰直角三角形，理由如下：∵∠BAC = 90°，AB = AC，点D是BC的中点，∴BD = CD，AD⊥BC，∠BAD = ∠CAD = 45°，∵点D关于直线AC的对称点为点E，∴AD = AE，DE⊥AC，∴∠DAC = ∠CAE = 45°，∴∠DAE = 90°，∴△ADE是等腰直角三角形；（2）①如图所示，②BE2 = CD2 + BC2，理由如下：∵∠BAC = 90°，AB = AC，∴∠ACB = 45°，∴∠ACD = 135°，∵点D关于直线AC的对称点为点E，∴AD = AE，DE⊥AC，∴∠DAC = ∠CAE，又∵AE = AD，AC = AC，∴△ACE≌△ACD（SAS），∴∠ACD = ∠ACE = 135°，CD = CE，∴∠BCE = 90°，∴BE2 = BC2 + CE2，∴BE2 = CD2 + BC2．",
+      "answer": "解：（1）△ADE是等腰直角三角形，理由如下：∵∠BAC = 90°，AB = AC，点D是BC的中点，∴BD = CD，AD⊥BC，∠BAD = ∠CAD = 45°，∵点D关于直线AC的对称点为点E，∴AD = AE，DE⊥AC，∴∠DAC = ∠CAE = 45°，∴∠DAE = 90°，∴△ADE是等腰直角三角形；（2）①如图所示，②BE2 = CD2 + BC2，理由如下：∵∠BAC = 90°，AB = AC，∴∠ACB = 45°，∴∠ACD = 135°，∵点D关于直线AC的对称点为点E，∴AD = AE，DE⊥AC，∴∠DAC = ∠CAE，又∵AE = AD，AC = AC，∴△ACE≌△ACD（SAS），∴∠ACD = ∠ACE = 135°，CD = CE，∴∠BCE = 90°，∴BE2 = BC2 + CE2，∴BE2 = CD2 + BC2．",
+      "full_text": "如图，在ABC中，∠BAC = 90°，AB = AC，点D直线BC上(与点B，C不重合)，点D关于直线AC的对称点为点E，连接AD，AE，DE.(1)如图1，当点D为线段BC的中点时，猜想：ADE的形状并证明；(2)当点D在线段BC的延长线上时，连接BE、CE、DE.①根据题意在图2中补全图形；②用等式表示线段BE、CD、BC的数量关系，并证明． 解：（1）△ADE是等腰直角三角形，理由如下：∵∠BAC = 90°，AB = AC，点D是BC的中点，∴BD = CD，AD⊥BC，∠BAD = ∠CAD = 45°，∵点D关于直线AC的对称点为点E，∴AD = AE，DE⊥AC，∴∠DAC = ∠CAE = 45°，∴∠DAE = 90°，∴△ADE是等腰直角三角形；（2）①如图所示，②BE2 = CD2 + BC2，理由如下：∵∠BAC = 90°，AB = AC，∴∠ACB = 45°，∴∠ACD = 135°，∵点D关于直线AC的对称点为点E，∴AD = AE，DE⊥AC，∴∠DAC = ∠CAE，又∵AE = AD，AC = AC，∴△ACE≌△ACD（SAS），∴∠ACD = ∠ACE = 135°，CD = CE，∴∠BCE = 90°，∴BE2 = BC2 + CE2，∴BE2 = CD2 + BC2． 解：（1）△ADE是等腰直角三角形，理由如下：∵∠BAC = 90°，AB = AC，点D是BC的中点，∴BD = CD，AD⊥BC，∠BAD = ∠CAD = 45°，∵点D关于直线AC的对称点为点E，∴AD = AE，DE⊥AC，∴∠DAC = ∠CAE = 45°，∴∠DAE = 90°，∴△ADE是等腰直角三角形；（2）①如图所示，②BE2 = CD2 + BC2，理由如下：∵∠BAC = 90°，AB = AC，∴∠ACB = 45°，∴∠ACD = 135°，∵点D关于直线AC的对称点为点E，∴AD = AE，DE⊥AC，∴∠DAC = ∠CAE，又∵AE = AD，AC = AC，∴△ACE≌△ACD（SAS），∴∠ACD = ∠ACE = 135°，CD = CE，∴∠BCE = 90°，∴BE2 = BC2 + CE2，∴BE2 = CD2 + BC2． (1)由等腰直角三角形的性质可得∠BAD = ∠CAD = 45°，由轴对称的性质可得AD = AE，DE⊥AC，可求∠DAE = 90°，可得结论；(2)①由题意画出图形即可；②由“SAS”可证ACE≌ACD，可得∠ACD = ∠ACE = 135°，CD = CE，由勾股定理可求解．本题是几何变换综合题，考查了全等三角形的判定和性质，等腰直角三角形的性质，勾股定理等知识，灵活运用这些性质解决问题是解题的关键．",
+      "type": "解答题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "65648ab5d2accb517d259a13fb26d39c",
+        "exam_point": "几何变换综合",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2021-2022学年北京市平谷区八年级（上）期末数学试卷",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:38:44.780157"
+      }
+    },
+    {
+      "id": "a4742bb921a6a53836fb08e9361dadf0",
+      "content": "小明用计算器求了一些正数的平方,记录如下表:1515.115.215.315.415.515.615.715.815.916225228.01231.04234.09237.16240.25243.36246.49249.64252.81256下面有四个推断:①②比大3.23③一定有4个整数的算术平方根在之间④对于小于15的两个正数,若它们的差等于0.1,则它们的平方的差小于3.01所有合理推断的序号是（ ）A．①④B．①②③C．①②④D．①③④",
+      "answer": "【答案】【解析】",
+      "full_text": "小明用计算器求了一些正数的平方,记录如下表:1515.115.215.315.415.515.615.715.815.916225228.01231.04234.09237.16240.25243.36246.49249.64252.81256下面有四个推断:①②比大3.23③一定有4个整数的算术平方根在之间④对于小于15的两个正数,若它们的差等于0.1,则它们的平方的差小于3.01所有合理推断的序号是（ ）A．①④B．①②③C．①②④D．①③④ 【答案】【解析】",
+      "type": "计算题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "a4742bb921a6a53836fb08e9361dadf0",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京人民大学附属中学朝阳学校2022-2023学年七年级下学期期中数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:34.486710"
+      }
+    },
+    {
+      "id": "6e7c94f6478d2e6c51c035c2055357b6",
+      "content": "对于有理数a,b,我们规定运算\"\":ab = a + b / 2.(1)计算:12 = ______；(2)对于任意有理数a,b,c,若(ab)c = a(bc)成立,则称运算\"\"满足结合律.请判断运算\"\"是否满足结合律:______(填\"满足\"或\"不满足\").",
+      "answer": "【答案】（1）由题意得：12 = 1 + 2 / 2 = 1.5，故答案为：1.5；(2)由题意得：(ab)c = a + b / 2c = + b / 2 + c2 = a + b + 2c / 4，a(bc) = ab + c / 2 = a + + c / 22 = 2a + b + c / 4，(ab)c≠a(bc)，运算“”不满足结合律，故答案为：不满足.",
+      "full_text": "对于有理数a,b,我们规定运算\"\":ab = a + b / 2.(1)计算:12 = ______；(2)对于任意有理数a,b,c,若(ab)c = a(bc)成立,则称运算\"\"满足结合律.请判断运算\"\"是否满足结合律:______(填\"满足\"或\"不满足\"). 【答案】（1）由题意得：12 = 1 + 2 / 2 = 1.5，故答案为：1.5；(2)由题意得：(ab)c = a + b / 2c = + b / 2 + c2 = a + b + 2c / 4，a(bc) = ab + c / 2 = a + + c / 22 = 2a + b + c / 4，(ab)c≠a(bc)，运算“”不满足结合律，故答案为：不满足.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "6e7c94f6478d2e6c51c035c2055357b6",
+        "exam_point": "有理数的混合运算",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市海淀区七年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:26.884003"
+      }
+    },
+    {
+      "id": "ec4038e48f18ce9e8c0db20a057297d7",
+      "content": "在平面直角坐标系中，点，在反比例函数的图像上，则的值为______．",
+      "answer": "",
+      "full_text": "在平面直角坐标系中，点，在反比例函数的图像上，则的值为______．",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "ec4038e48f18ce9e8c0db20a057297d7",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市海淀区首师大附属中学2022-2023学年九年级下学期数学阶段测试（3月）",
+        "quality": "精品",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:04.625676"
+      }
+    },
+    {
+      "id": "b38ef4e82c2361dee4c0bd9067b35136",
+      "content": "将含30°的直角三角板与直尺如图所示放置,若2 = 40°,则1的大小为______(度).",
+      "answer": "【答案】直尺对边平行，2 = 3，4 = 90°，1 = 90° - 2 = 50°，故答案为50.",
+      "full_text": "将含30°的直角三角板与直尺如图所示放置,若2 = 40°,则1的大小为______(度). 【答案】直尺对边平行，2 = 3，4 = 90°，1 = 90° - 2 = 50°，故答案为50.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "b38ef4e82c2361dee4c0bd9067b35136",
+        "exam_point": "平行线的性质",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市东城区广渠门中学七年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:36.710859"
+      }
+    },
+    {
+      "id": "94e5359ab77fd3b662057b63fb98788a",
+      "content": "计算题:(1)2(x - 1)^2 = 288；(2){arrayl2x + 3y = 72x - y = 5..",
+      "answer": "【答案】(1)2(x - 1)^2 = 288，(x - 1)^2 = 144，x - 1 = ± 12，即x - 1 = 12或x - 1 = - 12，解得x = 13或x = - 11；(2){arrayl2x + 3y = 7①2x - y = 5②.，① - ②，得4y = 2，解得y = 1 / 2，把y = 1 / 2代入②，得2x - 1 / 2 = 5，解得x = 11 / 4，故方程组的解为{arraylx = 11 / 4 = 1 / 2..",
+      "full_text": "计算题:(1)2(x - 1)^2 = 288；(2){arrayl2x + 3y = 72x - y = 5.. 【答案】(1)2(x - 1)^2 = 288，(x - 1)^2 = 144，x - 1 = ± 12，即x - 1 = 12或x - 1 = - 12，解得x = 13或x = - 11；(2){arrayl2x + 3y = 7①2x - y = 5②.，① - ②，得4y = 2，解得y = 1 / 2，把y = 1 / 2代入②，得2x - 1 / 2 = 5，解得x = 11 / 4，故方程组的解为{arraylx = 11 / 4 = 1 / 2..",
+      "type": "计算题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "94e5359ab77fd3b662057b63fb98788a",
+        "exam_point": "解二元一次方程组——代入消元法;解二元一次方程组",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京四十四中七年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:32.219542"
+      }
+    },
+    {
+      "id": "a1c96030bacc25d072277a71a4879165",
+      "content": "随着产品质量的提升和国际市场的开拓,中国新能源汽车的出口潜力巨大.2021年,我国新能源汽车出口约30万辆；2023年,我国新能源汽车出口量约120万辆.求从2021年到2023年,我国的新能源汽车出口量的年平均增长率.",
+      "answer": "【答案】设从2021年到2023年，我国的新能源汽车出口量的年平均增长率为x，由题意得：30(1 + x)^2 = 120，解得：x_1 = 1 = 100%，x_2 = - 3(不符合题意，舍去)，答：从2021年到2023年，我国的新能源汽车出口量的年平均增长率为100%.",
+      "full_text": "随着产品质量的提升和国际市场的开拓,中国新能源汽车的出口潜力巨大.2021年,我国新能源汽车出口约30万辆；2023年,我国新能源汽车出口量约120万辆.求从2021年到2023年,我国的新能源汽车出口量的年平均增长率. 【答案】设从2021年到2023年，我国的新能源汽车出口量的年平均增长率为x，由题意得：30(1 + x)^2 = 120，解得：x_1 = 1 = 100%，x_2 = - 3(不符合题意，舍去)，答：从2021年到2023年，我国的新能源汽车出口量的年平均增长率为100%.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "a1c96030bacc25d072277a71a4879165",
+        "exam_point": "一元二次方程的应用",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市石景山区八年级（下）期末数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:34.090051"
+      }
+    },
+    {
+      "id": "4b7943eb1ef6fc46463d01f6ef97deb4",
+      "content": "如图，AE平分，D为AE上一点，．（1）求证：；（2）若D为AE中点，，求CD的长．",
+      "answer": "",
+      "full_text": "如图，AE平分，D为AE上一点，．（1）求证：；（2）若D为AE中点，，求CD的长．",
+      "type": "解答题",
+      "difficulty": "一般",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "4b7943eb1ef6fc46463d01f6ef97deb4",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京海淀区北京市十一学校2022-2023学年九年级上学期期末数学试卷",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:39:04.649098"
+      }
+    },
+    {
+      "id": "05ed52189b3d911e745e90e685473d97",
+      "content": "如果两个三角形的两条边和其中一边上的高对应相等,那么这两个三角形的第三边所对的角的关系是________________.",
+      "answer": "【答案】【解析】",
+      "full_text": "如果两个三角形的两条边和其中一边上的高对应相等,那么这两个三角形的第三边所对的角的关系是________________. 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "05ed52189b3d911e745e90e685473d97",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市朝阳区陈经纶中学分校2023-2024学年八年级上学期第一次月考数学试题",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:12.600092"
+      }
+    },
+    {
+      "id": "7397d280f7af4bbdaddfa925a5ecd330",
+      "content": "某医院医生为了研究该院某种疾病的诊断情况，需要调查来院就诊的病人的两个生理指标，，于是他分别在这种疾病的患者和非患者中，各随机选取20人作为调查对象，将收集到的数据整理后，绘制统计图如下：注“●”表示患者，“▲”表示非患者．根据以上信息，回答下列问题：（1）在这40名被调查者中，①指标低于0．4的有 人；②将20名患者的指标的平均数记作，方差记作，20名非患者的指标的平均数记作，方差记作，则 ， (填“＞”，“ = ”或“＜”)；（2）来该院就诊的500名未患这种疾病的人中，估计指标低于0．3的大约有 人；（3）若将“指标低于0．3，且指标低于0．8”作为判断是否患有这种疾病的依据，则发生漏判的概率多少．",
+      "answer": "",
+      "full_text": "某医院医生为了研究该院某种疾病的诊断情况，需要调查来院就诊的病人的两个生理指标，，于是他分别在这种疾病的患者和非患者中，各随机选取20人作为调查对象，将收集到的数据整理后，绘制统计图如下：注“●”表示患者，“▲”表示非患者．根据以上信息，回答下列问题：（1）在这40名被调查者中，①指标低于0．4的有 人；②将20名患者的指标的平均数记作，方差记作，20名非患者的指标的平均数记作，方差记作，则 ， (填“＞”，“ = ”或“＜”)；（2）来该院就诊的500名未患这种疾病的人中，估计指标低于0．3的大约有 人；（3）若将“指标低于0．3，且指标低于0．8”作为判断是否患有这种疾病的依据，则发生漏判的概率多少．",
+      "type": "解答题",
+      "difficulty": "一般",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "7397d280f7af4bbdaddfa925a5ecd330",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023年北京市西城区第三十五中学九年级下学期数学月考（3月）试卷",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:39:04.667800"
+      }
+    },
+    {
+      "id": "f3568a45f74cbe5443d4bea3585691e5",
+      "content": "解不等式组{arrayl2x - 3＞x - 5 2x + 6 / 3＜2 - x.,并把解集在数轴上表示出来.",
+      "answer": "【答案】{arrayl2x - 3＞x - 5① 2x + 6 / 3＜2 - x②.解不等式①得，x - 2，解不等式②得，x 0，原不等式组的解集为 - 2 x 0.把它的解集在数轴上表示出来如图：.",
+      "full_text": "解不等式组{arrayl2x - 3＞x - 5 2x + 6 / 3＜2 - x.,并把解集在数轴上表示出来. 【答案】{arrayl2x - 3＞x - 5① 2x + 6 / 3＜2 - x②.解不等式①得，x - 2，解不等式②得，x 0，原不等式组的解集为 - 2 x 0.把它的解集在数轴上表示出来如图：.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "f3568a45f74cbe5443d4bea3585691e5",
+        "exam_point": "解二元一次方程组——代入消元法;在数轴上表示不等式的解集;解一元一次不等式组;解二元一次方程组",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市朝阳区陈经纶中学帝景劲松分校九年级（下）月考数学试卷（3月份）",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:45.542946"
+      }
+    },
+    {
+      "id": "5113c5b592a960adf8758a63f5b8cb2e",
+      "content": "数 - 5.678用四舍五入精确到0.1得到______,近似数2.50 × 10^3精确到______位.",
+      "answer": "【答案】数 - 5.678用四舍五入精确到0.1得到 - 5.7，近似数2.50 × 10^3精确到十位.故答案为： - 5.7，十.",
+      "full_text": "数 - 5.678用四舍五入精确到0.1得到______,近似数2.50 × 10^3精确到______位. 【答案】数 - 5.678用四舍五入精确到0.1得到 - 5.7，近似数2.50 × 10^3精确到十位.故答案为： - 5.7，十.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "5113c5b592a960adf8758a63f5b8cb2e",
+        "exam_point": "近似数与有效数字",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2024-2025学年北京161中七年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:23.020562"
+      }
+    },
+    {
+      "id": "0e8a20b8d848a2815e679952b510f021",
+      "content": "剪纸艺术是最古老的中国民间艺术之一,先后入选中国国家级非物质文化遗产名录和人类非物质文化遗产代表作名录.以下剪纸中,为中心对称图形的是（ ） C",
+      "answer": "【答案】A.该图形不是中心对称图形，故此选项不合题意；B.该图形不是中心对称图形，故此选项不合题意；C.该图形是中心对称图形，故此选项符合题意；D.该图形不是中心对称图形，故此选项不合题意.故选：C.",
+      "full_text": "剪纸艺术是最古老的中国民间艺术之一,先后入选中国国家级非物质文化遗产名录和人类非物质文化遗产代表作名录.以下剪纸中,为中心对称图形的是（ ） C 【答案】A.该图形不是中心对称图形，故此选项不合题意；B.该图形不是中心对称图形，故此选项不合题意；C.该图形是中心对称图形，故此选项符合题意；D.该图形不是中心对称图形，故此选项不合题意.故选：C.",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "0e8a20b8d848a2815e679952b510f021",
+        "exam_point": "轴对称图形",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市101中学九年级（下）月考数学试卷（3月份）",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:13.999154"
+      }
+    },
+    {
+      "id": "7b1fba570fdc9aa4a95cd18b3c381aeb",
+      "content": "下列各数中的无理数是（ ） 1 / 4 0.．3 - √5 [3]8 C",
+      "answer": "【答案】A、是分数，是有理数，选项错误；B、是无限循环小数，是有理数，选项错误；C、正确；D、[3]8 = 2是整数，是有理数，选项错误.故选：C.",
+      "full_text": "下列各数中的无理数是（ ） 1 / 4 0.．3 - √5 [3]8 C 【答案】A、是分数，是有理数，选项错误；B、是无限循环小数，是有理数，选项错误；C、正确；D、[3]8 = 2是整数，是有理数，选项错误.故选：C.",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "7b1fba570fdc9aa4a95cd18b3c381aeb",
+        "exam_point": "无理数",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京三十五中七年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:28.693776"
+      }
+    },
+    {
+      "id": "8893c0729d38bb6465a0bf8021e35c47",
+      "content": "已知抛物线y = x^2 + 2x经过点( - 3,y_1),(2,y_2),则下列结论正确的是（ ） y_1 y_2 y_1 = y_2 y_1 y_2 y_1≥slant y_2 C",
+      "answer": "【答案】y = x^2 + 2x = (x + 1)^2 - 1，抛物线开口向上，对称轴为直线x = - 1，当x - 1时，y随x的增大而增大，点( - 3，y_1)关于直线x = - 1的对称点为(1，y_1)，且 - 1 1 2，y_1 y_2.故选：C.",
+      "full_text": "已知抛物线y = x^2 + 2x经过点( - 3,y_1),(2,y_2),则下列结论正确的是（ ） y_1 y_2 y_1 = y_2 y_1 y_2 y_1≥slant y_2 C 【答案】y = x^2 + 2x = (x + 1)^2 - 1，抛物线开口向上，对称轴为直线x = - 1，当x - 1时，y随x的增大而增大，点( - 3，y_1)关于直线x = - 1的对称点为(1，y_1)，且 - 1 1 2，y_1 y_2.故选：C.",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "8893c0729d38bb6465a0bf8021e35c47",
+        "exam_point": "二次函数",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市延庆区九年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:30.485941"
+      }
+    },
+    {
+      "id": "52d032858323e06db97355d650c0fc16",
+      "content": "在学习完全等三角形及轴对称的知识后，小明经过思考得出猜想：“如果一个三角形一边上的中点到另两条边的距离相等，那么这个三角形是等腰三角形”．老师说小明的猜想是正确的．请你帮助小明完成以上猜想的证明．已知：求证：证明：",
+      "answer": "",
+      "full_text": "在学习完全等三角形及轴对称的知识后，小明经过思考得出猜想：“如果一个三角形一边上的中点到另两条边的距离相等，那么这个三角形是等腰三角形”．老师说小明的猜想是正确的．请你帮助小明完成以上猜想的证明．已知：求证：证明： 根据题意写出已知，求证，然后根据题意，作出合适的辅助线，再根据HL可以证明RtDEB≌RtDFC，从而可以得到∠B = ∠C，再根据等角对等边得到AB = AC，从而可以判段ABC的形状．本题考查全等三角形的判定和性质、等腰三角形的判定，解答本题的关键是明确题意，写出已知、求证和证明过程．",
+      "type": "解答题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "52d032858323e06db97355d650c0fc16",
+        "exam_point": "初中数学",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市朝阳区陈经纶中学八年级（上）期中数学试卷",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:39:02.514811"
+      }
+    },
+    {
+      "id": "3fc292bbd326ce79f37f9f9c24f5c977",
+      "content": "若一个正多边形的一个内角是,则这个正多边形的边数为（ ）A．8B．7C．6D．5",
+      "answer": "【答案】",
+      "full_text": "若一个正多边形的一个内角是,则这个正多边形的边数为（ ）A．8B．7C．6D．5 【答案】",
+      "type": "填空题",
+      "difficulty": "一般",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "3fc292bbd326ce79f37f9f9c24f5c977",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市首都师范大学附属中学2021-2022下学期九年级下学期3月月考数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:20.749674"
+      }
+    },
+    {
+      "id": "2c0a49d08f26300f788beb8508b9c9ef",
+      "content": "下列各数中,是负整数的是（ ）A．B．C．D．",
+      "answer": "【答案】",
+      "full_text": "下列各数中,是负整数的是（ ）A．B．C．D． 【答案】",
+      "type": "填空题",
+      "difficulty": "一般",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "2c0a49d08f26300f788beb8508b9c9ef",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京清华大学附属中学朝阳学校2023-2024学年七年级上学期期中数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:18.092690"
+      }
+    },
+    {
+      "id": "c5f5ec986eba57dd9d5d8d46cdb74a19",
+      "content": "请在下列空格内填写结论或理由，完成推理过程．已知：如图，∠B = ∠BGD，∠BGC = ∠F.求证：∠B + ∠F = 180°.证明：∠B = ∠BGD(已知)，∴______ / ! / ______(______).∵∠BGC = ∠F(已知)，∴CD / ! / EF(______).∴AB / ! / ______(______).∴∠B + ∠F = 180°(______).",
+      "answer": "",
+      "full_text": "请在下列空格内填写结论或理由，完成推理过程．已知：如图，∠B = ∠BGD，∠BGC = ∠F.求证：∠B + ∠F = 180°.证明：∠B = ∠BGD(已知)，∴______ / ! / ______(______).∵∠BGC = ∠F(已知)，∴CD / ! / EF(______).∴AB / ! / ______(______).∴∠B + ∠F = 180°(______). 证明：∠B = ∠BGD(已知)，∴AB / ! / CD(内错角相等，两直线平行)，∵∠BGC = ∠F(已知)，∴CD / ! / EF(同位角相等，两直线平行)，∴AB / ! / EF(平行于同一直线的两直线互相平行)，∴∠B + ∠F = 180°(两直线平行，同旁内角互补)，故答案为：AB；CD；内错角相等，两直线平行；同位角相等，两直线平行；EF；平行于同一直线的两直线互相平行；两直线平行，同旁内角互补．根据平行线的判定定理与性质定理求解即可．此题考查了平行线的判定与性质，熟记平行线的判定定理与性质定理是解题的关键．",
+      "type": "解答题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "c5f5ec986eba57dd9d5d8d46cdb74a19",
+        "exam_point": "平行线的判定与性质",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2021-2022学年北京市通州区七年级（下）期末数学试卷",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:39:01.911493"
+      }
+    },
+    {
+      "id": "65d2a899c6265bb799eb4de78e8b44c7",
+      "content": "已知(x - 3)^2 + |y + 4| = 0,y^x = ______.",
+      "answer": "【答案】根据题意得：{arraylx - 3 = 0 + 4 = 0.，解得：{arraylx = 3 = - 4.，则y^x = - 64.故答案为： - 64.",
+      "full_text": "已知(x - 3)^2 + |y + 4| = 0,y^x = ______. 【答案】根据题意得：{arraylx - 3 = 0 + 4 = 0.，解得：{arraylx = 3 = - 4.，则y^x = - 64.故答案为： - 64.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "65d2a899c6265bb799eb4de78e8b44c7",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2024-2025学年北京五十中七年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:25.795033"
+      }
+    },
+    {
+      "id": "ef69f9b880b95cbc36c071748609b7f3",
+      "content": "甲、乙两人同时从A地出发,如果甲向南行走48m,记作 + 48m,那么乙向北行走32m,记作______m.",
+      "answer": "【答案】如果甲向南行走48m，记作 + 48m，那么乙向北行走32m，记作 - 32m.故答案为： - 32.",
+      "full_text": "甲、乙两人同时从A地出发,如果甲向南行走48m,记作 + 48m,那么乙向北行走32m,记作______m. 【答案】如果甲向南行走48m，记作 + 48m，那么乙向北行走32m，记作 - 32m.故答案为： - 32.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "ef69f9b880b95cbc36c071748609b7f3",
+        "exam_point": "正数与负数",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京大兴七年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:44.957804"
+      }
+    },
+    {
+      "id": "be0efd140d6bc25583f1897565f5f227",
+      "content": "计算:4x / y^3•y / 2x^2 ÷ 4 / xy^3.",
+      "answer": "【答案】原式 = 4x / y^3·y / 2x^2·y^34 = y / 2.",
+      "full_text": "计算:4x / y^3•y / 2x^2 ÷ 4 / xy^3. 【答案】原式 = 4x / y^3·y / 2x^2·y^34 = y / 2.",
+      "type": "计算题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "be0efd140d6bc25583f1897565f5f227",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京九十六中八年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "计算题",
+        "processing_timestamp": "2025-11-10T22:39:38.073337"
+      }
+    },
+    {
+      "id": "fc74670d772b99feec855e772d73ef01",
+      "content": "如图是甲、乙两名射击运动员10次射击训练成绩的统计图,如果甲、乙这10次射击成绩的方差为s甲2,s乙2,那么s甲2___s乙2．（填\"＞\",\"＝\"或\"＜\"）",
+      "answer": "【答案】【解析】",
+      "full_text": "如图是甲、乙两名射击运动员10次射击训练成绩的统计图,如果甲、乙这10次射击成绩的方差为s甲2,s乙2,那么s甲2___s乙2．（填\"＞\",\"＝\"或\"＜\"） 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "fc74670d772b99feec855e772d73ef01",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023年北京市东城区广渠门中学中考一检数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:46.797053"
+      }
+    },
+    {
+      "id": "4620ec4c65162d9e6cd8faeeada87499",
+      "content": "规定:f(x) = |x - 2|,g(y) = |y + 3|.例如f( - 4) = | - 4 - 2|,g( - 4) = | - 4 + 3|.下列结论中,(1)若f(x) + g(y) = 0,则2x - 3y = 13；②若x - 3,则f(x) + g(x) = - 1 - 2x；③能使f(x) = g(x)成立的x的值不存在；④式子f(x - 1) + g(x + 1)的最小值是7.其中正确的所有结论是（ ） ①②③ ①②④ ①③④ ②③④ B",
+      "answer": "【答案】f(x) + g(y) = 0，即|x - 2| + |y + 3| = 0时，解得x = 2，y = - 3，2x - 3y = 2 × 2 - 3 × ( - 3) = 13，语句①表述符合题意；若x - 3，则f(x) + g(x) = |x - 2| + |x + 3| = - x + 2 - x - 3 = - 1 - 2x语句②表述符合题意；当x - 3时，若f(x) = g(x)，即 - x + 2 = - x - 3，此时无解，当 - 3≤slant x 2时，若f(x) = g(x)，即 - x + 2 = x + 3，解得x = - 1 / 2，当x≥slant 2时，若f(x) = g(x)，即x - 2 = x + 3，此时无解，语句③表述不符合题意；由题意得，f(x - 1) + g(x + 1) = |x - 1 - 2| + |x + 1 + 3| = |x - 3| + |x + 4|，当x - 4时，f(x - 1) + g(x + 1) = - x + 3 - x - 4 = - 2x - 1 7，当 - 4≤slant x≤slant 3时，f(x - 1) + g(x + 1) = - x + 3 + x + 4 = 7，当x 3时，f(x - 1) + g(x + 1) = x - 3 + x + 4 = 2x + 1 7，语句④表述符合题意；故选：B.",
+      "full_text": "规定:f(x) = |x - 2|,g(y) = |y + 3|.例如f( - 4) = | - 4 - 2|,g( - 4) = | - 4 + 3|.下列结论中,(1)若f(x) + g(y) = 0,则2x - 3y = 13；②若x - 3,则f(x) + g(x) = - 1 - 2x；③能使f(x) = g(x)成立的x的值不存在；④式子f(x - 1) + g(x + 1)的最小值是7.其中正确的所有结论是（ ） ①②③ ①②④ ①③④ ②③④ B 【答案】f(x) + g(y) = 0，即|x - 2| + |y + 3| = 0时，解得x = 2，y = - 3，2x - 3y = 2 × 2 - 3 × ( - 3) = 13，语句①表述符合题意；若x - 3，则f(x) + g(x) = |x - 2| + |x + 3| = - x + 2 - x - 3 = - 1 - 2x语句②表述符合题意；当x - 3时，若f(x) = g(x)，即 - x + 2 = - x - 3，此时无解，当 - 3≤slant x 2时，若f(x) = g(x)，即 - x + 2 = x + 3，解得x = - 1 / 2，当x≥slant 2时，若f(x) = g(x)，即x - 2 = x + 3，此时无解，语句③表述不符合题意；由题意得，f(x - 1) + g(x + 1) = |x - 1 - 2| + |x + 1 + 3| = |x - 3| + |x + 4|，当x - 4时，f(x - 1) + g(x + 1) = - x + 3 - x - 4 = - 2x - 1 7，当 - 4≤slant x≤slant 3时，f(x - 1) + g(x + 1) = - x + 3 + x + 4 = 7，当x 3时，f(x - 1) + g(x + 1) = x - 3 + x + 4 = 2x + 1 7，语句④表述符合题意；故选：B.",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "4620ec4c65162d9e6cd8faeeada87499",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市海淀外国语实验学校七年级（上）月考数学试卷（12月份）",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:21.548985"
+      }
+    },
+    {
+      "id": "3f26e0fd25b40c442a8929393af754e8",
+      "content": "计算： - 1^2018 - 2 / 5 × ( - 20) + ( - 2)^2.",
+      "answer": "",
+      "full_text": "计算： - 1^2018 - 2 / 5 × ( - 20) + ( - 2)^2. 先算乘方，再算乘法，最后算加减．本题考查的是含乘方的有理数的混合运算，掌握“混合运算的运算顺序”是解本题的关键，含乘方的有理数的运算顺序为：先乘方，再乘除，最后算加减，有括号先计算括号内的运算．",
+      "type": "计算题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "3f26e0fd25b40c442a8929393af754e8",
+        "exam_point": "有理数的混合运算",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京十二中七年级（上）期中数学试卷",
+        "quality": "精品",
+        "question_type": "计算题",
+        "processing_timestamp": "2025-11-10T22:39:03.669366"
+      }
+    },
+    {
+      "id": "6bfa8a57f2ced8b73c7e64a2bda50fc8",
+      "content": "如图，在平行四边形ABCD中，E是边BC上3等分点，AE交BD于点F.则BEF与DAF的面积比为()1 / 31 / 41 / 61 / 9 D",
+      "answer": "",
+      "full_text": "如图，在平行四边形ABCD中，E是边BC上3等分点，AE交BD于点F.则BEF与DAF的面积比为()1 / 31 / 41 / 61 / 9 D 解：在平行四边形ABCD中，E是BC上的3等分点，∴AD / ! / BE，AD = BC，BE = 1 / 3AD，∴BEF∽DAF，∴_BEFS_DAF = (BE / AD)^2 = (1 / 3)^2 = 1 / 9，故选：D.利用平行四边形的性质以及相似三角形的判定得出BEF∽DAF，进而求出答案．此题主要考查了平行四边形的性质以及相似三角形的判定与性质，得出BEF∽DAF是解题关键．",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "6bfa8a57f2ced8b73c7e64a2bda50fc8",
+        "exam_point": "初中数学",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市昌平区回天高未融合学区九年级（上）期中数学试卷",
+        "quality": "精品",
+        "question_type": "选择题",
+        "processing_timestamp": "2025-11-10T22:38:59.872454"
+      }
+    },
+    {
+      "id": "6d2c2e050e3ed5449b5ef30913fb1424",
+      "content": "下表是某面包店的价目表:面包品种全麦面包芒果面包手撕面包切片面包奶香面包单价5元6元8元11元12元小明原本拿了4个面包去结账,结账时收银员告诉小明,店内有优惠活动,优惠方式为每买5个面包,其中1个价格最低的面包就免费.因此,小明又去拿了一个面包,这次,小明选择了一个手撕面包.(1)如果小明买的5个面包均不相同,那么小明需要支付______元；(2)如果小明原本的结账金额为n元,那么小明后来的结账金额为______元.(用含n的式子表示）",
+      "answer": "【答案】（1）根据题意得：6 + 8 + 11 + 12 = 37(元)，小明需要支付37元.故答案为：37；(2)当购买的面包中最便宜的面包是全麦面包时，小明后来的结账金额为n + 8 - 5 = (n + 3)(元)；当购买的面包中最便宜的面包是芒果面包时，小明后来的结账金额为n + 8 - 6 = (n + 2)(元)；当购买的面包中最便宜的面包是手撕面包时，小明后来的结账金额为n + 8 - 8 = n(元)。综上所述，小明后来的结账金额为n + 3或n + 2或n元.故答案为：n + 3或n + 2或n.",
+      "full_text": "下表是某面包店的价目表:面包品种全麦面包芒果面包手撕面包切片面包奶香面包单价5元6元8元11元12元小明原本拿了4个面包去结账,结账时收银员告诉小明,店内有优惠活动,优惠方式为每买5个面包,其中1个价格最低的面包就免费.因此,小明又去拿了一个面包,这次,小明选择了一个手撕面包.(1)如果小明买的5个面包均不相同,那么小明需要支付______元；(2)如果小明原本的结账金额为n元,那么小明后来的结账金额为______元.(用含n的式子表示） 【答案】（1）根据题意得：6 + 8 + 11 + 12 = 37(元)，小明需要支付37元.故答案为：37；(2)当购买的面包中最便宜的面包是全麦面包时，小明后来的结账金额为n + 8 - 5 = (n + 3)(元)；当购买的面包中最便宜的面包是芒果面包时，小明后来的结账金额为n + 8 - 6 = (n + 2)(元)；当购买的面包中最便宜的面包是手撕面包时，小明后来的结账金额为n + 8 - 8 = n(元)。综上所述，小明后来的结账金额为n + 3或n + 2或n元.故答案为：n + 3或n + 2或n.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "6d2c2e050e3ed5449b5ef30913fb1424",
+        "exam_point": "一元一次方程的应用",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市延庆区七年级（下）期末数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:26.713668"
+      }
+    },
+    {
+      "id": "d12e9211f5778557dcc9aabd398de849",
+      "content": "已知有理数a,b,c在数轴上的对应点的位置如图所示,且满足,则下列各式:①；②；③,其中正确的有（ ）A．0个B．1个C．2个D．3个",
+      "answer": "【答案】【解析】",
+      "full_text": "已知有理数a,b,c在数轴上的对应点的位置如图所示,且满足,则下列各式:①；②；③,其中正确的有（ ）A．0个B．1个C．2个D．3个 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "d12e9211f5778557dcc9aabd398de849",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市海淀区清华大学附属中学2023-2024学年七年级上学期月考数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:40.721944"
+      }
+    },
+    {
+      "id": "04dc95969734e060b566ce5ce5632f26",
+      "content": "在数学课上，老师说统计学中常用的平均数不是只有算术平均数一种，好学的小聪通过网络搜索，又得到了两种平均数的定义，他把三种平均数的定义整理如下：对于两个数a，b，称为a，b这两个数的算术平均数，称为a，b这两个数的几何平均数，称为a，b这两个数的平方平均数．小聪根据上述定义，探究了一些问题，下面是他的探究过程，请你补充完整：（1）若a = - 1，b = - 2，则M = ，N = ，P = ；（2）小聪发现当a，b两数异号时，在实数范围内N没有意义，所以决定只研究当a，b都是正数时这三种平均数的大小关系．结合乘法公式和勾股定理的学习经验，他选择构造几何图形，用面积法解决问题：如图，画出边长为a + b的正方形和它的两条对角线，则图1中阴影部分的面积可以表示N2． ①请分别在图2，图3中用阴影标出一个面积为M2，P2的图形；②借助图形可知当a，b都是正数时，M，N，P的大小关系是： （把M，N，P从小到大排列，并用“＜”或“≤”号连接）．",
+      "answer": "",
+      "full_text": "在数学课上，老师说统计学中常用的平均数不是只有算术平均数一种，好学的小聪通过网络搜索，又得到了两种平均数的定义，他把三种平均数的定义整理如下：对于两个数a，b，称为a，b这两个数的算术平均数，称为a，b这两个数的几何平均数，称为a，b这两个数的平方平均数．小聪根据上述定义，探究了一些问题，下面是他的探究过程，请你补充完整：（1）若a = - 1，b = - 2，则M = ，N = ，P = ；（2）小聪发现当a，b两数异号时，在实数范围内N没有意义，所以决定只研究当a，b都是正数时这三种平均数的大小关系．结合乘法公式和勾股定理的学习经验，他选择构造几何图形，用面积法解决问题：如图，画出边长为a + b的正方形和它的两条对角线，则图1中阴影部分的面积可以表示N2． ①请分别在图2，图3中用阴影标出一个面积为M2，P2的图形；②借助图形可知当a，b都是正数时，M，N，P的大小关系是： （把M，N，P从小到大排列，并用“＜”或“≤”号连接）．",
+      "type": "解答题",
+      "difficulty": "一般",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "04dc95969734e060b566ce5ce5632f26",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市朝阳区陈经纶劲松分校2022~2023学年八年级下学期3月月考数学试卷",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:39:04.678130"
+      }
+    },
+    {
+      "id": "887e025c8766592d5f20e79725a22d90",
+      "content": "课间操时,小华、小军、小刚的位置如图,小华对小刚说,如果我的位置用表示,小军的位置用表示,那么你的位置可以表示成（ ） A．B．C．D．",
+      "answer": "【答案】【解析】",
+      "full_text": "课间操时,小华、小军、小刚的位置如图,小华对小刚说,如果我的位置用表示,小军的位置用表示,那么你的位置可以表示成（ ） A．B．C．D． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "887e025c8766592d5f20e79725a22d90",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市朝阳外国语学校2022-2023学年七年级下学期期中数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:30.478802"
+      }
+    },
+    {
+      "id": "89ff9b78a0c7f06e4b3bfba433f74842",
+      "content": "某游乐园有甲、乙两个自行车租车营业点，顾客租车后当天须在营业结束前在任意一个营业点还车．某一天该游乐园营业结束清点车辆时，发现所有出租的自行车都已经归还，在甲营业点归还的自行车比从甲营业点出租的多4辆，当天从甲营业点出租且在甲营业点归还的自行车为25辆，从乙营业点出租且在乙营业点归还的自行车为23辆．设当天从甲营业点出租自行车x辆，从乙营业点出租自行车y辆，下面结论中，①在甲营业点归还的自行车为(x + 4)辆；②从甲营业点出租且在乙营业点归还的自行车为(x - 25)辆；③x与y之间的数量关系为y = x + 2.所有正确结论的序号为 ______. ①②③",
+      "answer": "①②③",
+      "full_text": "某游乐园有甲、乙两个自行车租车营业点，顾客租车后当天须在营业结束前在任意一个营业点还车．某一天该游乐园营业结束清点车辆时，发现所有出租的自行车都已经归还，在甲营业点归还的自行车比从甲营业点出租的多4辆，当天从甲营业点出租且在甲营业点归还的自行车为25辆，从乙营业点出租且在乙营业点归还的自行车为23辆．设当天从甲营业点出租自行车x辆，从乙营业点出租自行车y辆，下面结论中，①在甲营业点归还的自行车为(x + 4)辆；②从甲营业点出租且在乙营业点归还的自行车为(x - 25)辆；③x与y之间的数量关系为y = x + 2.所有正确结论的序号为 ______. ①②③ ①②③ 解：由题意可知，在甲营业点归还的自行车比从甲营业点出租的多4辆，∵当天从甲营业点出租自行车x辆，∴在甲营业点归还的自行车有(x + 4)辆，故①正确，符合题意；∵从甲营业点出租且在甲营业点归还的自行车有25辆，甲营业点出租的车辆数 - 甲营业点出租且在甲营业点归还的车辆数 = 甲营业点出租且在乙营业点归还的车辆数，∴在甲营业点出租且在乙营业点归还的车有(x - 25)辆，故②正确，符合题意；∵从乙营业点出租且在乙营业点归还的自行车有23辆，∴在乙营业点出租且在甲营业点归还的车有(y - 23)辆，∴(x + 4) = 25 + (y - 23)，化简得，y = x + 2，故③正确，符合题意；故答案为：①②③．先由在甲处出租和在甲处归还比在甲处出租的多余数得到在甲处归还的车辆数，然后由在甲处出租和在甲处出租且在甲处归还的车辆数得到在甲处出租且在乙处归还的车辆数，最后由在乙处出租且在乙处归还的车辆数求得x与y之间的数量关系．本题考查了代数式的应用，解题的关键是正确理解题目条件中的信息．",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "89ff9b78a0c7f06e4b3bfba433f74842",
+        "exam_point": "列代数式",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2021-2022学年北京市朝阳区八年级（上）期末数学试卷",
+        "quality": "精品",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:38:45.399890"
+      }
+    },
+    {
+      "id": "1f6546a56efb4ecf36e71df35a8c8863",
+      "content": "如图，平行四边形ABCD中，DE平分∠ADC，交BC边于点E，已知AD = 6，BE = 2，则平行四边形ABCD的周长为 ______. 20",
+      "answer": "20",
+      "full_text": "如图，平行四边形ABCD中，DE平分∠ADC，交BC边于点E，已知AD = 6，BE = 2，则平行四边形ABCD的周长为 ______. 20 20 解：∵四边形ABCD是平行四边形，DE平分∠ADC，∴AD / ! / BC，CD = AB，∠EDC = ∠ADE，AD = BC = 6，∴∠DEC = ∠ADE，∴∠DEC = ∠CDE，∴CE = CD，∴BC = BE + CE = 2 + EC = 6，∴EC = 4 = CD，∴▱ABCD的周长 = 2 × (4 + 6) = 20，故答案为：20.由平行四边形的性质和角平分线的性质求出CD的长，即可求解．本题考查了平行四边形的性质，角平分线的性质，掌握平行四边形的性质是解题的关键．",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "1f6546a56efb4ecf36e71df35a8c8863",
+        "exam_point": "平行四边形的性质",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2021-2022学年北京市海淀区师达中学八年级（下）第二次段考数学试卷",
+        "quality": "精品",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:38:58.948168"
+      }
+    },
+    {
+      "id": "2be0c0b87689ae7b538427715b5c79ec",
+      "content": "在RtABC中,ACB = 90°,AC = BC = 1,点Q在直线BC上,且AQ = 2,则线段BQ的长为______.",
+      "answer": "【答案】分两种情况：(1)点Q在线段BC的延长线上，如图：ACB = 90°，ACQ = 180° - 90° = 90°，AC = 1，AQ = 2，QC = √2^2 - 1^2 = √3，BC = 1，BQ = QC + BC = √3 + 1；(2)点Q在线段CB的延长线上，如图：ACB = 90°，AC = 1，AQ = 2，QC = √2^2 - 1^2 = √3，BC = 1，BQ = QC - BC = √3 - 1.综上，线段BQ的长为√3 + 1或√3 - 1.故答案为：√3 + 1或√3 - 1.",
+      "full_text": "在RtABC中,ACB = 90°,AC = BC = 1,点Q在直线BC上,且AQ = 2,则线段BQ的长为______. 【答案】分两种情况：(1)点Q在线段BC的延长线上，如图：ACB = 90°，ACQ = 180° - 90° = 90°，AC = 1，AQ = 2，QC = √2^2 - 1^2 = √3，BC = 1，BQ = QC + BC = √3 + 1；(2)点Q在线段CB的延长线上，如图：ACB = 90°，AC = 1，AQ = 2，QC = √2^2 - 1^2 = √3，BC = 1，BQ = QC - BC = √3 - 1.综上，线段BQ的长为√3 + 1或√3 - 1.故答案为：√3 + 1或√3 - 1.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "2be0c0b87689ae7b538427715b5c79ec",
+        "exam_point": "等腰三角形的性质",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市海淀区首都师大二附中八年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:18.060948"
+      }
+    },
+    {
+      "id": "6f25637fe1fc85bf5b96a002c9c46b37",
+      "content": "光线在不同介质中的传播速度不同,因此当光线从水中射向空气时,要发生折射.由于折射率相同,所以在水中平行的光线,在空气中也是平行的.如图,当1 = 45°,2 = 122°时,3和4的度数分别是（ ） 58°，122° 45°，68° 45°，58° 45°，45° C",
+      "answer": "【答案】EG∥FH,1 = 45°，3 = 1 = 45°.AB∥CD,2 = 122°，ECD = 180° - 122° = 58°.CE∥DF，4 = ECD = 58°.故选：C.",
+      "full_text": "光线在不同介质中的传播速度不同,因此当光线从水中射向空气时,要发生折射.由于折射率相同,所以在水中平行的光线,在空气中也是平行的.如图,当1 = 45°,2 = 122°时,3和4的度数分别是（ ） 58°，122° 45°，68° 45°，58° 45°，45° C 【答案】EG∥FH,1 = 45°，3 = 1 = 45°.AB∥CD,2 = 122°，ECD = 180° - 122° = 58°.CE∥DF，4 = ECD = 58°.故选：C.",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "6f25637fe1fc85bf5b96a002c9c46b37",
+        "exam_point": "平行线的性质",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市西城区育才学校七年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:26.966184"
+      }
+    },
+    {
+      "id": "a1a6ed8c85aabd1083a92cabf32dd413",
+      "content": "你知道为什么任何无限循环小数都可以写成分数形式吗?下面的解答过程会告诉你原因和方法．(1)阅读下列材料:问题:利用一元一次方程将化成分数．解:设．方程两边都乘以10,可得．由,可知,即7＋x＝10x．（请你体会将方程两边都乘以10起到的作用）可解得,即．填空:将写成分数形式为______．(2)请你仿照上述方法把下列两个小数化成分数,要求写出利用一元一次方程进行解答的过程:① ②",
+      "answer": "【答案】【解析】",
+      "full_text": "你知道为什么任何无限循环小数都可以写成分数形式吗?下面的解答过程会告诉你原因和方法．(1)阅读下列材料:问题:利用一元一次方程将化成分数．解:设．方程两边都乘以10,可得．由,可知,即7＋x＝10x．（请你体会将方程两边都乘以10起到的作用）可解得,即．填空:将写成分数形式为______．(2)请你仿照上述方法把下列两个小数化成分数,要求写出利用一元一次方程进行解答的过程:① ② 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "a1a6ed8c85aabd1083a92cabf32dd413",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市第一六一中学分校2023-2024学年七年级上学期期中数学试题",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:34.074939"
+      }
+    },
+    {
+      "id": "0b6a325d8e73d95de5ecc36ccc011390",
+      "content": "用科学记数法表示:______,用四舍五入法将取近似数并精确到,得到的值是______．",
+      "answer": "【答案】【解析】",
+      "full_text": "用科学记数法表示:______,用四舍五入法将取近似数并精确到,得到的值是______． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "0b6a325d8e73d95de5ecc36ccc011390",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市顺义区第五中学2023-2024学年七年级上学期期中数学试题",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:13.561750"
+      }
+    },
+    {
+      "id": "55ebaf9123ec6b70a5a5365e103235e3",
+      "content": "已知点P(a - 2b, - 2)​与点Q( - 6,2a + b)​关于原点对称，则3a - b = ​__________.",
+      "answer": "8",
+      "full_text": "已知点P(a - 2b, - 2)​与点Q( - 6,2a + b)​关于原点对称，则3a - b = ​__________. 8 【分析】本题考查了关于原点对称的点的坐标特征：横坐标与纵坐标分别互为相反数，解二元一次方程组；根据关于原点对称的点的坐标特征求出a与b的值，即可求得代数式的值．【详解】解：​点P(a - 2b, - 2)​与点Q( - 6,2a + b)​关于原点对称，{arrayla - 2b - 6 = 0 - 2 + 2a + b = 0.​，解得：{arrayla = 2 b = - 2.​；则3a - b = 3 × 2 - ( - 2) = 8​；故答案为：8.​",
+      "type": "填空题",
+      "difficulty": "一般",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "55ebaf9123ec6b70a5a5365e103235e3",
+        "exam_point": "代数式求值",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市北京市十一学校八年级下学期期末数学试题-自定义类型",
+        "quality": "精品",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:06.909565"
+      }
+    },
+    {
+      "id": "9adf57426126c91a767c59282a325636",
+      "content": "求下列各式中的x值:(1)x^2 - 1 = 5 / 4；(2)3(x - 4)^3 = - 375.",
+      "answer": "【答案】（1）移项合并同类项得，x^2 = 9 / 4，由于(± 3 / 2)^2 = 9 / 4，所以x = ± 3 / 2；(2)两边都除以3得，(x - 4)^3 = - 125，由于( - 5)^3 = - 125，所以x - 4 = - 5，即x = - 1.",
+      "full_text": "求下列各式中的x值:(1)x^2 - 1 = 5 / 4；(2)3(x - 4)^3 = - 375. 【答案】（1）移项合并同类项得，x^2 = 9 / 4，由于(± 3 / 2)^2 = 9 / 4，所以x = ± 3 / 2；(2)两边都除以3得，(x - 4)^3 = - 125，由于( - 5)^3 = - 125，所以x - 4 = - 5，即x = - 1.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "9adf57426126c91a767c59282a325636",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京三十五中七年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:33.081913"
+      }
+    },
+    {
+      "id": "a93c58b3b700290015346590bc00c60b",
+      "content": "若x / y = 2 / 3,则代数式x - y / x + 2y的值是______.",
+      "answer": "【答案】x / y = 2 / 3，设x = 2t，y = 3t，x - y / x + 2y = 2t - 3t / 2t + 6t = - t / 8t = - 1 / 8.故答案为 - 1 / 8.",
+      "full_text": "若x / y = 2 / 3,则代数式x - y / x + 2y的值是______. 【答案】x / y = 2 / 3，设x = 2t，y = 3t，x - y / x + 2y = 2t - 3t / 2t + 6t = - t / 8t = - 1 / 8.故答案为 - 1 / 8.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "a93c58b3b700290015346590bc00c60b",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京二十二中、二十一中联盟校九年级（下）月考数学试卷（3月份）",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:35.160987"
+      }
+    },
+    {
+      "id": "0defaca0b81af5a541b6767c65eaa739",
+      "content": "下列二次根式中，是最简二次根式的是()√2 / 3√2√8√49 B",
+      "answer": "B",
+      "full_text": "下列二次根式中，是最简二次根式的是()√2 / 3√2√8√49 B B 解：A选项，原式 = √63，故该选项不符合题意；B选项，√2是最简二次根式，故该选项符合题意；C选项，原式 = 2√2，故该选项不符合题意；D选项，原式 = 7，故该选项不符合题意；故选：B.根据最简二次根式的概念判断即可．本题考查了最简二次根式，掌握最简二次根式的概念：(1)被开方数不含分母；(2)被开方数中不含能开得尽方的因数或因式是解题的关键．",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "0defaca0b81af5a541b6767c65eaa739",
+        "exam_point": "最简二次根式",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2021-2022学年北京市西城区三帆中学八年级（下）期中数学试卷",
+        "quality": "精品",
+        "question_type": "选择题",
+        "processing_timestamp": "2025-11-10T22:38:57.291771"
+      }
+    },
+    {
+      "id": "5231ae068a38059179b81802d0dcab76",
+      "content": "小王上周五在股市以收盘价（收市时的价格）每股25元买进某公司股票1000股,在接下来的一周交易日内,小王记下该股票每日收盘价格相比前一天的涨跌情况:（单位:元）星期一二三四五每股涨跌（元）根据上表回答问题:(1)星期二收盘时,该股票每股多少元?(2)本周内该股票收盘时的最高价,最低价分别是多少?(3)若小王在本周五以收盘价将全部股票卖出,他的收益情况如何?",
+      "answer": "【答案】【解析】",
+      "full_text": "小王上周五在股市以收盘价（收市时的价格）每股25元买进某公司股票1000股,在接下来的一周交易日内,小王记下该股票每日收盘价格相比前一天的涨跌情况:（单位:元）星期一二三四五每股涨跌（元）根据上表回答问题:(1)星期二收盘时,该股票每股多少元?(2)本周内该股票收盘时的最高价,最低价分别是多少?(3)若小王在本周五以收盘价将全部股票卖出,他的收益情况如何? 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "5231ae068a38059179b81802d0dcab76",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市东城区汇文中学2023-2024学年七年级上学期月考数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:23.222579"
+      }
+    },
+    {
+      "id": "e727720ffbc7031384e31940aa674d63",
+      "content": "已知一个等腰三角形一腰上的高与另一腰的夹角为40°,则这个等腰三角形底角的度数为（ ） 50° 50°或130° 130° 65°或25° D",
+      "answer": "【答案】在等腰ABC中，AB = AC，BD为腰AC上的高，ABD = 40°，当BD在ABC内部时，如图1，BD为高，ADB = 90°，BAD = 90° - 40° = 50°，AB = AC，ABC = ACB = 1 / 2(180° - 50°) = 65°；当BD在ABC外部时，如图2，BD为高，ADB = 90°，BAD = 90° - 40° = 50°，AB = AC，ABC = ACB，而BAD = ABC + ACB，ACB = 1 / 2BAD = 25°，综上所述，这个等腰三角形底角的度数为65°或25°.故答案为：65°或25°.故选：D.",
+      "full_text": "已知一个等腰三角形一腰上的高与另一腰的夹角为40°,则这个等腰三角形底角的度数为（ ） 50° 50°或130° 130° 65°或25° D 【答案】在等腰ABC中，AB = AC，BD为腰AC上的高，ABD = 40°，当BD在ABC内部时，如图1，BD为高，ADB = 90°，BAD = 90° - 40° = 50°，AB = AC，ABC = ACB = 1 / 2(180° - 50°) = 65°；当BD在ABC外部时，如图2，BD为高，ADB = 90°，BAD = 90° - 40° = 50°，AB = AC，ABC = ACB，而BAD = ABC + ACB，ACB = 1 / 2BAD = 25°，综上所述，这个等腰三角形底角的度数为65°或25°.故答案为：65°或25°.故选：D.",
+      "type": "选择题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "e727720ffbc7031384e31940aa674d63",
+        "exam_point": "等腰三角形的性质",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2024-2025学年山东省日照市东港区北京路中学八年级（上）月考数学试卷（10月份）",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:43.771308"
+      }
+    },
+    {
+      "id": "d324eeb036d9c04228c7d379ea30ab03",
+      "content": "若√x - 8在实数范围内有意义，则实数x的取值范围是 ______. x≥8",
+      "answer": "x≥8",
+      "full_text": "若√x - 8在实数范围内有意义，则实数x的取值范围是 ______. x≥8 x≥8 解：∵√x - 8在实数范围内有意义，∴x - 8≥slant 0，解得：x≥slant 8.故答案为：x≥slant 8.根据二次根式有意义的条件，可得：x - 8≥slant 0，据此求出实数x的取值范围即可．此题主要考查了二次根式有意义的条件，解答此题的关键是要明确：二次根式中的被开方数是非负数．",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "d324eeb036d9c04228c7d379ea30ab03",
+        "exam_point": "二次根式有意义的条件",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022年北京市中考数学试卷",
+        "quality": "精品",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:38:48.129786"
+      }
+    },
+    {
+      "id": "7a4935be2ae0a6ec029c97dee735f882",
+      "content": "小明沿街心公园的环形跑道从起点出发按逆时针方向跑步,他用软件记录了跑步的轨迹,他每跑1km软件会在运动轨迹上标注相应的路程,前5km的记录如图所示.已知该环形跑道一圈的周长大于1km.(1)小明恰好跑3圈时,路程是否超过了5km?答:______(填\"是\"或\"否\"）；(2)小明共跑了14km且恰好回到起点,那么他共跑了______圈.",
+      "answer": "【答案】（1）小明恰好跑3圈时，路程没有超过了5km，故答案为：否；(2)小明恰好跑3圈时，路程超过了4km，但小于4.5km，所以小明跑9圈时，路程超过12km但小于14km，又因为一圈的路程比1km多，所以小明共跑了14km且恰好回到起点，那么他共跑了10圈.故答案为：10.",
+      "full_text": "小明沿街心公园的环形跑道从起点出发按逆时针方向跑步,他用软件记录了跑步的轨迹,他每跑1km软件会在运动轨迹上标注相应的路程,前5km的记录如图所示.已知该环形跑道一圈的周长大于1km.(1)小明恰好跑3圈时,路程是否超过了5km?答:______(填\"是\"或\"否\"）；(2)小明共跑了14km且恰好回到起点,那么他共跑了______圈. 【答案】（1）小明恰好跑3圈时，路程没有超过了5km，故答案为：否；(2)小明恰好跑3圈时，路程超过了4km，但小于4.5km，所以小明跑9圈时，路程超过12km但小于14km，又因为一圈的路程比1km多，所以小明共跑了14km且恰好回到起点，那么他共跑了10圈.故答案为：10.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "7a4935be2ae0a6ec029c97dee735f882",
+        "exam_point": "数轴",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市西城区七年级（下）期末数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:28.573153"
+      }
+    },
+    {
+      "id": "9331c415e2d2ce553ee2719df35bfb24",
+      "content": "分解因式：______________．",
+      "answer": "",
+      "full_text": "分解因式：______________．",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "9331c415e2d2ce553ee2719df35bfb24",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市西城区北京师范大学附属实验中学2022~2023学年九年级下学期数学统一练习（一）",
+        "quality": "精品",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:04.627739"
+      }
+    },
+    {
+      "id": "c72e55ee18391c9ef310172ac0944f75",
+      "content": "有一数值转换器,原理如图所示,若开始输入x的值是7,可发现第1次输出的结果是12,第2次输出的结果是6,依次继续下去……第2023次输出的结果是__________．",
+      "answer": "【答案】【解析】",
+      "full_text": "有一数值转换器,原理如图所示,若开始输入x的值是7,可发现第1次输出的结果是12,第2次输出的结果是6,依次继续下去……第2023次输出的结果是__________． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "c72e55ee18391c9ef310172ac0944f75",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京清华大学附属中学朝阳学校2023-2024学年七年级上学期期中数学试题",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:39.409702"
+      }
+    },
+    {
+      "id": "98b2ca193339ece829ee8ffa13cce9db",
+      "content": "下列变形错误的是（ ） 由a b得a + 2 b + 2 由a b得2a - 3 2b - 3 由2x - 2得x - 1 由 - 3x 3得x - 1 D",
+      "answer": "【答案】a b，a + 2 b + 2，选项A不符合题意；a b，2a 2b，2a - 3 2b - 3，选项B不符合题意；2x - 2，x - 1，选项C不符合题意；由 - 3x 3得x - 1，选项D符合题意.故选：D.",
+      "full_text": "下列变形错误的是（ ） 由a b得a + 2 b + 2 由a b得2a - 3 2b - 3 由2x - 2得x - 1 由 - 3x 3得x - 1 D 【答案】a b，a + 2 b + 2，选项A不符合题意；a b，2a 2b，2a - 3 2b - 3，选项B不符合题意；2x - 2，x - 1，选项C不符合题意；由 - 3x 3得x - 1，选项D符合题意.故选：D.",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "98b2ca193339ece829ee8ffa13cce9db",
+        "exam_point": "不等式的性质",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京市东城区广渠门中学七年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:32.750606"
+      }
+    },
+    {
+      "id": "88c0bc8621f419a093f85c88be4b884f",
+      "content": "已知点( - 2,y_1)，(1,y_2)都在函数y = - 2x^2的图象上，则y_1______y_2(填“>”，“>”或“ = “).",
+      "answer": "",
+      "full_text": "已知点( - 2,y_1)，(1,y_2)都在函数y = - 2x^2的图象上，则y_1______y_2(填“>”，“>”或“ = “). 解：∵y = - 2x^2，∴抛物线开口向下，对称轴为y轴，∵| - 2 - 0|>|1 - 0|，∴点(1,y_2)到y轴距离小于点( - 2,y_1)到y轴距离，∴y_1故答案为：由抛物线解析式可得抛物线开口方向及对称轴，根据两点与对称轴的距离大小关系求解．本题考查二次函数的性质，解题关键是掌握二次函数图象与系数的关系，掌握二次函数与不等式的关系．",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "88c0bc8621f419a093f85c88be4b884f",
+        "exam_point": "初中数学",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市首都师大附属云岗中学九年级（上）期中数学试卷",
+        "quality": "精品",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:03.152703"
+      }
+    },
+    {
+      "id": "3f94aa87708135a07ee3f4ee829548a1",
+      "content": "已知:是直角,直线、、交于点,平分,求:和、的度数．",
+      "answer": "【答案】【解析】",
+      "full_text": "已知:是直角,直线、、交于点,平分,求:和、的度数． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "3f94aa87708135a07ee3f4ee829548a1",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "宁夏回族自治区北京师范大学银川学校2022-2023学年七年级上学期期末数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:20.723286"
+      }
+    },
+    {
+      "id": "a1c0c773d6d4102fad51c35da6341a89",
+      "content": "计算:(1)(π - 3.14)^0 + √27 - (1 / 2)^ - 2 + |√3 - 1|；(2)3√12 × √3 / 2 - √8 + 2√32；(3)m / 2√4m + 6m√m / 9 - 2m^2√1 / m.",
+      "answer": "【答案】(1)(π - 3.14)^0 + √27 - (1 / 2)^ - 2 + |√3 - 1| = 1 + 3√3 - 4 + √3 - 1 = - 4 + 4√3；(2)3√12 × √3 / 2 - √8 + 2√32 = 3√18 - 2√2 + 8√2 = 9√2 - 2√2 + 8√2 = 15√2；(3)m / 2√4m + 6m√m / 9 - 2m^2√1 / m = m / 2 × 2√m + 6m√m3 - 2m√m = m√m + 2m√m - 2m√m = m√m.",
+      "full_text": "计算:(1)(π - 3.14)^0 + √27 - (1 / 2)^ - 2 + |√3 - 1|；(2)3√12 × √3 / 2 - √8 + 2√32；(3)m / 2√4m + 6m√m / 9 - 2m^2√1 / m. 【答案】(1)(π - 3.14)^0 + √27 - (1 / 2)^ - 2 + |√3 - 1| = 1 + 3√3 - 4 + √3 - 1 = - 4 + 4√3；(2)3√12 × √3 / 2 - √8 + 2√32 = 3√18 - 2√2 + 8√2 = 9√2 - 2√2 + 8√2 = 15√2；(3)m / 2√4m + 6m√m / 9 - 2m^2√1 / m = m / 2 × 2√m + 6m√m3 - 2m√m = m√m + 2m√m - 2m√m = m√m.",
+      "type": "计算题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "a1c0c773d6d4102fad51c35da6341a89",
+        "exam_point": "绝对值（二）;有理数的混合运算;立方根;实数的运算;零指数幂;负整数指数幂",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2024-2025学年北京市石景山区京源学校八年级（上）期中数学试卷",
+        "quality": "",
+        "question_type": "计算题",
+        "processing_timestamp": "2025-11-10T22:39:34.088831"
+      }
+    },
+    {
+      "id": "134d308b3ef8eaf8f92809db69ba3e24",
+      "content": "如图,平面直角坐标系中,▱ABCD的顶点A,B,C在坐标轴上,AB = AC = 5,B( - 3,0),点D在第一象限,则点D的坐标是______.",
+      "answer": "【答案】AB = AC = 5，OABC，BO = OC = 3，BC = 6，OA = 4，四边形ABCD是平行四边形，AD = BC = 6，点D的坐标为(6,4)，故答案为：(6,4).",
+      "full_text": "如图,平面直角坐标系中,▱ABCD的顶点A,B,C在坐标轴上,AB = AC = 5,B( - 3,0),点D在第一象限,则点D的坐标是______. 【答案】AB = AC = 5，OABC，BO = OC = 3，BC = 6，OA = 4，四边形ABCD是平行四边形，AD = BC = 6，点D的坐标为(6,4)，故答案为：(6,4).",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "134d308b3ef8eaf8f92809db69ba3e24",
+        "exam_point": "矩形的性质",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市朝阳区陈经纶中学八年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:14.603310"
+      }
+    },
+    {
+      "id": "ec31143680de609deb11a7a4b08d37dd",
+      "content": "下面是“已知斜边作一个直角三角形”的尺规作图过程．已知：线段求作：一个直角三角形，使线段为斜边．作法：①过任意作一条射线；②在射线上任取两点，；③分别以点，为圆心，，长为半径作弧，两弧相交于点；④作射线交射线于点．则就是所求作的直角三角形．(1)使用直尺和圆规，依作法补全图形（保留作图痕迹）；(2)证明：连接，∵______∴点在线段的垂直平分线上（______________________）．（填推理的依据）同理可证：点在线段的垂直平分线上根据两点确定一条直线，可知是线段的垂直平分线．∴．(3)在中，，如果，猜想：与满足的数量关系_____________，并证明．",
+      "answer": "",
+      "full_text": "下面是“已知斜边作一个直角三角形”的尺规作图过程．已知：线段求作：一个直角三角形，使线段为斜边．作法：①过任意作一条射线；②在射线上任取两点，；③分别以点，为圆心，，长为半径作弧，两弧相交于点；④作射线交射线于点．则就是所求作的直角三角形．(1)使用直尺和圆规，依作法补全图形（保留作图痕迹）；(2)证明：连接，∵______∴点在线段的垂直平分线上（______________________）．（填推理的依据）同理可证：点在线段的垂直平分线上根据两点确定一条直线，可知是线段的垂直平分线．∴．(3)在中，，如果，猜想：与满足的数量关系_____________，并证明．",
+      "type": "解答题",
+      "difficulty": "一般",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "ec31143680de609deb11a7a4b08d37dd",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市通州区2022-2023学年八年级上学期期末数学试卷",
+        "quality": "精品",
+        "question_type": "解答题",
+        "processing_timestamp": "2025-11-10T22:39:04.686737"
+      }
+    },
+    {
+      "id": "e7fa7ec2ac8b82a0bcb9f818a6afa527",
+      "content": "若方程mx + ny＝6的两个解是,,则m,n的值为（ ）A．4,2B．2,4C．﹣4,﹣2D．﹣2,﹣4",
+      "answer": "【答案】",
+      "full_text": "若方程mx + ny＝6的两个解是,,则m,n的值为（ ）A．4,2B．2,4C．﹣4,﹣2D．﹣2,﹣4 【答案】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "e7fa7ec2ac8b82a0bcb9f818a6afa527",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市西城区三帆中学2022~2023学年七年级下学期4月月考数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:43.899809"
+      }
+    },
+    {
+      "id": "feb6a5491fd1e4b967239a81ecf6d672",
+      "content": "分解因式：3a2 + 6a + 3 = _____．",
+      "answer": "",
+      "full_text": "分解因式：3a2 + 6a + 3 = _____．",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "九年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "feb6a5491fd1e4b967239a81ecf6d672",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京师范大学附属实验中学2022~2023学年九年级下学期数学测试3",
+        "quality": "精品",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:04.622688"
+      }
+    },
+    {
+      "id": "bb802d9409951137c2342d1d36a949d1",
+      "content": "如图,已知与上的点C,点A,小临同学现进行如下操作:①以点O为圆心,长为半径画弧,交于点D,连接；②以点A为圆心,长为半径画弧,交于点M；③以点M为圆心,长为半径画弧,交第2步中所画的弧于点E,连接．下列结论不能由上述操作结果得出的是（ ） A．B．C．D．",
+      "answer": "【答案】【解析】",
+      "full_text": "如图,已知与上的点C,点A,小临同学现进行如下操作:①以点O为圆心,长为半径画弧,交于点D,连接；②以点A为圆心,长为半径画弧,交于点M；③以点M为圆心,长为半径画弧,交第2步中所画的弧于点E,连接．下列结论不能由上述操作结果得出的是（ ） A．B．C．D． 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "bb802d9409951137c2342d1d36a949d1",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市海淀区民大附中2023-2024学年八年级上学期期中数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:37.762297"
+      }
+    },
+    {
+      "id": "0338e83c5a22378be1539e209a40fdd6",
+      "content": "命题\"相等的角是对顶角\"是______命题（填\"真\"或\"假\").",
+      "answer": "【答案】对顶角相等，但相等的角不一定是对顶角，从而可得命题“相等的角是对顶角”是假命题.故答案为：假.",
+      "full_text": "命题\"相等的角是对顶角\"是______命题（填\"真\"或\"假\"). 【答案】对顶角相等，但相等的角不一定是对顶角，从而可得命题“相等的角是对顶角”是假命题.故答案为：假.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "0338e83c5a22378be1539e209a40fdd6",
+        "exam_point": "命题与定理",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市昌平区七年级（下）期末数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:11.647117"
+      }
+    },
+    {
+      "id": "ba782669e1869f1d149e36eb15adb544",
+      "content": "下列等式不成立的是（ ） √12 ÷ √3 = 2 √12 × √3 = 6 √( - 4) × ( - 3) = 2√3 √ - 3 / - 4 = √ - 32 D",
+      "answer": "【答案】A.√12 ÷ √3 = 2，故此选项不合题意；B.√12 × √3 = 6，故此选项不合题意；C.√( - 4) × ( - 3) = 2√3，故此选项不合题意；D.√ - 3 / - 4 = √32，故此选项符合题意.故选：D.",
+      "full_text": "下列等式不成立的是（ ） √12 ÷ √3 = 2 √12 × √3 = 6 √( - 4) × ( - 3) = 2√3 √ - 3 / - 4 = √ - 32 D 【答案】A.√12 ÷ √3 = 2，故此选项不合题意；B.√12 × √3 = 6，故此选项不合题意；C.√( - 4) × ( - 3) = 2√3，故此选项不合题意；D.√ - 3 / - 4 = √32，故此选项符合题意.故选：D.",
+      "type": "选择题",
+      "difficulty": "一般",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "ba782669e1869f1d149e36eb15adb544",
+        "exam_point": "实数的运算",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京五十七中八年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "单选题",
+        "processing_timestamp": "2025-11-10T22:39:37.600658"
+      }
+    },
+    {
+      "id": "c479f2e3d5733680d778d581f222bfdb",
+      "content": "用不等式表示\"a的3倍与b的和是非负数\",应为______.",
+      "answer": "【答案】根据题意，得3a + b≥slant 0.故答案为：3a + b≥slant 0.",
+      "full_text": "用不等式表示\"a的3倍与b的和是非负数\",应为______. 【答案】根据题意，得3a + b≥slant 0.故答案为：3a + b≥slant 0.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "七年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "c479f2e3d5733680d778d581f222bfdb",
+        "exam_point": "一元一次不等式的应用",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2023-2024学年北京三中七年级（下）期中数学试卷",
+        "quality": "",
+        "question_type": "填空题",
+        "processing_timestamp": "2025-11-10T22:39:39.039908"
+      }
+    },
+    {
+      "id": "ba36b6180ce4bdf022dc3d919d478303",
+      "content": "下列各组线段的长,能组成三角形的是（ ）A．6,7,14B．5,6,10C．4,4,8D．3,4,8",
+      "answer": "【答案】【解析】",
+      "full_text": "下列各组线段的长,能组成三角形的是（ ）A．6,7,14B．5,6,10C．4,4,8D．3,4,8 【答案】【解析】",
+      "type": "填空题",
+      "difficulty": "一般",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "ba36b6180ce4bdf022dc3d919d478303",
+        "exam_point": "",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "北京市大兴区2023-2024学年八年级上学期期中数学试题",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:37.546079"
+      }
+    },
+    {
+      "id": "4bf76041b2954a548d9f3bec9ebc62f5",
+      "content": "在平面直角坐标系xOy中,点M(a,m)和点N(a + 2,n)在一次函数y = kx + b(k≠0)的图象上.(1)若a = 0,m = 4,n = 2,求该一次函数的解析式；(2)已知点A(1,2),将点A向左平移3个单位长度,得到点B.①求点B的坐标；②若m - n = 4,一次函数y = kx + b(k≠0)的图象与线段AB有公共点,求b的取值范围.",
+      "answer": "【答案】（1）当a = 0，m = 4，n = 2时，点M(0,4)和点N(2,2)在一次函数y = kx + b上，{arraylb = 4， 2k + b = 2，.解得{arraylk = - 1， b = 4，.一次函数的解析式y = - x + 4.(2)①点A(1,2)，将点A向左平移3个单位长度，得到点B( - 2,2)；②把点M(a,m)和点N(a + 2,n)代入y = kx + b(k≠0)中，得m = ka + b，n = k(a + 2) + b.m - n = 4，k(a + 2) + b - (ka + b) = 4，解得k = - 2，一次函数y = kx + b的解析式为y = - 2x + b.当直线y = - 2x + b经过点A(1,2)时， - 2 + b = 2，解得b = 4.当直线y = - 2x + b经过点B( - 2,2)时， - 2 × ( - 2) + b = 2，解得b = - 2.综上所述，b的取值范围是 - 2≤slant b≤slant 4.",
+      "full_text": "在平面直角坐标系xOy中,点M(a,m)和点N(a + 2,n)在一次函数y = kx + b(k≠0)的图象上.(1)若a = 0,m = 4,n = 2,求该一次函数的解析式；(2)已知点A(1,2),将点A向左平移3个单位长度,得到点B.①求点B的坐标；②若m - n = 4,一次函数y = kx + b(k≠0)的图象与线段AB有公共点,求b的取值范围. 【答案】（1）当a = 0，m = 4，n = 2时，点M(0,4)和点N(2,2)在一次函数y = kx + b上，{arraylb = 4， 2k + b = 2，.解得{arraylk = - 1， b = 4，.一次函数的解析式y = - x + 4.(2)①点A(1,2)，将点A向左平移3个单位长度，得到点B( - 2,2)；②把点M(a,m)和点N(a + 2,n)代入y = kx + b(k≠0)中，得m = ka + b，n = k(a + 2) + b.m - n = 4，k(a + 2) + b - (ka + b) = 4，解得k = - 2，一次函数y = kx + b的解析式为y = - 2x + b.当直线y = - 2x + b经过点A(1,2)时， - 2 + b = 2，解得b = 4.当直线y = - 2x + b经过点B( - 2,2)时， - 2 × ( - 2) + b = 2，解得b = - 2.综上所述，b的取值范围是 - 2≤slant b≤slant 4.",
+      "type": "填空题",
+      "difficulty": "容易",
+      "grade": "八年级",
+      "subject": null,
+      "metadata": {
+        "original_id": "4bf76041b2954a548d9f3bec9ebc62f5",
+        "exam_point": "一次函数的性质;一次函数图象与系数的关系",
+        "grade_band": "初中",
+        "course": "数学",
+        "paper": "2022-2023学年北京市燕山区八年级（下）期末数学试卷",
+        "quality": "",
+        "question_type": "简答题",
+        "processing_timestamp": "2025-11-10T22:39:22.316723"
+      }
+    }
+  ]
+}

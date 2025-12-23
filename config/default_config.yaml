@@ -1,0 +1,184 @@
+# 题目查重工具默认配置文件
+
+# 预处理配置
+preprocessing:
+  enable_text_processing: true
+  enable_formula_processing: true
+  enable_image_processing: false
+
+  # 文本处理配置
+  text_config:
+    # HTML处理
+    remove_html_tags: true
+    keep_html_structure: false
+    allowed_html_tags:
+      - "p"
+      - "br"
+      - "strong"
+      - "em"
+
+    # 空白字符处理
+    remove_whitespace: false
+    normalize_whitespace: true
+
+    # 特殊字符处理
+    remove_special_chars: false
+    preserve_math_content: true
+
+    # 分词配置
+    tokenize: true
+    min_token_length: 1
+    max_token_length: 20
+    stop_words:
+      - "的"
+      - "了"
+      - "在"
+      - "是"
+      - "我"
+      - "有"
+      - "和"
+      - "就"
+      - "不"
+      - "人"
+      - "都"
+      - "一"
+      - "一个"
+      - "上"
+      - "也"
+      - "很"
+      - "到"
+      - "说"
+      - "要"
+      - "去"
+      - "你"
+      - "会"
+      - "着"
+      - "没有"
+      - "看"
+      - "好"
+      - "自己"
+
+    # 内容质量
+    min_content_length: 5
+    max_content_length: 2000
+    max_answer_length: 500
+
+  # 公式处理配置
+  formula_config:
+    enable_formula_extraction: true
+    enable_sympy_parsing: true
+    enable_formula_normalization: true
+
+    # 相似度比较权重
+    enable_text_comparison: true
+    text_similarity_weight: 0.4
+
+    enable_structure_comparison: true
+    structure_similarity_weight: 0.4
+
+    enable_variable_comparison: true
+    variable_similarity_weight: 0.2
+
+    # 处理选项
+    remove_formulas_from_text: false
+    max_formula_count: 10
+
+  # 图片处理配置（预留）
+  image_config:
+    enable_image_extraction: false
+    enable_image_analysis: false
+    max_image_count: 5
+    supported_formats:
+      - "jpg"
+      - "jpeg"
+      - "png"
+      - "gif"
+
+    # OCR配置
+    enable_ocr: false
+    ocr_language: "chi_sim+eng"
+
+# 数据验证配置
+validation:
+  # 字段验证
+  enable_required_fields: true
+  enable_content_length: true
+  enable_text_quality: true
+  enable_answer_format: true
+  enable_metadata_consistency: true
+  enable_formula_validity: true
+  enable_question_type_consistency: true
+  enable_duplicate_content: true
+  enable_special_characters: true
+  enable_language_balance: true
+
+  # 阈值设置
+  min_content_length: 5
+  max_content_length: 2000
+  max_answer_length: 500
+  max_formula_count: 10
+  duplicate_threshold: 0.9
+
+# 文本处理配置
+text_processing:
+  # 包含在文本查重中的内容
+  include_solutions_in_text: true
+  include_formulas_in_text: true
+
+  # 文本清理选项
+  remove_html_tags: true
+  normalize_whitespace: true
+  remove_special_chars: false
+  preserve_math_content: true
+
+# 公式处理配置
+formula_processing:
+  # 公式提取
+  enable_extraction: true
+  remove_from_text: false
+
+  # 公式解析
+  enable_sympy_parsing: true
+  enable_normalization: true
+
+  # 相似度计算
+  text_similarity_weight: 0.4
+  structure_similarity_weight: 0.4
+  variable_similarity_weight: 0.2
+
+# 输出配置
+output:
+  # 输出格式
+  save_processed_data: true
+  save_validation_report: true
+  save_processing_statistics: true
+
+  # 文件路径
+  output_directory: "output"
+  processed_data_file: "processed_questions.json"
+  validation_report_file: "validation_report.json"
+  statistics_file: "processing_stats.json"
+
+# 日志配置
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/processing.log"
+  max_file_size: "10MB"
+  backup_count: 5
+
+# 性能配置
+performance:
+  # 批处理
+  batch_size: 1000
+  enable_multiprocessing: true
+  max_workers: 4
+
+  # 内存管理
+  max_memory_usage: "2GB"
+  enable_memory_monitoring: true
+
+  # 缓存
+  enable_caching: true
+  cache_size: 10000
+  cache_ttl: 3600
